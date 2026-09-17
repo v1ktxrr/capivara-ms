@@ -1,0 +1,25 @@
+
+# --- Shared Brain: segredos e dados sensíveis nunca entram no Git ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+id_rsa*
+*credentials*.json
+auth_info*/
+*.sqlite
+*.sqlite3
+*.db
+# --- pesados e gerados ---
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+.next/
+.pyinstaller_cache/
+.pytest_cache/
+*.log
+.DS_Store

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curiosidade do Dia - Mato Grosso do Sul</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: transparent;
+      padding: 12px;
+      color: #e6f4ea;
+    }
+    .card {
+      background: #141e17;
+      border: 1px solid rgba(74, 155, 96, 0.3);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #2e7d32, #66bb6a, #fbc02d);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #66bb6a;
+      background: rgba(102, 187, 106, 0.12);
+      padding: 3px 8px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .title {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+    .text {
+      font-size: 13.5px;
+      line-height: 1.55;
+      opacity: 0.9;
+      margin-bottom: 14px;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      opacity: 0.7;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 10px;
+    }
+    .btn-rand {
+      background: none;
+      border: 1px solid #388e3c;
+      color: #66bb6a;
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .btn-rand:hover { background: #2e7d32; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="tag">🌿 MS do Dia</span>
+    <h3 class="title" id="title">Carregando...</h3>
+    <p class="text" id="text">Carregando curiosidade sobre Mato Grosso do Sul...</p>
+    <div class="footer">
+      <span id="source">Fonte: API MS</span>
+      <button class="btn-rand" onclick="loadRandom()">Outra 🎲</button>
+    </div>
+  </div>
+
+  <script>
+    function loadToday() {
+      fetch('/api/v1/today')
+        .then(r => r.json())
+        .then(d => {
+          if (d.success) render(d.data);
+        });
+    }
+    function loadRandom() {
+      fetch('/api/v1/random')
+        .then(r => r.json())
+        .then(d => {
+          if (d.success) render(d.data);
+        });
+    }
+    function render(item) {
+      document.getElementById('title').textContent = item.titulo;
+      document.getElementById('text').textContent = item.curiosidade;
+      document.getElementById('source').textContent = item.fonte ? `Fonte: ${item.fonte}` : 'Tradição MS';
+    }
+    loadToday();
+  </script>
+</body>
+</html>

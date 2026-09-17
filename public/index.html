@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Curiosidades de Mato Grosso do Sul (MS)</title>
+  <meta name="description" content="API REST pública e gratuita com 385 curiosidades sobre Mato Grosso do Sul. Inclui suporte à Curiosidade do Dia e Widget para incorporar em qualquer site.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-content">
+      <a href="/" class="logo">
+        🌿 Curiosidades MS
+        <span class="logo-badge">API v1.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#playground">Playground</a>
+        <a href="#widget">Widget para Sites</a>
+        <a href="#docs">Documentação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-tag">✨ 385 Curiosidades Cadastradas • Gratuito & Open CORS</div>
+      <h1 class="hero-title">API de Curiosidades sobre<br>Mato Grosso do Sul</h1>
+      <p class="hero-subtitle">
+        Alimente portais, blogs, aplicativos e widgets com fatos fascinantes sobre o Pantanal, história, cultura, fauna e gastronomia sul-mato-grossense.
+      </p>
+
+      <!-- Live Curiosity Card -->
+      <div class="live-demo-container">
+        <div class="demo-card" id="demo-card">
+          <div class="demo-header">
+            <span class="demo-badge" id="demo-badge">🌿 Curiosidade do Dia</span>
+            <span class="demo-id" id="demo-id">ID: #--</span>
+          </div>
+          <h2 class="demo-title" id="demo-title">Carregando curiosidade...</h2>
+          <p class="demo-text" id="demo-text">Aguarde enquanto buscamos a curiosidade de Mato Grosso do Sul no servidor...</p>
+          <div class="demo-footer">
+            <span class="demo-source" id="demo-source">Fonte: Carregando...</span>
+            <div class="demo-controls">
+              <button class="btn btn-secondary" id="btn-today">📅 Do Dia</button>
+              <button class="btn" id="btn-random">🎲 Outra Aleatória</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Grid -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">385</div>
+        <div class="stat-label">Curiosidades Únicas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">&lt; 15ms</div>
+        <div class="stat-label">Tempo de Resposta Médio</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">CORS Liberado (Qualquer Domínio)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">1 Linha</div>
+        <div class="stat-label">Código para Inserir no seu Site</div>
+      </div>
+    </section>
+
+    <!-- Widget Section -->
+    <section class="section" id="widget">
+      <h2 class="section-title">📦 Incorporar no seu Site (Widget)</h2>
+      <p class="section-subtitle">Exiba a Curiosidade do Dia automaticamente no seu portal ou blog com apenas uma linha de código script ou iframe.</p>
+      
+      <div class="playground-grid">
+        <div class="panel">
+          <h3 class="panel-title">Como usar no seu HTML</h3>
+          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">
+            Cole a tag abaixo em qualquer lugar da sua página para renderizar o card estilizado da curiosidade do dia:
+          </p>
+          
+          <div class="code-box">
+            <button class="copy-btn" onclick="copySnippet('widget-code')">Copiar</button>
+            <pre id="widget-code">&lt;script src="http://localhost:3000/widget.js" data-theme="dark"&gt;&lt;/script&gt;</pre>
+          </div>
+
+          <h4 style="margin-top: 20px; font-size: 14px; color: #fff;">Ou via iFrame:</h4>
+          <div class="code-box" style="margin-top: 10px;">
+            <button class="copy-btn" onclick="copySnippet('iframe-code')">Copiar</button>
+            <pre id="iframe-code">&lt;iframe src="http://localhost:3000/embed" width="100%" height="220" frameborder="0"&gt;&lt;/iframe&gt;</pre>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3 class="panel-title">Prévia ao Vivo do Widget Embed</h3>
+          <div id="widget-preview-area" style="padding-top: 10px;">
+            <script src="/widget.js" data-container="#widget-preview-area" data-theme="dark"></script>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Playground -->
+    <section class="section" id="playground">
+      <h2 class="section-title">🧪 API Playground & Testador ao Vivo</h2>
+      <p class="section-subtitle">Escolha um endpoint e faça requisições em tempo real para visualizar a resposta JSON da API.</p>
+
+      <div class="playground-grid">
+        <div class="panel">
+          <h3 class="panel-title">Endpoints Disponíveis</h3>
+
+          <div class="endpoint-selector">
+            <div class="endpoint-option active" data-url="/api/v1/today">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/today</span>
+            </div>
+            <div class="endpoint-option" data-url="/api/v1/random">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/random</span>
+            </div>
+            <div class="endpoint-option" data-url="/api/v1/curiosities?limit=5">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/curiosities?limit=5</span>
+            </div>
+            <div class="endpoint-option" data-url="/api/v1/curiosities?q=pantanal">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/curiosities?q=pantanal</span>
+            </div>
+            <div class="endpoint-option" data-url="/api/v1/curiosities/1">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/curiosities/1</span>
+            </div>
+            <div class="endpoint-option" data-url="/api/v1/stats">
+              <span class="method">GET</span>
+              <span class="path">/api/v1/stats</span>
+            </div>
+          </div>
+
+          <button class="btn" style="width: 100%; justify-content: center;" id="btn-execute">🚀 Executar Requisição</button>
+        </div>
+
+        <div class="panel">
+          <h3 class="panel-title">
+            Resposta da API (HTTP 200 OK)
+            <span id="response-time" style="font-size: 12px; color: var(--primary); font-family: var(--font-mono);">0 ms</span>
+          </h3>
+          <div class="code-box">
+            <button class="copy-btn" onclick="copySnippet('json-output')">Copiar JSON</button>
+            <pre id="json-output">// Clique em "Executar Requisição" para ver os dados...</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code Snippet Generator -->
+    <section class="section" id="docs">
+      <h2 class="section-title">💻 Gerador de Código de Integração</h2>
+      <p class="section-subtitle">Exemplos prontos para consumo na sua linguagem ou framework favorito.</p>
+
+      <div class="panel">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab('js')">JavaScript (Fetch)</button>
+          <button class="tab-btn" onclick="switchTab('react')">React / Next.js</button>
+          <button class="tab-btn" onclick="switchTab('python')">Python</button>
+          <button class="tab-btn" onclick="switchTab('curl')">cURL</button>
+        </div>
+
+        <div class="code-box">
+          <button class="copy-btn" onclick="copySnippet('code-snippet')">Copiar Código</button>
+          <pre id="code-snippet">// Selecione uma aba acima para ver o código de integração...</pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      API Curiosidades de Mato Grosso do Sul (MS) • Desenvolvida com Node.js e 385 fatos históricos e culturais.
+    </div>
+  </footer>
+
+  <script>
+    // Live Demo Card Script
+    const demoCard = document.getElementById('demo-card');
+    const demoTitle = document.getElementById('demo-title');
+    const demoText = document.getElementById('demo-text');
+    const demoSource = document.getElementById('demo-source');
+    const demoId = document.getElementById('demo-id');
+    const demoBadge = document.getElementById('demo-badge');
+
+    function loadDemo(url, isDaily = false) {
+      fetch(url)
+        .then(res => res.json())
+        .then(data => {
+          if (data.success && data.data) {
+            const item = data.data;
+            demoTitle.textContent = item.titulo;
+            demoText.textContent = item.curiosidade;
+            demoSource.textContent = item.fonte ? `Fonte: ${item.fonte}` : 'Tradição Popular';
+            demoId.textContent = `ID: #${item.id}`;
+            demoBadge.textContent = isDaily ? '🌿 Curiosidade do Dia' : '🎲 Curiosidade Aleatória';
+          }
+        });
+    }
+
+    document.getElementById('btn-today').addEventListener('click', () => loadDemo('/api/v1/today', true));
+    document.getElementById('btn-random').addEventListener('click', () => loadDemo('/api/v1/random', false));
+
+    // Initial load
+    loadDemo('/api/v1/today', true);
+
+    // Endpoint Selector & Playground
+    let selectedUrl = '/api/v1/today';
+    const endpointOptions = document.querySelectorAll('.endpoint-option');
+
+    endpointOptions.forEach(opt => {
+      opt.addEventListener('click', () => {
+        endpointOptions.forEach(o => o.classList.remove('active'));
+        opt.classList.add('active');
+        selectedUrl = opt.getAttribute('data-url');
+        executeApiCall();
+      });
+    });
+
+    function executeApiCall() {
+      const startTime = performance.now();
+      fetch(selectedUrl)
+        .then(res => res.json())
+        .then(data => {
+          const endTime = performance.now();
+          document.getElementById('response-time').textContent = `${Math.round(endTime - startTime)} ms`;
+          document.getElementById('json-output').textContent = JSON.stringify(data, null, 2);
+        });
+    }
+
+    document.getElementById('btn-execute').addEventListener('click', executeApiCall);
+    executeApiCall();
+
+    // Code Generator Snippets
+    const snippets = {
+      js: `// Buscar a Curiosidade do Dia em JavaScript
+fetch('http://localhost:3000/api/v1/today')
+  .then(response => response.json())
+  .then(result => {
+    console.log("Título:", result.data.titulo);
+    console.log("Curiosidade:", result.data.curiosidade);
+    console.log("Fonte:", result.data.fonte);
+  });`,
+      react: `import { useEffect, useState } from 'react';
+
+export function CuriosidadeMS() {
+  const [curiosidade, setCuriosidade] = useState(null);
+
+  useEffect(() => {
+    fetch('http://localhost:3000/api/v1/today')
+      .then(res => res.json())
+      .then(data => setCuriosidade(data.data));
+  }, []);
+
+  if (!curiosidade) return <div>Carregando...</div>;
+
+  return (
+    <div className="card-curiosidade">
+      <h3>🌿 {curiosidade.titulo}</h3>
+      <p>{curiosidade.curiosidade}</p>
+      <small>Fonte: {curiosidade.fonte}</small>
+    </div>
+  );
+}`,
+      python: `import requests
+
+# Obter a curiosidade do dia em Mato Grosso do Sul
+response = requests.get('http://localhost:3000/api/v1/today')
+data = response.json()
+
+if data['success']:
+    item = data['data']
+    print(f"Título: {item['titulo']}")
+    print(f"Fato: {item['curiosidade']}")
+    print(f"Fonte: {item['fonte']}")`,
+      curl: `# Curiosidade do Dia
+curl -X GET "http://localhost:3000/api/v1/today"
+
+# Curiosidade Aleatória
+curl -X GET "http://localhost:3000/api/v1/random"
+
+# Buscar curiosidades contendo "Pantanal"
+curl -X GET "http://localhost:3000/api/v1/curiosities?q=pantanal"`
+    };
+
+    function switchTab(lang) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      document.getElementById('code-snippet').textContent = snippets[lang];
+    }
+    switchTab('js');
+
+    function copySnippet(id) {
+      const text = document.getElementById(id).textContent;
+      navigator.clipboard.writeText(text);
+      alert('Código copiado para a área de transferência!');
+    }
+  </script>
+</body>
+</html>

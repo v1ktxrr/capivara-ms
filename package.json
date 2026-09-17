@@ -1,0 +1,25 @@
+{
+  "name": "api-curiosidades-ms",
+  "version": "1.0.0",
+  "description": "API pública com 385 curiosidades sobre Mato Grosso do Sul, com suporte a Curiosidade do Dia e Widget para sites.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "parse-data": "python3 scripts/parse_rtf.py",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mato-grosso-do-sul",
+    "ms",
+    "curiosidades",
+    "api",
+    "pantanal",
+    "campo-grande",
+    "daily-curiosity",
+    "widget"
+  ],
+  "author": "API MS",
+  "license": "MIT"
+}
