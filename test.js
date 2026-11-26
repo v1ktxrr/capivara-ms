@@ -14,9 +14,9 @@ assert.strictEqual(fs.existsSync(dataPath), true, 'O arquivo curiosidades.json d
 
 const curiosidades = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
 assert.strictEqual(Array.isArray(curiosidades), true, 'Dados devem ser um array');
-assert.strictEqual(curiosidades.length, 368, "Devem existir exatamente 368 curiosidades");
+assert.strictEqual(curiosidades.length, 246, "Devem existir exatamente 246 curiosidades");
 
-console.log('✓ 1. Validação de dados (368 curiosidades válidas): PASSOU');
+console.log('✓ 1. Validação de dados (246 curiosidades válidas): PASSOU');
 
 // 2. Validate fields of items
 curiosidades.forEach((item, index) => {

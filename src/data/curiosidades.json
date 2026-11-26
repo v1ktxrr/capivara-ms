@@ -91,13 +91,6 @@
     "categoria": "flora"
   },
   {
-    "id": 14,
-    "titulo": "O \"Tinder\" da natureza",
-    "curiosidade": "Antigamente, a época da \"cata da guavira\" era a desculpa perfeita para o engate. Ir apanhar a fruta no meio do mato era o momento ideal para os casais namorarem, uma tradição que foi até imortalizada em músicas locais.",
-    "fonte": "Guavira: conheça a fruta símbolo do MS (Acqua Viagens)",
-    "categoria": "cultura"
-  },
-  {
     "id": 15,
     "titulo": "Três mundos num só estado",
     "curiosidade": "O MS é um verdadeiro cruzamento da natureza. O território divide-se em três biomas distintos: o Cerrado domina a maior parte (61%), o Pantanal cobre a zona oeste (25%) e a Mata Atlântica ainda resiste nas áreas a leste e sul (14%).",
@@ -168,13 +161,6 @@
     "categoria": "cultura"
   },
   {
-    "id": 25,
-    "titulo": "O perigo da Hidrovia",
-    "curiosidade": "As obras e intervenções para aumentar a navegação de grandes navios de carga no rio Paraguai (a chamada Hidrovia Paraná-Paraguai) ameaçam causar danos irreversíveis ao Pantanal. É o choque direto entre a logística de exportação e a maior área húmida do planeta.",
-    "fonte": "Blue Action Paper / PortCityFutures",
-    "categoria": "geografia"
-  },
-  {
     "id": 26,
     "titulo": "O verdadeiro \"Texas Brasileiro\"",
     "curiosidade": "O Mato Grosso do Sul tem uma cultura tão enraizada no agronegócio que Campo Grande ganhou a alcunha de \"Texas do Brasil\". Estima-se que 60% da população consuma ativamente música sertaneja, deixando todos os outros estilos musicais a dividir a fatia dos restantes 40%.",
@@ -238,13 +224,6 @@
     "categoria": "cultura"
   },
   {
-    "id": 35,
-    "titulo": "Resistência no prato",
-    "curiosidade": "O município de Jaraguari esconde um tesouro histórico que é também um polo de turismo: a comunidade quilombola de Furnas do Dionísio. É um reduto de resistência que preserva a cultura e a gastronomia afro-brasileira no meio do Centro-Oeste.",
-    "fonte": "A Gastronomia do MS: Ecologia e Hibridismo Cultural",
-    "categoria": "gastronomia"
-  },
-  {
     "id": 36,
     "titulo": "Os fazendeiros guardiões",
     "curiosidade": "Nem tudo é desmatamento. Há mais de 15 anos que proprietários privados no MS se organizam em associações para criar RPPNs (Reservas Particulares do Património Natural), abdicando de plantar para blindar e proteger pedaços inteiros do Pantanal e do Cerrado.",
@@ -257,13 +236,6 @@
     "curiosidade": "O município de Corumbá detém o maior rebanho bovino do Brasil, mas a criação é quase toda extensiva em pastos nativos. Isso cria um cenário único onde o gado de corte divide literalmente o mesmo espaço com onças e a megafauna do Pantanal.",
     "fonte": "Risk of resident wildlife as source of disease (IJAERS)",
     "categoria": "economia"
-  },
-  {
-    "id": 38,
-    "titulo": "O motor das águas",
-    "curiosidade": "O Pantanal só existe por causa da colossal Bacia do Alto Paraguai. Destes mais de 624 mil quilómetros quadrados de bacia hidrográfica, 62% estão em território brasileiro, servindo como o grande motor que bombeia a vida para a planície.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "geografia"
   },
   {
     "id": 39,
@@ -285,13 +257,6 @@
     "curiosidade": "O falar sul-mato-grossense é um caldeirão cultural. Termos do dia a dia, como \"moage\" (frescura ou complicação) ou \"chake\" (cuidado), mostram a fusão direta e viva do português com o idioma indígena guarani e o espanhol da fronteira.",
     "fonte": "Taxonomia Cultural e Ecológica de MS",
     "categoria": "cultura"
-  },
-  {
-    "id": 42,
-    "titulo": "A sopa que se come à fatia",
-    "curiosidade": "Se pedires uma Sopa Paraguaia no MS, não esperes um caldo quente. Graças à fortíssima herança dos países vizinhos, esta \"sopa\" é, na verdade, um bolo salgado denso à base de milho e queijo, servido em pedaços quadrados.",
-    "fonte": "Gastronomy - VisitMS",
-    "categoria": "gastronomia"
   },
   {
     "id": 43,
@@ -322,46 +287,11 @@
     "categoria": "fauna"
   },
   {
-    "id": 47,
-    "titulo": "O maior rebanho do Brasil no meio das onças",
-    "curiosidade": "Corumbá não tem apenas o Pantanal; o município concentra o maior rebanho bovino do país. A dinâmica impressionante é que este gado é criado livremente em pastos nativos, dividindo o território, frente a frente, com onças-pintadas e tuiuiús.",
-    "fonte": "Risk of resident wildlife as source of disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 48,
-    "titulo": "O escudo sanitário do Centro-Oeste",
-    "curiosidade": "Apesar da proximidade intensa entre o gado comercial e a fauna selvagem, o MS mantém um estatuto de excelência: há mais de 15 anos que o estado não regista qualquer foco de febre aftosa, blindando a economia e a biologia local.",
-    "fonte": "Risk of resident wildlife as source of disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 49,
-    "titulo": "O som que vem da árvore de guavira",
-    "curiosidade": "A fruta é venerada, mas poucos conhecem o poder do seu tronco. A madeira da árvore da guavira é extremamente compacta e resistente, sendo uma matéria-prima valiosa utilizada por artesãos locais para fabricar instrumentos musicais.",
-    "fonte": "Guabiroba (Frutales) - Documentário",
-    "categoria": "cultura"
-  },
-  {
-    "id": 50,
-    "titulo": "O ritmo enraizado do Cururu e Siriri",
-    "curiosidade": "A identidade pantaneira não se resume ao agronegócio. As rodas de Cururu e Siriri são manifestações folclóricas viscerais que marcam o pulsar e a energia das festas tradicionais ao som inconfundível da viola de cocho.",
-    "fonte": "Cartilha Patrimônio Cultural de MS",
-    "categoria": "cultura"
-  },
-  {
     "id": 51,
     "titulo": "Os arquitetos originais da terra",
     "curiosidade": "Séculos antes do primeiro bandeirante desbravar o MS, a bacia do Paraguai e os cerrados já eram dominados e ativamente geridos por nações indígenas complexas, como os Guarani, os Terena e os Caiapó, que moldaram o arquétipo da região.",
     "fonte": "Mato Grosso do Sul Facts For Kids",
     "categoria": "historia"
-  },
-  {
-    "id": 52,
-    "titulo": "A joia da gastronomia andina",
-    "curiosidade": "A fronteira com a Bolívia introduziu no paladar do estado a Saltenha. Esta empanada de massa ligeiramente doce, recheada com frango e especiarias andinas, tornou-se rapidamente num dos salgados de rua mais procurados de Corumbá à capital.",
-    "fonte": "Gastronomy - VisitMS",
-    "categoria": "gastronomia"
   },
   {
     "id": 53,
@@ -378,13 +308,6 @@
     "categoria": "fauna"
   },
   {
-    "id": 55,
-    "titulo": "Cauda de jacaré no menu legal",
-    "curiosidade": "Em cidades turísticas do estado, a carne de jacaré quebrou o tabu e virou um prato cobiçado. Não há qualquer dano ambiental: a carne servida legalmente provém exclusivamente de criadouros zootécnicos rigorosamente controlados.",
-    "fonte": "Gastronomy - VisitMS",
-    "categoria": "gastronomia"
-  },
-  {
     "id": 56,
     "titulo": "A canetada que criou o estado",
     "curiosidade": "O Mato Grosso do Sul nasceu oficialmente a 11 de outubro de 1977. Foi através de uma lei complementar assinada pelo então presidente Ernesto Geisel que a região sul se separou finalmente do vizinho do norte.",
@@ -395,13 +318,6 @@
     "id": 57,
     "titulo": "O quase \"Estado do Pantanal\"",
     "curiosidade": "Em 1998, devido às constantes confusões com o estado vizinho, o governo tentou mudar o nome de Mato Grosso do Sul para \"Estado do Pantanal\". A ideia não avançou por falta de apoio popular e político.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 58,
-    "titulo": "O comboio que ergueu cidades",
-    "curiosidade": "Antes dominado pelos rios, o estado viu a sua economia e população explodirem no início do século XX graças à ferrovia Noroeste do Brasil, que injetou vida nova em povoados como Campo Grande e Aquidauana.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -420,13 +336,6 @@
     "categoria": "economia"
   },
   {
-    "id": 61,
-    "titulo": "O segredo da Linguiça de Maracaju",
-    "curiosidade": "Esquece a carne de porco moída. A autêntica Linguiça de Maracaju é feita com cortes nobres de bovino picados à mão em cubos milimétricos. Este processo artesanal evita a quebra das fibras e mantém a carne incrivelmente suculenta.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
     "id": 62,
     "titulo": "O \"pão de queijo\" da fronteira",
     "curiosidade": "A chipa é o lanche de rua mais icónico do estado. De origem paraguaia, esta iguaria de polvilho doce e queijo meia cura tem uma crosta firme e um interior denso, sendo a prima distante e rebelde do tradicional pão de queijo.",
@@ -437,13 +346,6 @@
     "id": 63,
     "titulo": "A sopa que deu errado",
     "curiosidade": "A Sopa Paraguaia é, na verdade, um bolo salgado de milho e queijo. A lenda diz que a receita nasceu de um erro militar durante a Guerra do Paraguai, quando um caldo engrossou demais no fogo e acabou por virar o acompanhamento obrigatório do churrasco local.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
-    "id": 64,
-    "titulo": "O pequeno-almoço boliviano de Corumbá",
-    "curiosidade": "A fronteira dita as regras à mesa. Em Corumbá, o salgado matinal mais consumido é a Saltenha, uma massa assada adocicada de origem boliviana que esconde um recheio picante e incrivelmente líquido de carne ou frango.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -581,13 +483,6 @@
     "categoria": "historia"
   },
   {
-    "id": 84,
-    "titulo": "O estado dos imensos vazios",
-    "curiosidade": "Apesar da explosão demográfica que multiplicou a população por dez nos últimos 50 anos, a distribuição é brutalmente desigual. O território reflete a concentração de propriedades rurais: num universo de cerca de 80 municípios, apenas 23 conseguem ultrapassar os 20 mil habitantes.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "geografia"
-  },
-  {
     "id": 85,
     "titulo": "A economia de luxo do cerrado",
     "curiosidade": "A guavira deixou de ser uma fruta silvestre apanhada no pasto para dinamizar uma economia turística sofisticada em Bonito. Hoje, a fruta nativa é processada em licores finos, gelados sem lactose, bombons e até em molhos exóticos que acompanham pastéis de carne de jacaré.",
@@ -600,13 +495,6 @@
     "curiosidade": "A divisa internacional de Mato Grosso do Sul com o Paraguai e a Bolívia tem cerca de 700 km de extensão. O detalhe impressionante é que quase metade disso (300 km) é de fronteira seca, onde você cruza de um país para o outro literalmente atravessando a rua.",
     "fonte": "Risk of resident wildlife as the primary source of foot-and-mouth disease (IJAERS)",
     "categoria": "geografia"
-  },
-  {
-    "id": 87,
-    "titulo": "O estado que nasceu sem eleição",
-    "curiosidade": "Quando Mato Grosso do Sul foi criado de fato em 1979, a população não votou para escolher seu próprio líder. Durante os primeiros três anos de vida do estado, o governo foi comandado por um interventor biônico nomeado diretamente pelo presidente da República, ainda sob o regime militar.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
   },
   {
     "id": 88,
@@ -679,13 +567,6 @@
     "categoria": "turismo"
   },
   {
-    "id": 98,
-    "titulo": "O milagre da Arara-azul-grande",
-    "curiosidade": "Há algumas décadas, a arara-azul-grande caminhava direto para a extinção devido ao tráfico e ao desmatamento. Projetos intensivos de conservação, monitoramento e criação de ninhos artificiais em reservas do Pantanal conseguiram reverter o quadro e triplicar a população da espécie.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "fauna"
-  },
-  {
     "id": 99,
     "titulo": "Os trilhos que mudaram o mapa",
     "curiosidade": "A impressionante ponte da Ferrovia Noroeste do Brasil sobre o Rio Paraná não serviu apenas para escoar carga. Ela foi vital para integrar o MS a São Paulo no início do século XX, quebrando a dependência quase exclusiva que a região tinha do transporte lento pelos rios platinos.",
@@ -710,13 +591,6 @@
     "id": 102,
     "titulo": "A privatização da energia",
     "curiosidade": "A distribuição de energia elétrica foi um monopólio puramente estatal até ao final da década de 90. A Empresa Energética do Estado de Mato Grosso do Sul foi privatizada em 1997, transferindo o peso da infraestrutura de rede para o setor privado.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 103,
-    "titulo": "A expansão universitária",
-    "curiosidade": "O acesso ao ensino superior público no interior foi impulsionado de forma estrutural apenas recentemente. O eixo da capital foi quebrado em 2005, quando se aprovou a criação da Universidade Federal da Grande Dourados.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -756,32 +630,11 @@
     "categoria": "historia"
   },
   {
-    "id": 109,
-    "titulo": "O chifre de boi e o Tereré",
-    "curiosidade": "O consumo do tereré tem uma ligação estética inseparável com a cultura de pecuária local. A bebida é servida numa \"guampa\", que é essencialmente um chifre bovino polido e adaptado para abrigar a erva-mate e a água gelada.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 110,
-    "titulo": "A oficialização do Sobá",
-    "curiosidade": "A consolidação do prato okinawano como símbolo da cidade foi carimbada formalmente. Em 2006, o Instituto do Património Histórico e Artístico Nacional (IPHAN) reconheceu oficialmente o Sobá como Património Cultural Imaterial.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
     "id": 111,
     "titulo": "A lei da fruta símbolo",
     "curiosidade": "A guavira não é apenas um ícone cultural no imaginário popular; o seu estatuto está gravado na legislação. Em 2017, a Lei nº 5.082 oficializou este pequeno fruto do cerrado como a Fruta Símbolo do Estado do Mato Grosso do Sul.",
     "fonte": "A Gastronomia do MS",
     "categoria": "cultura"
-  },
-  {
-    "id": 112,
-    "titulo": "Batidos e doces finos de Guavira",
-    "curiosidade": "O fruto nativo foi totalmente absorvido pela engenharia de retalho e turismo em Bonito. Estabelecimentos gastronómicos usam a guavira para desenvolver sobremesas densas, como batidos cremosos (milkshakes) e bombons recheados.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
   },
   {
     "id": 113,
@@ -796,20 +649,6 @@
     "curiosidade": "A técnica de produção da cachaça local subverte o uso de polpas industriais. Em algumas destilarias de MS, a aguardente é comercializada com os frutos inteiros de guavira submersos na garrafa, para que o sabor cítrico seja transferido lentamente para o álcool.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
-  },
-  {
-    "id": 115,
-    "titulo": "O peixe premium do churrasco",
-    "curiosidade": "O Pintado domina as grelhas nas fazendas por uma vantagem mecânica: a consistência da sua carne permite cortes limpos sem os pequenos espinhos intramusculares. É o peixe de eleição para o fogo, acompanhado de perto por mandioca frita.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
-    "id": 116,
-    "titulo": "O motor de Itaipu",
-    "curiosidade": "O rio Paraná não serve apenas de fronteira leste do estado. Ele alimenta a barragem de Itaipu, uma das maiores centrais hidroelétricas do mundo, gerando energia suficiente para sustentar milhões de casas no Brasil e no Paraguai.",
-    "fonte": "Paraná River Facts For Kids",
-    "categoria": "economia"
   },
   {
     "id": 117,
@@ -872,13 +711,6 @@
     "titulo": "O bioma dominante (e esquecido)",
     "curiosidade": "O Pantanal rouba quase sempre as luzes da ribalta turística, mas não é o dono do estado. O bioma que realmente domina o território sul-mato-grossense é o Cerrado, cobrindo cerca de 61% da área total da região.",
     "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "geografia"
-  },
-  {
-    "id": 126,
-    "titulo": "O pacto das nascentes",
-    "curiosidade": "Para salvar as águas da planície, a luta começa no alto. Um pacto ambiental focado nas cabeceiras do rio Paraguai pretende recuperar 23 mil hectares de matas ciliares, plantando mais de 11 milhões de árvores jovens para garantir o fluxo de água no Pantanal.",
-    "fonte": "Infographics show the importance of the Pantanal",
     "categoria": "geografia"
   },
   {
@@ -952,20 +784,6 @@
     "categoria": "cultura"
   },
   {
-    "id": 137,
-    "titulo": "Arte gravada na pele",
-    "curiosidade": "A identidade do MS tem traços indígenas que o tempo não apagou. Os povos Kadiwéu, apelidados pela história de \"índios cavaleiros\", ainda preservam técnicas incríveis de padrões geométricos aplicados em cerâmicas e na pintura corporal.",
-    "fonte": "Wild Expedition MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 138,
-    "titulo": "A capital mundial da água limpa",
-    "curiosidade": "Bonito não brinca com o seu ecossistema. O município inventou e aplica um sistema rigoroso de quotas diárias de visitantes para cada rio ou nascente, impedindo que o turismo em massa destrua a delicada concentração de calcário das águas.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS / Acqua Viagens",
-    "categoria": "turismo"
-  },
-  {
     "id": 139,
     "titulo": "A espinha dorsal do agro",
     "curiosidade": "A economia do estado tem uma artéria principal de asfalto: a BR-163. Esta rodovia vital cruza o MS e funciona como um corredor frenético, ligando as megaplantações de Dourados aos principais portos de exportação do país.",
@@ -985,13 +803,6 @@
     "curiosidade": "O Pantanal está a sentir o peso do clima. Dados hidrológicos recentes apontam que o aumento de secas extremas na bacia ameaça o ciclo natural de cheias que historicamente mantém o ecossistema vivo.",
     "fonte": "Rainfall and Extreme Drought Detection (MDPI)",
     "categoria": "geografia"
-  },
-  {
-    "id": 142,
-    "titulo": "Um paraíso de 268 mamíferos",
-    "curiosidade": "A fusão brutal entre Cerrado, Pantanal e Mata Atlântica não tem rival. Apenas nesta região (envolvendo o MT e o MS), os biólogos já catalogaram 268 espécies diferentes de mamíferos, de marsupiais endémicos a grandes felinos.",
-    "fonte": "Mammals of Mato Grosso (SciELO)",
-    "categoria": "fauna"
   },
   {
     "id": 143,
@@ -1085,13 +896,6 @@
     "categoria": "geografia"
   },
   {
-    "id": 156,
-    "titulo": "Cidades nascidas do chá",
-    "curiosidade": "A ocupação humana na fronteira sul do estado no início do século XX foi caótica e dispersa. Povoações inteiras surgiram no meio do nada, guiadas quase exclusivamente pela exploração desenfreada dos ervais nativos para a produção de erva-mate.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
     "id": 157,
     "titulo": "O peixe desenhado para a brasa",
     "curiosidade": "O Pintado é considerado o rei indiscutível do churrasco pantaneiro. O seu estatuto premium vem de uma vantagem anatómica: a total ausência de espinhos intramusculares em formato de \"Y\", o que permite cortes de postas grossas e limpas diretas para o fogo.",
@@ -1176,32 +980,11 @@
     "categoria": "historia"
   },
   {
-    "id": 169,
-    "titulo": "O choque térmico instantâneo",
-    "curiosidade": "O clima continental não tem piedade. Devido à falta de barreiras montanhosas a sul, uma massa de ar polar pode invadir o estado em poucas horas, fazendo com que o calor tropical sufocante de 35°C dê lugar a geadas mortais para a agricultura na manhã seguinte.",
-    "fonte": "The most intense cold of April 2026",
-    "categoria": "geografia"
-  },
-  {
-    "id": 170,
-    "titulo": "O monopólio da colheita nativa",
-    "curiosidade": "Nas regiões turísticas da Serra da Bodoquena e de Bonito, a extração manual da guavira e o seu comércio vivo nas margens das estradas são atividades dominadas quase exclusivamente pela etnia indígena Terena, que mantém a tradição da colheita silvestre.",
-    "fonte": "Guavira - Slow Food Brasil",
-    "categoria": "economia"
-  },
-  {
     "id": 171,
     "titulo": "O portunhol como língua oficial",
     "curiosidade": "A convivência diária nas cidades fronteiriças criou um dialeto fluido e espontâneo. É perfeitamente comum os moradores misturarem o português com palavras em espanhol e expressões idiomáticas em guarani na mesma frase, sem qualquer esforço.",
     "fonte": "Taxonomia Cultural e Ecológica de MS",
     "categoria": "cultura"
-  },
-  {
-    "id": 172,
-    "titulo": "O gigante da fronteira boliviana",
-    "curiosidade": "Na faixa do Pantanal que esbarra na fronteira com a Bolívia, encontra-se o maior reduto seguro do cervo-do-pantanal. É o maior cervídeo da América do Sul e a sobrevivência da sua população depende de acordos e patrulhas ecológicas transfronteiriças.",
-    "fonte": "Programa Cerrado Pantanal (WWF)",
-    "categoria": "geografia"
   },
   {
     "id": 173,
@@ -1216,13 +999,6 @@
     "curiosidade": "Engana-se quem pensa que só a música rural move a região. Eventos anuais massivos, como o MS Dance Fest, transformam Campo Grande num polo respeitado de hip hop, breaking e coreografia urbana, atraindo dançarinos de todas as partes do país.",
     "fonte": "MS Dance Fest 2025",
     "categoria": "cultura"
-  },
-  {
-    "id": 175,
-    "titulo": "Poucas cidades, imenso espaço",
-    "curiosidade": "Mesmo com uma área comparável à da Alemanha inteira, o MS é politicamente e geograficamente muito enxuto. O estado conta com apenas 79 municípios oficiais, o que reflete a gigantesca concentração de terras e os vastos vazios populacionais dominados pelo boi e pela natureza.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "geografia"
   },
   {
     "id": 176,
@@ -1286,13 +1062,6 @@
     "curiosidade": "O famoso Rio Sucuri não ganhou esse nome por acaso. Segundo os moradores mais antigos e os guias locais, as nascentes de águas límpidas deste rio são o habitat histórico de anacondas gigantes, que vivem perfeitamente camufladas e isoladas no ecossistema.",
     "fonte": "Tourist Regions / Guia de Bonito MS",
     "categoria": "turismo"
-  },
-  {
-    "id": 185,
-    "titulo": "O chiclete do pantaneiro",
-    "curiosidade": "A bocaiuva é um pequeno coco nativo da região que ganhou o apelido de \"chiclete de boiadeiro\". A sua polpa amarela é tão fibrosa, densa e adocicada que as pessoas costumam ficar horas a mastigá-la para extrair o sabor antes de deitarem o caroço fora.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
   },
   {
     "id": 186,
@@ -1365,25 +1134,11 @@
     "categoria": "economia"
   },
   {
-    "id": 196,
-    "titulo": "O arrepio polar de 2026",
-    "curiosidade": "O calor sul-mato-grossense é lendário, mas o clima pode ser implacável. Em abril de 2026, uma massa polar varreu o Cone Sul e fez as temperaturas de Campo Grande caírem vertiginosamente de uns sufocantes 30°C para menos de 8°C numa questão de horas.",
-    "fonte": "The most intense cold of April 2026",
-    "categoria": "geografia"
-  },
-  {
     "id": 197,
     "titulo": "O buraco que engoliu a floresta",
     "curiosidade": "O Buraco das Araras não é apenas um ponto no mapa. Trata-se de uma dolina colossal (uma caverna gigantesca que colapsou) que criou um ecossistema isolado no fundo. Hoje, a cratera possui um trilho de 970 metros desenhado especificamente para fotógrafos de vida selvagem.",
     "fonte": "Tourism Cares Maps",
     "categoria": "turismo"
-  },
-  {
-    "id": 198,
-    "titulo": "O mês da imigração no prato",
-    "curiosidade": "O impacto do Sobá na economia é tão esmagador que agosto foi oficializado como o mês do Festival do Sobá na capital. É uma celebração urbana massiva que atrai multidões e injeta milhões na economia local unindo as tradições japonesas e regionais.",
-    "fonte": "Sobá - Patrimônio Histórico e Cultural de Campo Grande",
-    "categoria": "economia"
   },
   {
     "id": 199,
@@ -1407,13 +1162,6 @@
     "categoria": "economia"
   },
   {
-    "id": 202,
-    "titulo": "O funil das águas",
-    "curiosidade": "A Bacia do Alto Paraguai funciona como um sistema de bombagem natural brutal. As fortes chuvas que atingem as zonas de planalto, muitas vezes a centenas de quilómetros de distância, descem pelas artérias dos rios com tanta força que acabam por afogar a planície do Pantanal.",
-    "fonte": "Characterisation and assessment of PRNH",
-    "categoria": "geografia"
-  },
-  {
     "id": 203,
     "titulo": "O rapel para o centro da terra",
     "curiosidade": "Em Bonito, o Abismo Anhumas desafia os turistas convencionais. Trata-se de uma caverna profunda onde a única forma de acesso é descer 72 metros pendurado numa corda de rapel, aterrando num lago subterrâneo cristalino cercado por cones de calcário gigantes.",
@@ -1432,13 +1180,6 @@
     "titulo": "O alerta do aquecimento global",
     "curiosidade": "O estado tem sentido na pele a força das alterações climáticas. Dados científicos comprovaram que 2024 foi o primeiro ano em que o mundo quebrou a barreira global de 1,5°C de aquecimento, um limite crítico que agravou diretamente a intensidade das secas no Pantanal.",
     "fonte": "Revista Fapesp",
-    "categoria": "geografia"
-  },
-  {
-    "id": 206,
-    "titulo": "O tesouro de ferro no pântano",
-    "curiosidade": "O Maciço do Urucum, na região de Corumbá, é uma formação isolada que esconde uma das maiores reservas de manganês e ferro do Brasil. A montanha cria um braço de ferro histórico entre o potencial brutal da mineração e a urgência de preservar o ecossistema pantaneiro ao seu redor.",
-    "fonte": "Maciço do Urucum (Wikipedia) / Geografia de MS",
     "categoria": "geografia"
   },
   {
@@ -1484,25 +1225,11 @@
     "categoria": "gastronomia"
   },
   {
-    "id": 213,
-    "titulo": "A florada que prevê a chuva",
-    "curiosidade": "A explosão dos ipês (amarelo, rosa e branco) funciona como um relógio biológico perfeito para a população. As árvores só perdem as folhas e libertam as flores quando o ar está excessivamente seco; é o seu mecanismo extremo de sobrevivência para garantir a polinização antes das chuvas chegarem.",
-    "fonte": "Cultura Urbana e Lendas / Dreamstime",
-    "categoria": "flora"
-  },
-  {
     "id": 214,
     "titulo": "A onça que vale mais viva do que morta",
     "curiosidade": "Historicamente abatidas por atacarem o rebanho, as onças-pintadas estão a ganhar um novo estatuto. Fazendas pioneiras perceberam que manter a onça viva e usar o território para o ecoturismo e safaris fotográficos gera um lucro absurdamente maior do que os bezerros que ela devora.",
     "fonte": "Pantanal Conservation Area / WWF",
     "categoria": "fauna"
-  },
-  {
-    "id": 215,
-    "titulo": "A força e a voz das minas",
-    "curiosidade": "A cultura hip hop e a arte urbana sul-mato-grossense não se construíram apenas com vozes masculinas. Nomes fortes como a MC Iana utilizaram o rap para projetar a realidade feminina e periférica do estado, rompendo bolhas até ganharem espaço na televisão e em plataformas ativistas.",
-    "fonte": "Vídeo | Minas in the Spotlight - Cultne.tv",
-    "categoria": "cultura"
   },
   {
     "id": 216,
@@ -1515,13 +1242,6 @@
     "id": 217,
     "titulo": "O comboio musical do Pantanal",
     "curiosidade": "A histórica linha férrea da Noroeste do Brasil (NOB) gerou uma das rotas de passageiros mais poéticas do país. A viagem de Campo Grande até Corumbá originou o famoso \"Trem do Pantanal\", experiência tão marcante que acabou por ser eternizada como hino da música popular do estado.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 218,
-    "titulo": "A força-tarefa da natureza",
-    "curiosidade": "Nos anos 80, o tráfico brutal de peles de animais forçou as autoridades a adotar medidas drásticas. Foi aí que surgiu o GOF (Grupo de Operações de Fronteira), a primeira força militarizada especializada focada não só no contrabando convencional, mas também no combate agressivo aos crimes ambientais no Pantanal.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -1596,13 +1316,6 @@
     "categoria": "gastronomia"
   },
   {
-    "id": 229,
-    "titulo": "O peso pesado dos mamíferos",
-    "curiosidade": "A concentração de vida selvagem na fronteira do Centro-Oeste esmaga as estatísticas. Somente na área que engloba o MS e o MT, os cientistas já conseguiram catalogar 38% de todas as espécies de mamíferos conhecidas em todo o território brasileiro.",
-    "fonte": "Mammals of Mato Grosso (SciELO)",
-    "categoria": "fauna"
-  },
-  {
     "id": 230,
     "titulo": "A rota das esmeraldas privadas",
     "curiosidade": "Antes da explosão do turismo ecológico, maravilhas como o Rio Sucuri e a Nascente Azul eram segredos guardados a sete chaves. Estes rios de transparência extrema funcionavam exclusivamente como refúgios ociosos de fim de semana para a elite das antigas fazendas de gado.",
@@ -1659,53 +1372,11 @@
     "categoria": "cultura"
   },
   {
-    "id": 238,
-    "titulo": "A caixa de água do Brasil",
-    "curiosidade": "O Pantanal não se alaga sozinho. A gigantesca bacia do Alto Paraguai tem 64% da sua área no planalto, que funciona como uma autêntica caixa de água e escoa toda a chuva de verão para inundar os 36% que formam a planície pantaneira.",
-    "fonte": "Characterisation of PRNH",
-    "categoria": "geografia"
-  },
-  {
-    "id": 239,
-    "titulo": "A revolução do eucalipto",
-    "curiosidade": "O mapa económico do leste do estado mudou de cor. Municípios como Três Lagoas trocaram vastas áreas de antigas pastagens por milhões de árvores de eucalipto, transformando a cidade na capital global e indiscutível da produção de celulose.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 240,
-    "titulo": "O bioma espremido",
-    "curiosidade": "O MS é famoso pelo Pantanal e Cerrado, mas ainda guarda cerca de 14% de Mata Atlântica autêntica nas porções sul e leste. É a faixa florestal mais pressionada e ameaçada do país, lutando para sobreviver ao avanço da fronteira agrícola.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "geografia"
-  },
-  {
-    "id": 241,
-    "titulo": "A origem sangrenta do mate",
-    "curiosidade": "A fundação das cidades na fronteira sul não teve nada de romântico. Pólos urbanos como Ponta Porã nasceram da exploração brutal e monopolista da erva-mate no início do século XX, com trabalhadores em condições extremas nos acampamentos da floresta.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 242,
-    "titulo": "Ciência no quintal da fazenda",
-    "curiosidade": "As Reservas Particulares (RPPNs) não servem apenas para o turismo. Dados oficiais mostram que os fazendeiros de MS criam estas áreas protegidas com um foco primário na pesquisa científica e na conservação rigorosa da biodiversidade nativa.",
-    "fonte": "Characterisation of PRNH",
-    "categoria": "geografia"
-  },
-  {
     "id": 243,
     "titulo": "O relógio das monções",
     "curiosidade": "A parte central de MS vive um clima quase de monções. Isso significa um verão incrivelmente chuvoso seguido de um inverno com uma seca curta e afiada, um ritmo biológico de extremos que dita com exatidão a janela de plantio do agronegócio.",
     "fonte": "Climate Regionalization in Mato Grosso do Sul (SciELO)",
     "categoria": "geografia"
-  },
-  {
-    "id": 244,
-    "titulo": "A biotecnologia dos povos originários",
-    "curiosidade": "Muito antes de a farinha de trigo chegar ao estado, as nações indígenas Guarani e Terena já dominavam processos complexos para extrair e purificar o polvilho da mandioca brava (venenosa), criando as bases alimentares rústicas para a atual chipa.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "historia"
   },
   {
     "id": 245,
@@ -1736,39 +1407,11 @@
     "categoria": "cultura"
   },
   {
-    "id": 249,
-    "titulo": "O milagre sanitário de Corumbá",
-    "curiosidade": "Corumbá tem o maior rebanho bovino do Brasil a pastar ao lado de javalis e onças. Mesmo com essa mistura selvagem arriscada, o MS blindou a sua economia agrária e não regista qualquer caso de febre aftosa no território há mais de 15 anos.",
-    "fonte": "Risk of resident wildlife as source of disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 250,
-    "titulo": "A capital que puxa a inovação",
-    "curiosidade": "Dourados, com quase um quarto de milhão de habitantes, é muito mais do que terra de plantio. A cidade consolidou-se como o grande motor tecnológico e o pólo universitário que injeta pesquisa e sustenta o desenvolvimento pesado da porção sul do estado.",
-    "fonte": "Climate: Mato Grosso do Sul in Brazil / Livro História de MS",
-    "categoria": "economia"
-  },
-  {
     "id": 251,
     "titulo": "A rota dos jacarés de estrada",
     "curiosidade": "Nas estradas de terra que cortam o Pantanal, é comum ver jacarés a apanhar sol nas margens após as chuvas. Eles aproveitam o calor retido no solo para regular a temperatura corporal, exigindo atenção redobrada dos condutores.",
     "fonte": "Risk of resident wildlife as source of disease / Biodiversidade em MS",
     "categoria": "fauna"
-  },
-  {
-    "id": 252,
-    "titulo": "O berço do ecoturismo nacional",
-    "curiosidade": "Bonito não virou o principal polo de ecoturismo do Brasil por acaso. A cidade transformou-se num modelo mundial ao impor regras rígidas de controlo de visitantes e sustentabilidade nos rios de águas cristalinas.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "turismo"
-  },
-  {
-    "id": 253,
-    "titulo": "A tecelagem secreta das águas",
-    "curiosidade": "O fundo dos rios de Bonito brilha com um tom azulado intenso devido à altíssima concentração de calcário em suspensão, que interage com a luz solar e atua como um purificador natural instantâneo.",
-    "fonte": "Tourist Regions / Guia de Bonito MS",
-    "categoria": "geografia"
   },
   {
     "id": 254,
@@ -1785,20 +1428,6 @@
     "categoria": "fauna"
   },
   {
-    "id": 256,
-    "titulo": "A ponte ferroviária histórica sobre o Paraná",
-    "curiosidade": "A antiga linha férrea que unia São Paulo ao Mato Grosso do Sul exigiu obras faraónicas de engenharia sobre o rio Paraná, transformando o transporte de cargas e passageiros no início do século passado.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 257,
-    "titulo": "O império da celulose em Três Lagoas",
-    "curiosidade": "Três Lagoas deixou de ser apenas a cidade das águas doces para se assumir como um gigante mundial da indústria de papel, substituindo antigas pastagens por milhões de árvores de eucalipto.",
-    "fonte": "Climate: Mato Grosso do Sul in Brazil / Facts for Kids",
-    "categoria": "economia"
-  },
-  {
     "id": 258,
     "titulo": "O mistério arqueológico de Alcinópolis",
     "curiosidade": "O município de Alcinópolis é considerado a capital da arte rupestre no MS, abrigando dezenas de abrigos rochosos com pinturas milenares deixadas pelos povos originários que habitaram os cânions do norte do estado.",
@@ -1811,13 +1440,6 @@
     "curiosidade": "No início do século XX, portos fluviais improvisados nas margens do rio Paraguai, como Porto Murtinho, movimentavam milhões com a exportação em massa de erva-mate para a bacia platina.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
-  },
-  {
-    "id": 260,
-    "titulo": "O sotaque que mistura três mundos",
-    "curiosidade": "O falar sul-mato-grossense é rico em termos que fundem o português com o guarani e o espanhol, criando expressões únicas usadas no dia a dia do campo e da cidade, como o famoso \"chake\" para alertar sobre o perigo.",
-    "fonte": "Taxonomia Cultural e Ecológica de MS",
-    "categoria": "cultura"
   },
   {
     "id": 261,
@@ -1841,53 +1463,11 @@
     "categoria": "historia"
   },
   {
-    "id": 264,
-    "titulo": "O santuário das onças na Serra do Amolar",
-    "curiosidade": "A Serra do Amolar, na fronteira oeste do Pantanal, funciona como um reduto montanhoso inalcançável onde as onças-pintadas encontram refúgio seguro durante as grandes cheias sazonais da planície.",
-    "fonte": "Pantanal Conservation Area (World Heritage Outlook)",
-    "categoria": "fauna"
-  },
-  {
-    "id": 265,
-    "titulo": "O doce de mamão que desafia o fogo",
-    "curiosidade": "O tradicional doce de mamão verde enrolado da região exige uma mestria artesanal rigorosa: a fruta deve ser colhida antes de amadurecer para que o látex natural atue como cola, impedindo que os rolinhos se desmanchem na calda.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
     "id": 266,
     "titulo": "O refúgio dos índios cavaleiros",
     "curiosidade": "Os Kadiwéu são historicamente conhecidos como os \"índios cavaleiros\" do Pantanal. O povo herdou essa alcunha devido à sua impressionante habilidade com cavalos e à tática de combate a cavalo que os tornou implacáveis na defesa do seu território durante séculos de conflitos na fronteira.",
     "fonte": "Wild Expedition MS / Cartilha Patrimônio Cultural",
     "categoria": "cultura"
-  },
-  {
-    "id": 267,
-    "titulo": "O trânsito livre das ariranhas",
-    "curiosidade": "As ariranhas, conhecidas como os lobos dos rios pantaneiros, vivem em grupos familiares altamente organizados. Elas são tão territorialistas e corajosas que conseguem expulsar jacarés e até onças-pintadas das margens dos rios onde pescam em comunidade.",
-    "fonte": "Hidrovia Report - Wetland Hydrology",
-    "categoria": "fauna"
-  },
-  {
-    "id": 268,
-    "titulo": "A capital mundial da celulose de eucalipto",
-    "curiosidade": "Três Lagoas transformou-se radicalmente nas últimas décadas. A cidade deixou de ser famosa apenas pelas suas lagoas naturais para assumir o título indiscutível de capital global da celulose, abrigando algumas das maiores fábricas multinacionais de papel do mundo.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 269,
-    "titulo": "O chamamé que veio da Argentina",
-    "curiosidade": "Embora o sertanejo domine as rádios, o chamamé é a verdadeira alma boémia das fronteiras do estado. Trazido pelos vizinhos argentinos e paraguaios, o ritmo de acordeão e arrasta-pé é o prato principal dos bailes tradicionais do interior de MS.",
-    "fonte": "Wild Expedition MS / Regional Cuisine",
-    "categoria": "cultura"
-  },
-  {
-    "id": 270,
-    "titulo": "O tanque vivo do cerrado",
-    "curiosidade": "O tatu-canastra é o maior tatu do planeta e pode ultrapassar os 50 kg. Com garras frontais impressionantes, ele escava abrigos subterrâneos tão colossais que acabam por servir de moradia segura para dezenas de outras espécies que fogem dos predadores.",
-    "fonte": "Hidrovia Report / Mammals of Mato Grosso",
-    "categoria": "fauna"
   },
   {
     "id": 271,
@@ -1918,32 +1498,11 @@
     "categoria": "geografia"
   },
   {
-    "id": 275,
-    "titulo": "A artéria asfáltica do agronegócio",
-    "curiosidade": "A rodovia BR-163 funciona como a verdadeira espinha dorsal logística de Mato Grosso do Sul. É por este corredor rodoviário que escoa diariamente grande parte da produção recorde de grãos e carne que abastece os portos de exportação do país.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
     "id": 276,
     "titulo": "O grafite que colore a capital",
     "curiosidade": "Campo Grande esconde uma contradição urbana fascinante sob a sua fama de terra do sertanejo. A cidade abriga um movimento de arte urbana e grafite extremamente vibrante e respeitado nacionalmente, impulsionado por coletivos locais como o Terreo Crew e Tox.",
     "fonte": "Hip Hop no Mato Grosso do Sul + Dicas (Per Raps)",
     "categoria": "cultura"
-  },
-  {
-    "id": 277,
-    "titulo": "Os donos de terras que viraram cientistas",
-    "curiosidade": "O programa estadual de Reservas Particulares do Património Natural (RPPNs) mudou a postura de muitos fazendeiros. Em vez de focarem apenas na pecuária, dezenas de proprietários voluntariaram-se para transformar partes das suas terras em laboratórios vivos para pesquisa científica.",
-    "fonte": "History of Private Land Conservation (WWF Brasil)",
-    "categoria": "geografia"
-  },
-  {
-    "id": 278,
-    "titulo": "O gigante nadador dos alagados",
-    "curiosidade": "O cervo-do-pantanal é o maior animal da sua espécie na América do Sul. Para sobreviver nas planícies alagadas sem afundar na lama, os seus cascos possuem membranas interdigitais desenvolvidas que funcionam quase como pequenas raquetes de natação.",
-    "fonte": "Programa Cerrado Pantanal (WWF)",
-    "categoria": "fauna"
   },
   {
     "id": 279,
@@ -1953,69 +1512,6 @@
     "categoria": "historia"
   },
   {
-    "id": 280,
-    "titulo": "O relógio invisível da flora do cerrado",
-    "curiosidade": "A vegetação do Cerrado em MS possui adaptações de sobrevivência impressionantes. A maioria das plantas arbustivas desenvolve raízes subterrâneas profundas e cascas grossas e corticosas, capazes de resistir e renascer rapidamente após os incêndios naturais.",
-    "fonte": "Threats to the Cerrado (ISPN)",
-    "categoria": "flora"
-  },
-  {
-    "id": 281,
-    "titulo": "O filtro natural de calcário",
-    "curiosidade": "A transparência impressionante dos rios de Bonito não é feitiço, é geologia pura. A água está carregada de calcário em suspensão, que atua como um agente químico natural capaz de aglomerar e puxar qualquer impureza diretamente para o fundo do leito.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS / Guia de Bonito",
-    "categoria": "geografia"
-  },
-  {
-    "id": 282,
-    "titulo": "O gigante silencioso do pântano",
-    "curiosidade": "O tuiuiú é a ave símbolo incontestável do Pantanal. Com uma envergadura que pode ultrapassar os dois metros e meio, constrói ninhos colossais no topo das árvores que chegam a pesar centenas de quilos, sendo reutilizados pelo mesmo casal ano após ano.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "fauna"
-  },
-  {
-    "id": 283,
-    "titulo": "A força tecnológica de Dourados",
-    "curiosidade": "Dourados não vive apenas da sombra de Campo Grande. O município consolida-se como um motor industrial e tecnológico pesado, liderando a pesquisa científica agrária e a produção de grãos no sul do estado.",
-    "fonte": "Climate: Mato Grosso do Sul in Brazil / Facts for Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 284,
-    "titulo": "O festival da fruta relâmpago",
-    "curiosidade": "Em novembro, a cidade de Bonito veste-se a festear a guavira. O Festival da Guavira reúne moradores e turistas para celebrar a safra curtíssima desta fruta nativa do cerrado, transformando o fruto em doces, licores e sorvetes.",
-    "fonte": "Guavira - Slow Food Brasil / Acqua Viagens",
-    "categoria": "cultura"
-  },
-  {
-    "id": 285,
-    "titulo": "O charme Art Déco no asfalto quente",
-    "curiosidade": "O centro histórico de Campo Grande guarda uma herança arquitetónica surpreendente. Edifícios e casarões erguidos na primeira metade do século XX ostentam as linhas elegantes e geométricas do estilo Art Déco, impulsionadas pela chegada da ferrovia.",
-    "fonte": "Cultura Urbana e Lendas Urbanas de MS",
-    "categoria": "historia"
-  },
-  {
-    "id": 286,
-    "titulo": "A autoestrada biológica da fronteira oeste",
-    "curiosidade": "A faixa oeste do Pantanal funciona como um corredor ecológico vital. Espécies raras e animais em trânsito usam esta zona de transição montanhosa para se moverem em segurança entre a Floresta Amazónica e a Mata Atlântica.",
-    "fonte": "The impact of Protected Areas on Pantaneiro Communities",
-    "categoria": "fauna"
-  },
-  {
-    "id": 287,
-    "titulo": "A caixa de água do Pantanal",
-    "curiosidade": "O Pantanal não se inunda por magia própria. A Bacia do Alto Paraguai descarrega toda a força das chuvas do planalto através de rios caudalosos, atuando como o sistema de bombagem que alaga a planície todos os anos.",
-    "fonte": "Biodiversidade e Conservação em MS / Characterisation of PRNH",
-    "categoria": "geografia"
-  },
-  {
-    "id": 288,
-    "titulo": "O santuário protegido do Buraco das Araras",
-    "curiosidade": "O Buraco das Araras, em Jardim, é muito mais do que um abismo de calcário. A dolina gigantesca transformou-se num santuário ecológico intocável onde centenas de araras criam ninhos seguros nas paredes vermelhas da cratera.",
-    "fonte": "Tourism Cares Maps / Buraco das Araras",
-    "categoria": "turismo"
-  },
-  {
     "id": 289,
     "titulo": "O pastel boliviano de Corumbá",
     "curiosidade": "A culinária de fronteira tem estrelas improváveis. Em Corumbá, a Saltenha tornou-se o salgado de rua mais cobiçado: uma massa assada ligeiramente adocicada que esconde um recheio picante e suculento de frango ou carne com sotaque andino.",
@@ -2023,165 +1519,11 @@
     "categoria": "gastronomia"
   },
   {
-    "id": 290,
-    "titulo": "O escudo sanitário intacto",
-    "curiosidade": "Apesar da convivência diária e próxima entre o gado comercial e a fauna selvagem do Pantanal, o estado ostenta um registo de excelência internacional: está há mais de 15 anos sem qualquer foco registado de febre aftosa.",
-    "fonte": "Risk of resident wildlife as the source of foot-and-mouth disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 291,
-    "titulo": "O exército invisível da noite",
-    "curiosidade": "A biodiversidade de mamíferos no estado esconde surpresas microscópicas e voadoras. Apenas o grupo dos morcegos conta com dezenas de espécies catalogadas nos biomas locais, desempenhando um papel fundamental na polinização e controlo de pragas.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "fauna"
-  },
-  {
-    "id": 292,
-    "titulo": "Os portos do ouro verde",
-    "curiosidade": "Antes da supremacia da soja, a economia de MS girava à volta da erva-mate. Portos fluviais improvisados nas margens do rio Paraguai, como Porto Murtinho, movimentavam riquezas colossais ao escoar o \"ouro verde\" para a bacia platina.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 293,
-    "titulo": "A floresta de eucalipto que mudou o leste",
-    "curiosidade": "A paisagem no leste do estado transformou-se radicalmente. Municípios como Três Lagoas trocaram velhas pastagens extensivas por milhões de árvores de eucalipto, assumindo-se como o polo global da indústria de celulose.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 294,
-    "titulo": "A montanha de ferro no meio do pântano",
-    "curiosidade": "O Maciço do Urucum, situado a sul de Corumbá, ergue-se como o ponto mais alto do estado. No interior desta formação rocosa isolada escondem-se reservas titânicas de ferro e manganês, gerando um debate constante com a conservação ambiental.",
-    "fonte": "Maciço do Urucum (Wikipedia)",
-    "categoria": "geografia"
-  },
-  {
-    "id": 295,
-    "titulo": "A mão feminina na cerâmica ancestral",
-    "curiosidade": "A arte da cerâmica tradicional entre os povos Kadiwéu não permite erros. Sem utilizar moldes ou rascunhos, as mulheres da tribo aplicam padrões geométricos complexos usando pigmentos da terra, perpetuando uma herança cultural milenar.",
-    "fonte": "Cartilha Patrimônio Cultural de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 296,
-    "titulo": "O berço do ecoturismo fluvial",
-    "curiosidade": "Os rios de Bonito encantam pela clareza absoluta, o que acontece porque a água passa por rochas de calcário que funcionam como um filtro químico natural, aglomerando todas as impurezas e levando-as para o fundo.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "turismo"
-  },
-  {
-    "id": 297,
-    "titulo": "A planta que flutua e aguenta peso",
-    "curiosidade": "As imensas folhas da Vitória-régia no Pantanal são tão resistentes que conseguem sustentar o peso de pequenas aves, como a jaçanã, que aproveita para caminhar sobre a planta à cata de insetos.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "flora"
-  },
-  {
-    "id": 298,
-    "titulo": "O festival que celebra a guavira",
-    "curiosidade": "Em novembro, a cidade de Bonito realiza o Festival da Guavira, um evento oficial que celebra a colheita da fruta símbolo do estado através de pratos típicos, licores e intercâmbio cultural.",
-    "fonte": "Guavira - Slow Food Brasil / Acqua Viagens",
-    "categoria": "cultura"
-  },
-  {
-    "id": 299,
-    "titulo": "A ponte rodoferroviária gigante",
-    "curiosidade": "A ligação entre o MS e o estado de São Paulo no município de Aparecida do Taboado é feita por uma colossal ponte rodoferroviária que cruza a imensidão das águas do Rio Paraná.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "economia"
-  },
-  {
-    "id": 300,
-    "titulo": "O som rústico da Viola de Cocho",
-    "curiosidade": "A autêntica Viola de Cocho do Pantanal é esculpida à mão a partir de um único bloco de madeira maciça, exatamente com a mesma técnica utilizada para fazer o comedouro de animais nas fazendas.",
-    "fonte": "Cartilha Patrimônio Cultural de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 301,
-    "titulo": "O rebanho que divide espaço com onças",
-    "curiosidade": "O município de Corumbá detém um dos maiores rebanhos bovinos do país, criado de forma extensiva em pastos nativos onde o gado convive lado a lado com onças-pintadas e a fauna pantaneira.",
-    "fonte": "Risk of resident wildlife as source of disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 302,
-    "titulo": "A força invisível dos morcegos",
-    "curiosidade": "A diversidade de mamíferos em MS inclui dezenas de espécies de morcegos catalogadas nos biomas locais, que desempenham um papel ecológico absolutamente essencial na polinização e no controlo de insetos.",
-    "fonte": "Biodiversidade e Conservação em MS",
-    "categoria": "fauna"
-  },
-  {
-    "id": 303,
-    "titulo": "O estado que quase teve outro nome",
-    "curiosidade": "Durante os debates políticos que antecederam a divisão em 1977, nomes como \"Estado do Pantanal\" e \"Estado de Maracaju\" foram fortemente cogitados antes de oficializarem Mato Grosso do Sul.",
-    "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
-    "categoria": "historia"
-  },
-  {
-    "id": 304,
-    "titulo": "A tradição milenar dos Kadiwéu",
-    "curiosidade": "Conhecidos como os índios cavaleiros, os Kadiwéu mantêm viva a tradição de produzir cerâmicas e pinturas corporais com padrões geométricos complexos feitos à base de pigmentos naturais da terra.",
-    "fonte": "Wild Expedition MS / Cartilha Patrimônio Cultural",
-    "categoria": "cultura"
-  },
-  {
-    "id": 305,
-    "titulo": "A sopa que não é caldo",
-    "curiosidade": "A tradicional Sopa Paraguaia servida nos churrascos locais não é um prato líquido, mas sim um bolo salgado denso feito à base de milho verde ralado, queijo e cebola.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
-    "id": 306,
-    "titulo": "O refúgio subterrâneo de Alcinópolis",
-    "curiosidade": "Conhecida como a capital da arte rupestre do estado, Alcinópolis esconde em seus cânions abrigos rochosos com pinturas milenares deixadas pelos antigos habitantes da região.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "historia"
-  },
-  {
-    "id": 307,
-    "titulo": "O algodão e a celulose do leste",
-    "curiosidade": "Municípios como Três Lagoas transformaram radicalmente a economia regional ao converter vastas áreas de pastagens degradadas em plantações industriais voltadas para a produção de celulose.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 308,
-    "titulo": "A fúria do frio polar",
-    "curiosidade": "Embora o estado seja sinónimo de calor tropical, frentes frias vindas do sul do continente podem provocar quedas drásticas de temperatura, registando mínimas abaixo de 8°C em poucas horas.",
-    "fonte": "The most intense cold of April 2026",
-    "categoria": "geografia"
-  },
-  {
-    "id": 309,
-    "titulo": "O santuário das araras vermelhas",
-    "curiosidade": "O Buraco das Araras, em Jardim, é uma gigantesca dolina de calcário com cerca de 100 metros de profundidade que se transformou num refúgio seguro de nidificação para aves silvestres.",
-    "fonte": "Tourism Cares Maps / Buraco das Araras",
-    "categoria": "turismo"
-  },
-  {
-    "id": 310,
-    "titulo": "O império da erva-mate",
-    "curiosidade": "No início do século XX, a extração massiva de erva-mate impulsionou o surgimento de cidades de fronteira como Ponta Porã e Porto Murtinho, movimentando rotas comerciais fluviais intensas.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
     "id": 311,
     "titulo": "O rio que some no meio do nada",
     "curiosidade": "O rio Apa, que desenha parte da fronteira norte do estado com o Paraguai, tem trechos onde o volume de água diminui drasticamente em épocas de estiagem, criando um visual impressionante de leitos de pedra expostos no meio do cerrado.",
     "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
     "categoria": "geografia"
-  },
-  {
-    "id": 312,
-    "titulo": "A verdadeira pátria do tereré",
-    "curiosidade": "Enquanto o sul do país toma o chimarrão quente, o Mato Grosso do Sul transformou o tereré em patrimônio cultural vivaço. Beber a erva-mate com água bem gelada é o ritual obrigatório para aguentar o calorão de mais de 40°C na lida diária.",
-    "fonte": "Mato Grosso do Sul (State) - Mapy.com",
-    "categoria": "cultura"
   },
   {
     "id": 313,
@@ -2198,25 +1540,11 @@
     "categoria": "cultura"
   },
   {
-    "id": 315,
-    "titulo": "O bicho mais forte do rio",
-    "curiosidade": "As ariranhas do Pantanal não são brincalhonas quando o assunto é território. Com uma força assustadora e hábitos cooperativos de caça, elas conseguem botar para correr jacarés inteiros que ousem invadir o espaço delas.",
-    "fonte": "Hidrovia Report - Wetland Hydrology",
-    "categoria": "fauna"
-  },
-  {
     "id": 316,
     "titulo": "A herança militar de Corumbá",
     "curiosidade": "O Forte de Coimbra, à beira do rio Paraguai, não é só uma construção antiga. Ele foi palco de batalhas históricas cruciais durante a Guerra do Paraguai, resistindo a cercos violentos e garantindo a soberania brasileira na fronteira oeste.",
     "fonte": "Cartilha Patrimônio Cultural de MS",
     "categoria": "historia"
-  },
-  {
-    "id": 317,
-    "titulo": "O doce de rolinho que exige paciência",
-    "curiosidade": "Fazer o famoso doce de mamão verde enrolado exige técnica e suor na cozinha das fazendas. A fruta tem de ser colhida antes do ponto para que a própria seiva segure os rolinhos firmes na calda quente, sem desmanchar.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
   },
   {
     "id": 318,
@@ -2226,116 +1554,11 @@
     "categoria": "fauna"
   },
   {
-    "id": 319,
-    "titulo": "A rodovia do boi e da soja",
-    "curiosidade": "Esqueça as estradas secundárias. A BR-163 é o verdadeiro coração logístico de MS, cortando o estado de ponta a ponta e escoando a produção recorde de grãos e carne direto para os grandes centros de exportação.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 320,
-    "titulo": "O som da viola que esculpe a madeira",
-    "curiosidade": "A viola de cocho pantaneira tem uma pegada única porque o corpo dela não é montado com colagens: o artesão cava um único tronco bruto de madeira maciça até dar formato ao instrumento que embala o cururu e o siriri.",
-    "fonte": "Cartilha Patrimônio Cultural de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 321,
-    "titulo": "O ouro verde que fundou cidades",
-    "curiosidade": "Antes da explosão da pecuária moderna e da soja, a economia de MS girava inteira em torno da extração braçal da erva-mate, o que deu origem a vilarejos remotos que hoje são municípios importantes como Ponta Porã.",
-    "fonte": "Livro História do Mato Grosso do Sul",
-    "categoria": "historia"
-  },
-  {
-    "id": 322,
-    "titulo": "O colosso de papel e celulose",
-    "curiosidade": "A cidade de Três Lagoas virou o jogo econômico nas últimas décadas. O município trocou pastagens antigas por milhões de árvores de eucalipto e hoje é um dos maiores polos globais de exportação de celulose.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 323,
-    "titulo": "O santuário das aves coloridas",
-    "curiosidade": "O Buraco das Araras, em Jardim, atrai fotógrafos do mundo inteiro. A cratera gigante de calcário abriga centenas de araras vermelhas que voam livremente em segurança nas profundidades do abismo verde.",
-    "fonte": "Tourism Cares Maps / Buraco das Araras",
-    "categoria": "turismo"
-  },
-  {
     "id": 324,
     "titulo": "A chipa quentinha na beira da estrada",
     "curiosidade": "Parar na estrada pelo interior de MS e comer uma chipa recém-saída do forno, acompanhada de um café preto forte, é um dos rituais mais tradicionais para quem cruza as rodovias do estado.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
-  },
-  {
-    "id": 325,
-    "titulo": "O gigante escondido sob o solo",
-    "curiosidade": "Além da beleza visível na superfície, grande parte do território sul-mato-grossense repousa sobre uma das maiores reservas de água doce subterrânea do planeta, o Aquífero Guarani, garantindo a segurança hídrica da região.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "geografia"
-  },
-  {
-    "id": 326,
-    "titulo": "O ritmo que cruza a fronteira",
-    "curiosidade": "O chamamé e o vanerão não tocam só nos bailes do interior. Estes ritmos animados com acordeão vieram direto da Argentina e do Paraguai para virar a banda sonora oficial das festas tradicionais do nosso estado.",
-    "fonte": "Wild Expedition MS / Regional Cuisine",
-    "categoria": "cultura"
-  },
-  {
-    "id": 327,
-    "titulo": "A capital do ecoturismo consciente",
-    "curiosidade": "Bonito não faz sucesso à toa. A cidade criou um sistema rigoroso de controle de vagas em cada atração para garantir que a quantidade de turistas nunca destrua a delicada pureza dos rios de calcário.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "turismo"
-  },
-  {
-    "id": 329,
-    "titulo": "A lenda do monstro no lago universitário",
-    "curiosidade": "A lenda de que existe uma criatura gigante no Lago do Amor, na UFMS, ganha força porque moradores e estudantes já avistaram jacarés e sucuris de verdade passeando por lá.",
-    "fonte": "Cultura Urbana e Lendas Urbanas de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 331,
-    "titulo": "O escudo contra a febre aftosa",
-    "curiosidade": "Mesmo com o gado pastando solto no meio de animais silvestres no Pantanal, o Mato Grosso do Sul é um exemplo sanitário impecável e está há mais de 15 anos sem registrar nenhum foco de febre aftosa.",
-    "fonte": "Risk of resident wildlife as source of disease",
-    "categoria": "economia"
-  },
-  {
-    "id": 332,
-    "titulo": "O pulso do rap indígena em Dourados",
-    "curiosidade": "Longe da capital, Dourados virou um polo da cultura independente e revelou o Brô MCs, o primeiro grupo de rap indígena do país que usa a batida pesada para defender a demarcação de terras.",
-    "fonte": "Cultura Urbana e Lendas Urbanas de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 333,
-    "titulo": "O balé das araras no abismo",
-    "curiosidade": "O Buraco das Araras, em Jardim, é uma cratera gigantesca de calcário com quase 100 metros de profundidade que se transformou num santuário intocável de nidificação para centenas de araras vermelhas.",
-    "fonte": "Tourism Cares Maps / Buraco das Araras",
-    "categoria": "turismo"
-  },
-  {
-    "id": 334,
-    "titulo": "A sopa que veio de um erro histórico",
-    "curiosidade": "A famosa Sopa Paraguaia não tem nada de líquida. A lenda diz que a receita virou um bolo salgado denso de milho e queijo por causa de um descuido nas panelas durante os acampamentos da Guerra do Paraguai.",
-    "fonte": "A Gastronomia do MS",
-    "categoria": "gastronomia"
-  },
-  {
-    "id": 336,
-    "titulo": "A árvore que vira instrumento musical",
-    "curiosidade": "A madeira da árvore da guavira é tão densa, compacta e resistente que os artesãos tradicionais usam o tronco do arbusto para fabricar cabos de ferramentas pesadas e até violas.",
-    "fonte": "GUABIROBA, GUABIRÁ (Documentário)",
-    "categoria": "cultura"
-  },
-  {
-    "id": 337,
-    "titulo": "O motor das águas do Pantanal",
-    "curiosidade": "O Pantanal não inunda sozinho. A bacia do Alto Paraguai descarrega o volume pesado das chuvas que caem lá no planalto, agindo como uma caixa d'água natural que afoga a planície todo ano.",
-    "fonte": "Characterisation of PRNH / Biodiversidade em MS",
-    "categoria": "geografia"
   },
   {
     "id": 338,
@@ -2345,27 +1568,6 @@
     "categoria": "gastronomia"
   },
   {
-    "id": 339,
-    "titulo": "A força das mulheres na cerâmica",
-    "curiosidade": "Entre os povos Kadiwéu e Terena, a arte de moldar o barro e pintar padrões geométricos complexos sem usar nenhum rascunho é uma tradição sagrada passada exclusivamente de mãe para filha.",
-    "fonte": "Cartilha Patrimônio Cultural de MS",
-    "categoria": "cultura"
-  },
-  {
-    "id": 340,
-    "titulo": "A rodovia que corta o estado de norte a sul",
-    "curiosidade": "A BR-163 é a grande artéria de asfalto que sustenta o desenvolvimento de MS, sendo o caminho obrigatório por onde escoa a montanha de soja e carne que alimenta o mercado de exportação.",
-    "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 341,
-    "titulo": "O rio que seca e vira pedra",
-    "curiosidade": "O rio Apa, que desenha parte da divisa norte com o Paraguai, tem trechos que reduzem tanto o volume na estiagem que deixam leitos inteiros de rocha expostos no meio do cerrado.",
-    "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
-    "categoria": "geografia"
-  },
-  {
     "id": 356,
     "titulo": "O rio que nasce limpo e some na rocha",
     "curiosidade": "Na Serra da Bodoquena, vários rios cristalinos desaparecem repentinamente em sumidouros de calcário e voltam a reaparecer quilômetros adiante, revelando a complexa rede de cavernas subterrâneas da região.",
@@ -2373,38 +1575,10 @@
     "categoria": "geografia"
   },
   {
-    "id": 357,
-    "titulo": "O ritmo acelerado do vanerão nas fazendas",
-    "curiosidade": "O vanerão veio do sul do país na bagagem dos produtores rurais e transformou-se em febre nos bailes de galpão e festas de laço do interior de Mato Grosso do Sul.",
-    "fonte": "Regional Cuisine of MS / Wild Expedition",
-    "categoria": "cultura"
-  },
-  {
-    "id": 358,
-    "titulo": "O refúgio ecológico da Serra do Amolar",
-    "curiosidade": "A Serra do Amolar, na fronteira oeste, é uma fortaleza de rocha isolada que serve de rota de fuga e refúgio vital para a fauna do Pantanal durante o período das grandes cheias.",
-    "fonte": "Pantanal Conservation Area (World Heritage Outlook)",
-    "categoria": "geografia"
-  },
-  {
-    "id": 359,
-    "titulo": "A árvore que fornece remédio e corante",
-    "curiosidade": "Além do fruto e da madeira resistente, partes da árvore da guavira e de plantas nativas vizinhas eram usadas historicamente pelas comunidades locais para infusões medicinais e tingimento natural.",
-    "fonte": "GUABIRÁ (Documentário) / Slow Food Brasil",
-    "categoria": "flora"
-  },
-  {
     "id": 360,
     "titulo": "O aeroporto que liga o coração do estado",
     "curiosidade": "O Aeroporto Internacional de Campo Grande funciona como o principal portal de entrada e centro logístico para turistas que buscam desbravar tanto a capital quanto os encantos naturais do Pantanal.",
     "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "economia"
-  },
-  {
-    "id": 361,
-    "titulo": "O império do gado de corte em Corumbá",
-    "curiosidade": "Corumbá não é forte apenas pelo tamanho territorial; o município lidera nacionalmente o ranking de rebanho bovino criado de forma extensiva em pastagens totalmente nativas.",
-    "fonte": "Risk of resident wildlife as the source of foot-and-mouth disease",
     "categoria": "economia"
   },
   {
@@ -2422,20 +1596,6 @@
     "categoria": "geografia"
   },
   {
-    "id": 364,
-    "titulo": "A ponte que encurtou caminhos para São Paulo",
-    "curiosidade": "A construção da grandiosa ponte rodoferroviária sobre o rio Paraná mudou para sempre a história logística de MS, acabando com o isolamento terrestre em relação ao estado paulista.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "economia"
-  },
-  {
-    "id": 365,
-    "titulo": "O festival que valoriza a cultura urbana",
-    "curiosidade": "O MS Dance Fest consolidou-se como o maior ponto de encontro da dança e da cultura urbana no estado, reunindo batalhas de break, oficinas e talentos de todo o país na capital.",
-    "fonte": "MS Dance Fest 2025",
-    "categoria": "cultura"
-  },
-  {
     "id": 366,
     "titulo": "O segredo da farinha de mandioca na cozinha pantaneira",
     "curiosidade": "A farinha de mandioca produzida nas comunidades locais é o par perfeito para engrossar caldos de piranha e acompanhar pratos robustos como o arroz carreteiro nas comitivas de peões.",
@@ -2447,20 +1607,6 @@
     "titulo": "O corredor verde da rodovia BR-163",
     "curiosidade": "Cortando o estado de norte a sul, a rodovia BR-163 não serve apenas para escoar grãos, mas evidencia a transição impressionante entre as áreas de lavoura intensiva e os remanescentes de vegetação nativa.",
     "fonte": "Mato Grosso do Sul Facts For Kids",
-    "categoria": "geografia"
-  },
-  {
-    "id": 368,
-    "titulo": "A riqueza oculta dos aquíferos subterrâneos",
-    "curiosidade": "Grande parte da estabilidade hídrica que abastece as cidades e o turismo ecológico em MS depende de um sistema subterrâneo robusto conectado a grandes reservas aquíferas da América do Sul.",
-    "fonte": "Tourist Regions - Fundação de Turismo de MS",
-    "categoria": "geografia"
-  },
-  {
-    "id": 369,
-    "titulo": "O desafio de proteger a Mata Atlântica no estado",
-    "curiosidade": "Embora menos famosa que o Pantanal, a faixa de Mata Atlântica localizada no leste e sul sul-mato-grossense é uma prioridade absoluta de conservação devido ao seu alto índice de espécies endêmicas ameaçadas.",
-    "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "geografia"
   },
   {

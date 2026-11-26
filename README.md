@@ -1,6 +1,6 @@
 # API Curiosidades MS
 
-API pública REST/JSON com 368 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
+API pública REST/JSON com 246 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
 item aleatório e um widget para embutir em sites. Node puro, sem dependências.
 
 ```bash
@@ -80,7 +80,7 @@ Lista paginada, com busca opcional.
 As categorias e quantas curiosidades cada uma tem:
 
 ```json
-{ "success": true, "data": [{ "slug": "cultura", "total": 67 }, ...] }
+{ "success": true, "data": [{ "slug": "cultura", "total": 45 }, ...] }
 ```
 
 ```bash

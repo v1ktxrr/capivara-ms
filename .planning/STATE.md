@@ -2,7 +2,7 @@
 
 ## Current Status
 - **Status**: Completed / Delivered
-- **Total Curiosities**: 368 items extracted and sanitized in `src/data/curiosidades.json`
+- **Total Curiosities**: 246 items extracted and sanitized in `src/data/curiosidades.json`
 - **Tests**: 100% Passing (`node test.js`)
 - **Deliverables**:
   - Extractor: `scripts/parse_rtf.py`
