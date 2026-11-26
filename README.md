@@ -1,6 +1,6 @@
 # cAPIvara MS
 
-API pública e aberta (REST/JSON) com 264 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
+API pública e aberta (REST/JSON) com 347 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
 item aleatório e um widget para embutir em sites. Node puro, sem dependências.
 
 ```bash
@@ -80,7 +80,7 @@ Lista paginada, com busca opcional.
 As categorias e quantas curiosidades cada uma tem:
 
 ```json
-{ "success": true, "data": [{ "slug": "cultura", "total": 47 }, ...] }
+{ "success": true, "data": [{ "slug": "cultura", "total": 50 }, ...] }
 ```
 
 ```bash

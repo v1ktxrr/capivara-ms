@@ -1864,5 +1864,669 @@
     "fonte": "Papéis Avulsos de Zoologia (USP)",
     "fonte_url": "https://revistas.usp.br/paz/article/view/193961",
     "categoria": "fauna"
+  },
+  {
+    "id": 404,
+    "titulo": "Orquídea batizada em homenagem a servidor de Coxim",
+    "curiosidade": "Em 2003, o servidor da UFMS Marcílio Lopo encontrou uma orquídea desconhecida numa fazenda entre Coxim e Alcinópolis. A planta era inédita para a ciência e foi batizada como Prosthechea marciliana em sua homenagem.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/servidor-de-coxim-lanca-livro-apos-descobrir-nova-especie-de-orquidea/",
+    "categoria": "flora"
+  },
+  {
+    "id": 405,
+    "titulo": "Planta inédita descoberta no Morro do Urucum",
+    "curiosidade": "Uma espécie de planta leguminosa desconhecida pela botânica foi descoberta e descrita em Mato Grosso do Sul, na região do Morro do Urucum, em Corumbá. Ela recebeu o nome científico de Mimosa ferricola.",
+    "fonte": "Revista Hoehnea (SciELO)",
+    "fonte_url": "https://www.scielo.br/j/hoehnea/a/FqmCH8sFY8tHscMTWTfmSbK/?lang=pt",
+    "categoria": "flora"
+  },
+  {
+    "id": 406,
+    "titulo": "O jequitibá do centenário na Praça Ary Coelho",
+    "curiosidade": "Na entrada da Praça Ary Coelho, em Campo Grande, vive um jequitibá plantado em 7 de setembro de 1922 para celebrar o centenário da Independência. Famoso por um buraco perfeito no tronco, ele foi tombado em 2023.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/capital/majestoso-jequitiba-de-101-anos-ganha-protecao-ambiental-no-coracao-da-cidade",
+    "categoria": "flora"
+  },
+  {
+    "id": 407,
+    "titulo": "A primeira árvore tombada da capital sul-mato-grossense",
+    "curiosidade": "Um tamboril localizado na Rua da Paz, no bairro Jardim dos Estados, foi a primeira árvore tombada como patrimônio paisagístico de Campo Grande, em 2009. Sua madeira é tradicionalmente usada para esculpir a viola de coxo.",
+    "fonte": "iPatrimônio",
+    "fonte_url": "https://www.ipatrimonio.org/campo-grande-arvore-da-rua-da-paz/",
+    "categoria": "flora"
+  },
+  {
+    "id": 408,
+    "titulo": "Os 22 fícus históricos da Avenida Mato Grosso",
+    "curiosidade": "Entre 1937 e 1957, a prefeitura de Campo Grande plantou árvores asiáticas de Ficus microcarpa nos canteiros centrais da Avenida Mato Grosso. Hoje, 22 exemplares desse corredor verde são protegidos por tombamento municipal desde 2011.",
+    "fonte": "iPatrimônio",
+    "fonte_url": "https://www.ipatrimonio.org/campo-grande-22-ficus-microcarpa-e-canteiros-centrais-da-av-mato-grosso/",
+    "categoria": "flora"
+  },
+  {
+    "id": 409,
+    "titulo": "Alvinho: o único tamanduá-bandeira albino do planeta",
+    "curiosidade": "O único tamanduá-bandeira albino vivo conhecido no mundo mora no Cerrado de Três Lagoas. Batizado de Alvinho, ele é monitorado por GPS a cada 15 dias e já superou todas as expectativas de sobrevivência dos pesquisadores.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/em-ms-animal-mais-raro-do-mundo-supera-expectativa-de-vida-de-pesquisadores",
+    "categoria": "fauna"
+  },
+  {
+    "id": 410,
+    "titulo": "O cascudo que leva o nome de Coxim na ciência",
+    "curiosidade": "Mato Grosso do Sul tem 12 espécies de peixes ameaçadas de extinção segundo o ICMBio. Entre as três criticamente ameaçadas está o cascudo-viola, cujo nome científico, Loricaria coximensis, homenageia o município de Coxim.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/pesquisador-alerta-12-especies-de-peixes-em-rios-de-ms-correm-risco-de-extincao",
+    "categoria": "fauna"
+  },
+  {
+    "id": 411,
+    "titulo": "Seis parques de MS atraíram 635 mil ecoturistas",
+    "curiosidade": "Entre 2015 e 2021, os seis principais destinos estaduais de conservação somaram mais de 635 mil visitantes. A lista inclui os parques do Prosa e Matas do Segredo, na capital, além do Parque das Várzeas do Rio Ivinhema.",
+    "fonte": "Agência de Notícias do Governo de MS",
+    "fonte_url": "https://agenciadenoticias.ms.gov.br/parques-e-unidades-de-conservacao-voltam-aos-roteiros-do-ecoturismo-em-ms/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 412,
+    "titulo": "Rio Verde mistura serra, Pantanal e garimpo histórico",
+    "curiosidade": "Distante 194 km de Campo Grande, Rio Verde de Mato Grosso nasceu do garimpo no início do século XX. Seu território mistura dois terços de serra com um terço de baixo Pantanal, reunindo cachoeiras como Sete Quedas e a gruta do Cateto.",
+    "fonte": "Prefeitura de Rio Verde de Mato Grosso",
+    "fonte_url": "https://www.rioverde.ms.gov.br/pontos-turisticos-2/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 413,
+    "titulo": "MS é o segundo maior produtor de amendoim do Brasil",
+    "curiosidade": "Na terra da soja e do boi, o amendoim cresceu tanto que colocou Mato Grosso do Sul como o 2º maior produtor nacional. O avanço da cultura já atraiu até uma indústria de beneficiamento de R$ 30 milhões para Nova Alvorada do Sul.",
+    "fonte": "SEMADESC - Governo de MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/expansao-do-amendoim-consolida-ms-como-2o-maior-produtor-do-pais-e-atrai-industria-de-r-30-milhoes/",
+    "categoria": "economia"
+  },
+  {
+    "id": 414,
+    "titulo": "Quase metade do etanol de MS já vem do milho",
+    "curiosidade": "Mato Grosso do Sul responde por 13,5% da produção brasileira de etanol, com projeção de 5 bilhões de litros na safra 2025/2026. O dado que chama atenção é que 44% de todo esse biocombustível no estado já é produzido a partir do milho.",
+    "fonte": "SEMADESC - Governo de MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/ms-projeta-safra-recorde-de-etanol-e-reforca-protagonismo-na-bioenergia-durante-a-expocanas/",
+    "categoria": "economia"
+  },
+  {
+    "id": 415,
+    "titulo": "Exportação de minério de Corumbá cresceu 218% em 19 anos",
+    "curiosidade": "A mineração em Corumbá vive um salto silencioso: entre 2006 e 2025, o volume exportado de minério de ferro e manganês subiu 218%. As vendas passaram de 2,89 milhões para 9,19 milhões de toneladas, gerando US$ 436,5 milhões.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/economia/exportacao-de-minerio-impulsiona-economia-de-ms-e-atinge-us-436-5-milhoes",
+    "categoria": "economia"
+  },
+  {
+    "id": 416,
+    "titulo": "Campo Grande no pódio nacional da energia solar",
+    "curiosidade": "Campo Grande ocupa o 3º lugar entre todas as capitais brasileiras em potência instalada de energia solar distribuída, com 327,2 MW. No ranking nacional de geração própria, a capital sul-mato-grossense perde apenas para Brasília e Cuiabá.",
+    "fonte": "G1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2024/12/28/em-menos-de-um-ano-potencia-instalada-de-energia-solar-em-ms-cresce-quase-45percent.ghtml",
+    "categoria": "economia"
+  },
+  {
+    "id": 417,
+    "titulo": "O peso de MS na safra recorde de grãos do país",
+    "curiosidade": "Quando o Brasil bateu o recorde histórico de 346,1 milhões de toneladas de grãos na safra de 2025, Mato Grosso do Sul respondeu sozinho por 8,1% de tudo. O desempenho consolidou o estado como o 6º maior produtor de grãos do país.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/safra-recorde-consolida-ms-entre-os-seis-maiores-produtores-de-graos-do-pais",
+    "categoria": "economia"
+  },
+  {
+    "id": 418,
+    "titulo": "A igrejinha de pau-a-pique da Comunidade Tia Eva",
+    "curiosidade": "Erguida em 1906 em pau-a-pique e só passada para alvenaria em 1919, a Igreja São Benedito da Comunidade Tia Eva é a segunda edificação religiosa mais antiga de Campo Grande. Ela guarda no altar uma imagem esculpida trazida por Tia Eva.",
+    "fonte": "CAU/MS",
+    "fonte_url": "https://www.caums.gov.br/conheca-o-patrimonio-historico-material-de-mato-grosso-do-sul/",
+    "categoria": "historia"
+  },
+  {
+    "id": 419,
+    "titulo": "Os 135 edifícios ferroviários tombados na capital",
+    "curiosidade": "Tombado pelo IPHAN em 2009, o Complexo Ferroviário da antiga Estrada de Ferro Noroeste do Brasil, no centro de Campo Grande, reúne 135 edifícios de alvenaria e madeira. Parte dos trilhos originais permanece preservada na área urbana.",
+    "fonte": "CAU/MS",
+    "fonte_url": "https://www.caums.gov.br/conheca-o-patrimonio-historico-material-de-mato-grosso-do-sul/",
+    "categoria": "historia"
+  },
+  {
+    "id": 420,
+    "titulo": "O casario de Corumbá tombado sobre vila do século XVIII",
+    "curiosidade": "O Conjunto Histórico, Arquitetônico e Paisagístico de Corumbá, tombado pelo IPHAN em 1993, protege 119 edificações urbanas e três mil imóveis de entorno. A cidade cresceu sobre a antiga Vila de Nossa Senhora da Conceição de Albuquerque.",
+    "fonte": "CAU/MS",
+    "fonte_url": "https://www.caums.gov.br/conheca-o-patrimonio-historico-material-de-mato-grosso-do-sul/",
+    "categoria": "historia"
+  },
+  {
+    "id": 421,
+    "titulo": "A bromélia que só existe nos paredões de Bonito",
+    "curiosidade": "Descoberta entranhada nos paredões verticais e úmidos de Bonito, a bromélia Tillandsia bonita recebeu o nome da cidade e não cresce em nenhum outro lugar do mundo. Protegida no Parque Nacional da Serra da Bodoquena, a espécie endêmica passou por expedição do Jardim Botânico do Rio para avaliar seu risco de extinção.",
+    "fonte": "FUNBIO",
+    "fonte_url": "https://www.funbio.org.br/expedicoes-na-caatinga-pantanal-e-pampa-atuam-na-deteccao-e-avaliacao-de-risco-de-especies-da-flora/",
+    "categoria": "flora"
+  },
+  {
+    "id": 422,
+    "titulo": "A planta que esperou 30 anos no herbário para existir",
+    "curiosidade": "Na década de 1990, o pesquisador Arnildo Pott guardou dois exemplares de um cipó no herbário da Embrapa Pantanal achando serem espécies comuns. Quase 30 anos depois, um botânico de Oxford visitou o acervo e percebeu que se tratava de uma planta inédita e exclusiva do Pantanal, batizada de Ipomoea pantanalensis.",
+    "fonte": "CicloVivo",
+    "fonte_url": "https://ciclovivo.com.br/planeta/meio-ambiente/cientistas-descobrem-nova-especie-de-planta-so-encontrada-no-pantanal/",
+    "categoria": "flora"
+  },
+  {
+    "id": 423,
+    "titulo": "O único pedaço do Chaco no Brasil fica em MS",
+    "curiosidade": "Você sabia que o Brasil tem uma pontinha de Chaco? Essa ecorregião sul-americana só ocorre no país no sudoeste de Mato Grosso do Sul, sobretudo em Porto Murtinho. Mais de 500 espécies de plantas com flores e frutos já foram catalogadas por lá, e cerca de 50 são exclusivas ou predominantes dessas formações.",
+    "fonte": "Sabores do Cerrado & Pantanal (UFMS)",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-12-projeto-sabores-apresenta-chaco/",
+    "categoria": "flora"
+  },
+  {
+    "id": 424,
+    "titulo": "O cascudo sem olhos que reapareceu após 20 anos",
+    "curiosidade": "Com apenas 10 centímetros, o cascudo-cego (Ancistrus formoso) vive na escuridão total de cavernas inundadas em Bonito e não existe em mais nenhum lugar do planeta. Criticamente ameaçado de extinção, o peixinho voltou a ser visto por pesquisadores após 20 anos durante um mergulho na nascente do rio Formoso.",
+    "fonte": "Bioparque Pantanal",
+    "fonte_url": "https://bioparquepantanal.ms.gov.br/cascudo-criticamente-ameacado-de-extincao-e-avistado-em-caverna-de-bonito-apos-20-anos/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 425,
+    "titulo": "O tatu-canastra que tirou 12 noites de folga na toca",
+    "curiosidade": "Pesquisadores do ICAS ficaram intrigados na região da Nhecolândia, em Aquidauana: um tatu-canastra monitorado ficou 12 noites seguidas sem sair nem se mexer dentro da toca. O registro inédito aconteceu em novembro de 2024, com temperaturas amenas entre 23 °C e 28 °C, mostrando um comportamento nunca antes visto.",
+    "fonte": "ICAS Conservation",
+    "fonte_url": "https://www.icasconservation.org.br/2025/09/18/o-gigante-adormecido-no-pantanal-tatu-canastra-surpreende-pesquisadores-com-inatividade-inedita/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 426,
+    "titulo": "O peixe pantaneiro que morre afogado se não respirar ar",
+    "curiosidade": "Parece piada, mas a piramboia pode morrer afogada! Verdadeiro fóssil vivo encontrado no Pantanal, ela nasce respirando por brânquias na água, mas na fase adulta passa a usar um pulmão e precisa subir à superfície para engolir ar atmosférico com a boca.",
+    "fonte": "Bioparque Pantanal",
+    "fonte_url": "https://bioparquepantanal.ms.gov.br/piramboias/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 427,
+    "titulo": "Os 120 km de estrada que cortam quatro Pantanais",
+    "curiosidade": "A Estrada Parque Pantanal começa no Buraco das Piranhas, na BR-262, e percorre 120 quilômetros atravessando quatro sub-regiões pantaneiras: Miranda, Abobral, Nhecolândia e Paraguai. Entre julho e dezembro, quando as lagoas secam e prendem peixes, o caminho vira um dos maiores palcos de observação de fauna do país.",
+    "fonte": "Ecoa",
+    "fonte_url": "https://ecoa.org.br/estrada-parque-pantanal/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 428,
+    "titulo": "Um parque de 64 m de altura a 2 km do centro",
+    "curiosidade": "Em Costa Rica, você não precisa viajar horas para encarar um salto gigante: o Parque Natural Municipal Salto do Sucuriú fica a apenas 2 km do centro da cidade. Em mais de 70 hectares de Cerrado, o cartão-postal é o Salto do Majestoso, uma queda de 64 metros cercada por tirolesas, rapel e arvorismo.",
+    "fonte": "Prefeitura de Costa Rica",
+    "fonte_url": "https://www.costarica.ms.gov.br/portal/turismo/0/9/8/parque-natural-municipal-salto-do-sucuriu",
+    "categoria": "turismo"
+  },
+  {
+    "id": 429,
+    "titulo": "A maior cachoeira de MS perdeu a própria 'boca'",
+    "curiosidade": "Com 156 metros de altura, a Cachoeira Boca da Onça, em Bodoquena, é a maior queda d'água de Mato Grosso do Sul. Mas quem a visita hoje encontra o paredão diferente: após períodos de seca intensa e desabamentos rochosos, a formação que lembrava a cara de um felino e batizou o atrativo acabou desmoronando.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2025/11/05/boca-da-onca-seca-revela-desmoronamento-da-parte-que-da-nome-a-maior-cachoeira-de-ms.ghtml",
+    "categoria": "turismo"
+  },
+  {
+    "id": 430,
+    "titulo": "De zero usinas a vice-líder nacional em 4 safras",
+    "curiosidade": "A guinada do etanol de milho em Mato Grosso do Sul foi meteórica: em pouco mais de quatro safras, o estado saiu de nenhuma usina em operação para três plantas em atividade e uma quarta em construção. O salto transformou o estado no segundo maior produtor nacional desse biocombustível.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/milho-ganha-novo-mercado-em-ms-com-avanco-das-usinas-de-etanol",
+    "categoria": "economia"
+  },
+  {
+    "id": 431,
+    "titulo": "A 'Cidade do Peixe' tem a maior lâmina d'água de MS",
+    "curiosidade": "Itaporã significa 'pedra bonita' em tupi, mas hoje o município é famoso mesmo como a 'Cidade do Peixe'. O título veio porque a cidade concentra a maior lâmina d'água de Mato Grosso do Sul dedicada à criação e produção de peixes em cativeiro.",
+    "fonte": "Prefeitura de Itaporã",
+    "fonte_url": "https://www.itapora.ms.gov.br/prefeitura",
+    "categoria": "economia"
+  },
+  {
+    "id": 432,
+    "titulo": "A cooperativa de Terenos que embala 1 milhão de ovos/dia",
+    "curiosidade": "Em Terenos, a apenas 31 km de Campo Grande, 27 produtores abastecem a cooperativa CAMVA com cerca de 3 mil caixas de ovos por dia, o que passa de 1 milhão de unidades classificadas diariamente. A cooperativa, sediada em Terenos, foi fundada em 1959.",
+    "fonte": "Semadesc MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/da-ceasa-cooperativa-coordena-distribuicao-de-mais-de-1-milhao-de-ovos-por-dia/",
+    "categoria": "economia"
+  },
+  {
+    "id": 433,
+    "titulo": "A flor-símbolo de MS tem mês oficial no calendário",
+    "curiosidade": "Desde janeiro de 2019, a orquídea Cattleya nobilior é oficialmente a flor-símbolo de Mato Grosso do Sul por força da Lei Estadual nº 5.316. A norma até definiu agosto como o mês oficial de celebração da planta, justamente por ser o período em que ela concentra sua floração no estado.",
+    "fonte": "Legislação Estadual de MS",
+    "fonte_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/448b683bce4ca84704256c0b00651e9d/5b9806bd0f1b78e80425837b003a1a5c?OpenDocument",
+    "categoria": "flora"
+  },
+  {
+    "id": 434,
+    "titulo": "As figueiras centenárias da principal avenida da capital",
+    "curiosidade": "As imponentes figueiras do canteiro central da Avenida Afonso Pena, em Campo Grande, já passaram de um século de história. Elas foram plantadas entre 1921 e 1923 pelo intendente Arlindo de Andrade Gomes.",
+    "fonte": "Prefeitura de Campo Grande",
+    "fonte_url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/figueiras-da-afonso-pena-campo-grande-celebra-aniversario-e-centenario-das-suas-arvores-historicas/",
+    "categoria": "flora"
+  },
+  {
+    "id": 435,
+    "titulo": "A lei que proíbe passar de 15% de ipês em Campão",
+    "curiosidade": "Apesar de o ipê ser a árvore símbolo de Campo Grande, uma lei municipal de 2026 colocou um freio curioso no plantio: eles não podem ultrapassar 15% do total de árvores da cidade. A regra existe para evitar a monocultura urbana e garantir espaço para outras espécies nativas do Cerrado nas ruas.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/06/15/veja-5-pontos-da-nova-lei-que-protege-arvore-simbolo-da-capital-mais-arborizada-do-brasil.ghtml",
+    "categoria": "flora"
+  },
+  {
+    "id": 436,
+    "titulo": "O ninho da maior águia das Américas em Corumbá",
+    "curiosidade": "Depois de mais de dez anos de procura na região do Maciço do Urucum, em Corumbá, biólogos localizaram em 2025 um ninho ativo de harpia, ou gavião-real. Com até 2,20 metros de envergadura, a maior águia do planeta provou que também usa o Pantanal sul-mato-grossense para se reproduzir.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2025/07/12/fim-do-misterio-cientistas-encontram-ninho-da-maior-aguia-do-planeta-no-pantanal-apos-mais-de-uma-decada.ghtml",
+    "categoria": "fauna"
+  },
+  {
+    "id": 437,
+    "titulo": "O peixe de Bonito que 'segue' macacos para almoçar",
+    "curiosidade": "Nos rios cristalinos da bacia do Paraguai em Bonito, as piraputangas costumam acompanhar bandos de macacos-prego que saltam pelas árvores da margem. Quando os primatas derrubam frutas na água, os peixes fazem a festa e ainda atuam como 'jardineiros', espalhando sementes por até 200 quilômetros rio abaixo.",
+    "fonte": "g1 Terra da Gente",
+    "fonte_url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2021/08/23/piraputanga-o-peixe-que-segue-macacos-atras-de-alimento.ghtml",
+    "categoria": "fauna"
+  },
+  {
+    "id": 438,
+    "titulo": "O lago sem fundo conhecido em Jardim: 220 metros",
+    "curiosidade": "Ninguém sabe até onde vai o fundo da Lagoa Misteriosa, em Jardim, vizinha a Bonito. O recorde de profundidade explorada até hoje é de 220 metros, marca alcançada em junho de 1998 pelo mergulhador Gilberto Menezes e até hoje registrada como um dos maiores mergulhos em caverna do país.",
+    "fonte": "Lagoa Misteriosa",
+    "fonte_url": "https://lagoamisteriosa.eco.br/blog/lagoa-misteriosa-profundidade-mergulhador-atinge-a-marca-de-220-metros/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 439,
+    "titulo": "As 72 estátuas do Morro São Felipe em Corumbá",
+    "curiosidade": "Quem sobe o Morro São Felipe até o Cristo Rei do Pantanal, de 12 metros de altura, percorre um museu a céu aberto criado pela artista Izulina Xavier. O Complexo Mirante reúne 72 esculturas ao todo, sendo 71 dedicadas às 14 estações da Via Sacra ao longo do caminho até o topo.",
+    "fonte": "Prefeitura de Corumbá",
+    "fonte_url": "https://corumba.ms.gov.br/locais/56",
+    "categoria": "turismo"
+  },
+  {
+    "id": 440,
+    "titulo": "A seda de grife que nasce em sítios de Itaquiraí",
+    "curiosidade": "Em 2017, Mato Grosso do Sul era o terceiro maior produtor de seda do Brasil, e o destaque vem de pequenos sítios da agricultura familiar em Itaquiraí. O município ocupa o 7º lugar nacional na produção de casulos do bicho-da-seda, onde cerca de 70 famílias produziram quase 94 toneladas em 2016.",
+    "fonte": "Agraer MS",
+    "fonte_url": "https://www.agraer.ms.gov.br/agricultura-familiar-de-ms-comprova-que-tambem-tem-espaco-no-mercado-de-tecidos-nobres/",
+    "categoria": "economia"
+  },
+  {
+    "id": 441,
+    "titulo": "A cidade de MS fundada por um 'Rei dos Calçados'",
+    "curiosidade": "Bataguassu nasceu nos anos 1940 de um projeto do empresário tcheco Jan Antonín Baťa, conhecido mundialmente como o 'Rei dos Calçados', que fugia do nazismo na Europa. Já o distrito de Porto XV de Novembro ganhou esse nome porque a expedição pioneira de Manoel da Costa Lima chegou ao rio Paraná bem nessa data, em 1904.",
+    "fonte": "MS Pantanal News",
+    "fonte_url": "https://mspantanalnews.com.br/bataguassu-ms-a-cidade-fundada-por-um-rei-dos-calcados-e-marcada-pela-coragem-dos-pioneiros/",
+    "categoria": "historia"
+  },
+  {
+    "id": 442,
+    "titulo": "Trilhas em Batayporã seguem regras da República Tcheca",
+    "curiosidade": "No interior de MS, caminhar por Batayporã lembra a Europa Central: em parceria com o Clube de Turistas Tchecos, a cidade implantou sinalização ecológica de 19 km seguindo o sistema tcheco, reconhecido na Europa desde 1919. A cidade fundada por tchecos também guarda uma réplica do Menino Jesus de Praga.",
+    "fonte": "Fundtur MS",
+    "fonte_url": "https://www.turismo.ms.gov.br/1940/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 443,
+    "titulo": "O arroz selvagem que os Guató colhiam dentro da canoa",
+    "curiosidade": "Antes do avanço da pecuária nas cheias, duas espécies silvestres de arroz brotavam sozinhas no Pantanal, chamadas de 'machacho' pelos índios Guató. Em junho, eles remavam pelos campos alagados e batiam os ramos férteis direto dentro das canoas para encher as embarcações de grãos sem precisar plantar.",
+    "fonte": "Correio do Estado",
+    "fonte_url": "https://correiodoestado.com.br/correio-b/2021/10/16/conheca-a-historia-do-machacho-o-arroz-nativo-do-pantanal.html",
+    "categoria": "flora"
+  },
+  {
+    "id": 444,
+    "titulo": "1 em cada 4 frangos alojados em MS está em Sidrolândia",
+    "curiosidade": "Sidrolândia não brilha só nas lavouras, onde ocupa o 3º lugar estadual na produção de soja e milho safrinha. O município lidera com folga a avicultura de corte em Mato Grosso do Sul, concentrando 10,48 milhões de vagas de alojamento em granjas, o equivalente a 26,5% de toda a capacidade do estado.",
+    "fonte": "Prefeitura de Sidrolândia",
+    "fonte_url": "https://www.sidrolandia.ms.gov.br/noticias/comunicacao/sidrolandia-lidera-capacidade-de-alojamento-de-aves-de-corte-em-ms-e-se-destaca-na-producao-de-graos",
+    "categoria": "economia"
+  },
+  {
+    "id": 445,
+    "titulo": "A maior flor das Américas também mora no Pantanal",
+    "curiosidade": "Muita gente associa a vitória-régia só à Amazônia, mas ela também é nativa das lagoas rasas do Pantanal sul-mato-grossense, chamadas pelos pantaneiros de 'baías'. Suas flores podem chegar a 30 centímetros de diâmetro, garantindo a ela o posto de maior flor das Américas e segunda maior do mundo.",
+    "fonte": "Bioparque Pantanal",
+    "fonte_url": "https://bioparquepantanal.ms.gov.br/baia-vitoria-regia/",
+    "categoria": "flora"
+  },
+  {
+    "id": 446,
+    "titulo": "A fruta pantaneira que virou sorvete e iogurte na UFMS",
+    "curiosidade": "Conhecida pelos pescadores como isca tradicional para atrair pacu, a laranjinha-de-pacu (Pouteria glomerata) despertou a curiosidade da ciência em MS. Pesquisadores da UFMS já estudaram suas propriedades antioxidantes e antimicrobianas e até desenvolveram receitas de sorvete e frozen yogurt probiótico com o fruto.",
+    "fonte": "Sabores do Cerrado & Pantanal (UFMS)",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-4-projeto-sabores-apresenta-laranjinha-de-pacu/",
+    "categoria": "flora"
+  },
+  {
+    "id": 447,
+    "titulo": "A palmeira que dá palmito, telhado e comida ao gado",
+    "curiosidade": "Abundante na Nhecolândia, em Corumbá, a palmeira acuri (Scheelea phalerata) é uma verdadeira multiúso no Pantanal. Enquanto os pantaneiros aproveitam o palmito na cozinha e as folhas para cobrir casas, gado e animais silvestres disputam seus frutos e folhagem no campo.",
+    "fonte": "Embrapa",
+    "fonte_url": "https://www.embrapa.br/busca-de-publicacoes/-/publicacao/791781/fenologia-de-scheelea-phalerata-mart-bur-acuri-no-pantanal-da-nhecolandia-corumba-ms",
+    "categoria": "flora"
+  },
+  {
+    "id": 448,
+    "titulo": "A prima pantaneira da acerola que também dá tanino",
+    "curiosidade": "Parente do murici e da acerola, a canjiqueira (Byrsonima cydoniifolia) cresce no Pantanal, Cerrado e Caatinga e tem múltiplos papéis em Mato Grosso do Sul. Além de alimentar humanos e a fauna silvestre, a planta também é usada na medicina popular e serve como fonte de taninos.",
+    "fonte": "Sabores do Cerrado & Pantanal (UFMS)",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-17-projeto-sabores-apresenta-canjiqueira/",
+    "categoria": "flora"
+  },
+  {
+    "id": 449,
+    "titulo": "O cumbaru plantado em pasto degradado para testar sombra",
+    "curiosidade": "Para descobrir como a 'castanha do cerrado' rende quando cultivada, pesquisadores da Agraer plantaram árvores de cumbaru em um pasto degradado no Cepaer, em 2012. Mais de uma década depois, o estudo mede a qualidade do capim sob a copa, o conforto térmico dos bois e o sequestro de carbono do sistema.",
+    "fonte": "Agraer MS",
+    "fonte_url": "https://www.agraer.ms.gov.br/estudo-avanca-para-desvendar-a-castanha-do-cerrado/",
+    "categoria": "flora"
+  },
+  {
+    "id": 450,
+    "titulo": "Quilombolas de Corguinho ganham guia próprio de sementes",
+    "curiosidade": "Para fortalecer a restauração do Cerrado, botânicos da UFMS e a WWF-Brasil fizeram expedições em 2023 na Comunidade Quilombola Furnas da Boa Sorte, em Corguinho. Junto com os moradores, criaram um guia ilustrado para identificar espécies nativas e impulsionar a venda na Rede de Sementes Flor do Cerrado.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/guia-para-coleta-de-sementes-e-restauracao-da-vegetacao-em-comunidade-quilombola/",
+    "categoria": "flora"
+  },
+  {
+    "id": 451,
+    "titulo": "A lei de MS teve de mudar para incluir todos os ipês",
+    "curiosidade": "Em julho de 2018, a Lei Estadual nº 5.228 escolheu apenas o ipê-amarelo como árvore símbolo oficial de Mato Grosso do Sul. Mas a variedade de cores nas ruas falou mais alto: em maio de 2020, a Lei nº 5.514 alterou o texto para incluir todo o gênero Tabebuia spp., abraçando roxos, rosas e brancos.",
+    "fonte": "Legislação Estadual de MS",
+    "fonte_url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/secoge/govato.nsf/448b683bce4ca84704256c0b00651e9d/4070bd7159942085042582cd00410aab?OpenDocument",
+    "categoria": "flora"
+  },
+  {
+    "id": 452,
+    "titulo": "A lei das iscas em MS previa duas tuviras, mas eram quatro",
+    "curiosidade": "A tuvira responde por mais de 70% das iscas vivas vendidas para a pesca no Pantanal, e a lei de MS reconhecia apenas duas espécies na captura. Porém, análises genéticas da Embrapa Pantanal no Porto da Manga e na Codrasa, em Corumbá, revelaram que os pescadores comercializam quatro espécies distintas.",
+    "fonte": "Embrapa",
+    "fonte_url": "https://www.embrapa.br/busca-de-publicacoes/-/publicacao/954362/diversidade-de-tuviras-comercializadas-como-iscas-vivas-pelas-comunidades-do-porto-da-manga-e-codrasa-corumba-ms",
+    "categoria": "fauna"
+  },
+  {
+    "id": 453,
+    "titulo": "O gigante dos poços fundos que carrega milhões de óvulos",
+    "curiosidade": "Discreto e noturno, o jaú (Paulicea luetkeni) é o maior peixe do Pantanal, podendo passar de 2 metros de comprimento e 100 quilos. Para compensar a falta de cuidado parental, uma fêmea de 70 quilos chega a ter ovários de 4 quilos recheados com mais de 3,5 milhões de óvulos.",
+    "fonte": "Aquele Mato",
+    "fonte_url": "https://aquelemato.org/blog/jau-maior-peixe-do-pantanal/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 454,
+    "titulo": "64 ninhos de araras-canindé mudaram até rua em Campão",
+    "curiosidade": "Em 2015, Campo Grande já tinha abraçado tanto as araras-canindé que o cuidado mudou o traçado urbano: uma avenida chegou a desviar de uma árvore morta e troncos foram escorados para proteger os filhotes. Com 64 ninhos urbanos monitorados por pesquisadores, há até moradores que constroem ninhos no quintal para atrair os casais.",
+    "fonte": "g1 / Jornal Nacional",
+    "fonte_url": "https://g1.globo.com/jornal-nacional/noticia/2015/08/campo-grande-e-capital-das-araras-caninde-nesta-epoca-do-ano.html",
+    "categoria": "fauna"
+  },
+  {
+    "id": 455,
+    "titulo": "O estudo que contou 12.400 bichos mortos nas estradas",
+    "curiosidade": "Entre 2017 e 2020, o Projeto Bandeiras e Rodovias, do ICAS, monitorou cerca de 85 mil quilômetros de estradas em Mato Grosso do Sul. O diagnóstico acendeu um alerta duplo: foram registradas 12.400 mortes de animais silvestres, e 40% das espécies atingidas também ofereciam risco grave de acidentes para motoristas.",
+    "fonte": "ICAS Conservation",
+    "fonte_url": "https://www.icasconservation.org.br/projetos/tamandua-bandeira/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 456,
+    "titulo": "A ave de cauda em raquete que é símbolo de Bonito",
+    "curiosidade": "Dono de uma coroa azul-cobalto e uma longa cauda cuja ponta lembra uma raquete, o udu-de-coroa-azul foi declarado ave-símbolo de Bonito pela Lei Municipal nº 1.161, de 2009. A mesma norma ainda criou o Dia Municipal das Aves para incentivar a educação ambiental e a observação de pássaros.",
+    "fonte": "Prefeitura de Bonito",
+    "fonte_url": "https://www.bonito.ms.gov.br/2014/09/22/aves-sera-tema-de-educacao-ambiental-em-bonito-ms/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 457,
+    "titulo": "Por que o defeso da piracema em MS começa em dias distintos",
+    "curiosidade": "Em Mato Grosso do Sul, os peixes seguem dois calendários oficiais para se reproduzir na piracema. Na calha do rio Paraná, a proibição da pesca começa em 1º de novembro; já no rio Paraguai e demais rios estaduais, o defeso só passa a valer no dia 5 de novembro, seguindo até o fim de fevereiro.",
+    "fonte": "Agência de Notícias MS",
+    "fonte_url": "https://agenciadenoticias.ms.gov.br/piracema-fiscalizacao-nos-rios-do-estado-sera-reforcada-durante-periodo-de-pesca-proibida/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 458,
+    "titulo": "A primeira unidade estadual nascida de uma compensação",
+    "curiosidade": "Criado em dezembro de 1998, o Parque Estadual das Várzeas do Rio Ivinhema tem 73.345 hectares divididos entre Jateí, Naviraí e Taquarussu. Ele foi a primeira Unidade de Conservação de MS criada nesse formato, nascida como compensação ambiental pela construção da Usina Hidrelétrica Engenheiro Sérgio Motta.",
+    "fonte": "IMASUL",
+    "fonte_url": "https://www.imasul.ms.gov.br/parque-estadual-das-varzeas-do-rio-ivinhema/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 459,
+    "titulo": "Um enclave de Mata Atlântica cercado pelo Cerrado em MS",
+    "curiosidade": "Criado em setembro de 2000, o Parque Nacional da Serra da Bodoquena guarda uma surpresa geográfica entre Bonito, Bodoquena e Jardim: ele protege um raro encrave de Mata Atlântica bem no meio do Cerrado.",
+    "fonte": "ICMBio",
+    "fonte_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-serra-da-bodoquena",
+    "categoria": "turismo"
+  },
+  {
+    "id": 460,
+    "titulo": "Dinossauros caminharam em um deserto em Nioaque",
+    "curiosidade": "Às margens do rio Nioaque, rochas guardam pegadas fossilizadas deixadas por dinossauros de até seis metros que viveram há cerca de 140 milhões de anos, quando a região era um deserto com áreas alagadas. Descobertos em 1990, os rastros viraram estudo científico publicado em 2021 e renderam à cidade o apelido de 'Vale dos Dinossauros'.",
+    "fonte": "Prefeitura de Nioaque",
+    "fonte_url": "http://www.nioaque.ms.gov.br/portal/noticias/0/3/726/jurassic-park-brasileiro-cidade-do-ms-e-conhecida-como-vale-dos-dinossauros",
+    "categoria": "turismo"
+  },
+  {
+    "id": 461,
+    "titulo": "Os seis cânions escondidos nas nascentes do Rio Taquari",
+    "curiosidade": "Na borda do Planalto Central, entre Alcinópolis e Costa Rica, o Parque Estadual das Nascentes do Rio Taquari protege 30.618 hectares que ligam o Cerrado ao Pantanal. O destaque da paisagem é um conjunto de seis grandes cânions esculpidos ao longo de milhões de anos, com destaque para os Canyons do Engano.",
+    "fonte": "Prefeitura de Alcinópolis",
+    "fonte_url": "http://www.alcinopolis.ms.gov.br/hotsite/turismo/pontos-turisticos-03.html",
+    "categoria": "turismo"
+  },
+  {
+    "id": 462,
+    "titulo": "Trilha no Parque dos Poderes termina em hospital de fauna",
+    "curiosidade": "Em plena capital, a Trilha dos Sentidos do Parque Estadual do Prosa percorre mil metros entre jatobás centenários e angicos até terminar no CRAS. Lá, os visitantes conhecem de perto o Centro de Reabilitação de Animais Silvestres, onde, em 2017, cerca de 700 bichos estavam em recuperação, como onças, araras e tamanduás.",
+    "fonte": "Fundtur MS",
+    "fonte_url": "https://www.turismo.ms.gov.br/trilha-em-campo-grande-oferece-aventura-e-ensina-visitantes-a-preservarem-o-meio-ambiente/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 463,
+    "titulo": "A fazenda em Miranda onde os pássaros criaram o turismo",
+    "curiosidade": "Fundada em 1965 com 112 mil hectares em Miranda, a Fazenda San Francisco virou polo de ecoturismo graças à própria lavoura. Nos anos 1990, seus 1.200 hectares de arroz irrigado atraíram tantas aves que os donos perceberam a vocação turística da área e passaram a unir pecuária, arroz e safáris pantaneiros em 1998.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/alem-do-que-se-ve-pecuaristas-de-ms-transformam-fazendas-em-recantos-ecologicos",
+    "categoria": "turismo"
+  },
+  {
+    "id": 464,
+    "titulo": "11 milhões de seringueiras crescem no leste de MS",
+    "curiosidade": "Além das lavouras de grãos, o leste sul-mato-grossense abriga uma floresta milionária de borracha natural: são mais de 11 milhões de seringueiras plantadas em 21 mil hectares, avaliadas em cerca de R$ 660 milhões. Cassilândia concentra cerca de dois terços desse polo, seguida por Aparecida do Taboado (dados de 2017).",
+    "fonte": "Semadesc MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/seringueiras-a-nova-atividade-economica-de-desenvolver-para-o-mato-grosso-do-sul/",
+    "categoria": "economia"
+  },
+  {
+    "id": 465,
+    "titulo": "MS já liderou as exportações brasileiras de fécula",
+    "curiosidade": "A mandioca vai muito além da cozinha em Mato Grosso do Sul: em 2022, o estado liderou as exportações brasileiras de fécula, embarcando 23 mil toneladas e faturando US$ 17 milhões. O avanço atraiu investimentos em cerca de 50 indústrias de amidos, farinhas e derivados concentradas sobretudo no sul do estado.",
+    "fonte": "Semadesc MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/ms-bate-recorde-na-producao-de-mandioca-e-lidera-exportacao-de-fecula-no-pais/",
+    "categoria": "economia"
+  },
+  {
+    "id": 466,
+    "titulo": "O calcário de MS cresceu 144% para corrigir o agro",
+    "curiosidade": "Dono da maior reserva de calcário do Brasil, Mato Grosso do Sul extraiu 32 milhões de toneladas de corretivos de solo e brita calcária em sete anos, segundo a CPRM. Só entre 2016 e 2022, a produção estadual saltou de 2,9 milhões para 7,1 milhões de toneladas anuais, uma alta de 144%.",
+    "fonte": "Semadesc MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/insumo-essencial-do-agronegocio-producao-de-calcario-cresceu-144-nos-ultimos-sete-anos-no-estado/",
+    "categoria": "economia"
+  },
+  {
+    "id": 467,
+    "titulo": "A fogueira de 50 metros que multiplica Jateí por dez",
+    "curiosidade": "Todo fim de junho, uma cidade de pouco mais de 5 mil habitantes no sul de MS se transforma para receber até 50 mil visitantes na Festa da Fogueira de Jateí. A atração principal chega a 50 metros de altura — erguida com cerca de 500 troncos de eucalipto — e já foi considerada a segunda maior fogueira do Brasil.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/mato-grosso-do-sul/noticia/fogueira-de-50-metros-e-atracao-principal-de-tradicional-festa-de-ms.ghtml",
+    "categoria": "cultura"
+  },
+  {
+    "id": 468,
+    "titulo": "Campo Grande já é heptacampeã como 'Cidade Árvore'",
+    "curiosidade": "Campo Grande conquistou pela sétima vez consecutiva o selo internacional 'Tree City of the World', concedido pela FAO e pela Fundação Arbor Day. O título não mede só a quantidade de árvores: exige leis próprias, inventário contínuo e manejo técnico permanente das florestas urbanas.",
+    "fonte": "Prefeitura de Campo Grande",
+    "fonte_url": "https://www.campogrande.ms.gov.br/cgnoticias/noticia/pela-7a-vez-seguida-campo-grande-conquista-titulo-cidade-arvore-do-mundo/",
+    "categoria": "flora"
+  },
+  {
+    "id": 469,
+    "titulo": "O carandá, a palmeira símbolo do Pantanal",
+    "curiosidade": "Com caule esbranquiçado e folhas em forma de leque, o carandá (Copernicia alba) é reconhecido como a palmeira símbolo do Pantanal. Nativo das planícies inundáveis do Chaco e concentrado no sudoeste de Mato Grosso do Sul, ele forma extensos carandazais adaptados às cheias e secas da região.",
+    "fonte": "Sabores do Cerrado & Pantanal (UFMS)",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-10-projeto-sabores-apresenta-caranda/",
+    "categoria": "flora"
+  },
+  {
+    "id": 470,
+    "titulo": "A árvore pantaneira de flores lilases e frutos pretos",
+    "curiosidade": "Entre as árvores mais vistosas do Pantanal, o tarumã (Vitex cymosa) chama atenção pela florada exuberante de pequenas flores lilases e aromáticas. Seus frutos roxos, quase pretos e de cheiro forte, alimentam a fauna nativa e também rendem geleias e caldas estudadas pelo Projeto Sabores da UFMS.",
+    "fonte": "Sabores do Cerrado & Pantanal (UFMS)",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-18-projeto-sabores-apresenta-taruma/",
+    "categoria": "flora"
+  },
+  {
+    "id": 471,
+    "titulo": "20 anos rastreando antas entre o Pantanal e o Cerrado",
+    "curiosidade": "Há mais de duas décadas, a Iniciativa Nacional para a Conservação da Anta Brasileira (INCAB/IPÊ) estuda antas no Pantanal e no Cerrado de Mato Grosso do Sul. O projeto reuniu o banco de dados mais completo e detalhado do mundo sobre a espécie, usando os animais como sentinelas da saúde dos dois biomas.",
+    "fonte": "IPÊ",
+    "fonte_url": "https://ipe.org.br/iniciativa-nacional-para-a-conservacao-da-anta-brasileira/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 472,
+    "titulo": "No inverno de Bonito, turistas flutuam perto de sucuris",
+    "curiosidade": "Nos meses mais frios do ano, entre julho e outubro, aumentam muito os avistamentos de sucuris nos rios Sucuri e Formoso, em Bonito. A explicação é dupla: o período coincide com a época reprodutiva e, como dependem do calor externo, as serpentes saem para tomar sol nas margens e águas rasas.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/07/23/a-cidade-que-voce-mergulha-com-cobras-gigantes-em-rios-de-aguas-cristalinas.ghtml",
+    "categoria": "fauna"
+  },
+  {
+    "id": 473,
+    "titulo": "30 anos de estudo no Pantanal: zero mortes por piranha",
+    "curiosidade": "Apesar da fama assustadora nos filmes e novelas, um pesquisador da Unesp que estuda acidentes com animais aquáticos no Pantanal de MS há 30 anos afirma nunca ter visto um ataque fatal de piranhas. Mordidas acontecem na seca, quando lagoas rasas concentram cardumes e os peixes defendem seus ovos.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2022/06/14/apos-levi-de-pantanal-ser-devorado-por-piranhas-pesquisador-explica-ataque-quanto-mais-seco-maior-a-chance-de-acontecer.ghtml",
+    "categoria": "fauna"
+  },
+  {
+    "id": 474,
+    "titulo": "A sucuri-amarela é a anaconda típica do Pantanal",
+    "curiosidade": "Muita gente confunde, mas a famosa serpente das planícies alagadas pantaneiras não é a sucuri-verde amazônica, e sim a sucuri-amarela (Eunectes notaeus). Chamada também de sucuri-do-Pantanal, ela tem fundo amarelado com manchas escuras e vive associada a brejos e pântanos das bacias do Paraguai e Paraná.",
+    "fonte": "SOS Pantanal",
+    "fonte_url": "https://sospantanal.org.br/conheca-a-sucuri-amarela/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 475,
+    "titulo": "Chácaras viraram parque de 116 hectares em Campo Grande",
+    "curiosidade": "Um dos maiores parques urbanos do Brasil nasceu em 1993 com a desapropriação de várias chácaras às margens dos córregos Prosa e Reveilleau, em Campo Grande. Hoje, o Parque das Nações Indígenas soma 116 hectares e uma ciclovia de 3 quilômetros entre as avenidas Afonso Pena e Mato Grosso.",
+    "fonte": "IMASUL",
+    "fonte_url": "https://www.imasul.ms.gov.br/parque-das-nacoes-indigenas/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 476,
+    "titulo": "O antigo Banco do Brasil que virou vitrine de 800 artesãos",
+    "curiosidade": "Projetado por Camilo Boni e erguido entre 1918 e 1923, o casarão na esquina da Afonso Pena com a Calógeras foi a primeira sede do Banco do Brasil em Campo Grande e o cofre virou atração. Desde 1975 funciona como Casa do Artesão, reunindo cerca de 800 artesãos e 3 mil produtos.",
+    "fonte": "Segov MS",
+    "fonte_url": "https://www.segov.ms.gov.br/predio-historico-casa-do-artesao-e-reinaugurada-apos-restauracao-emblematica-do-governo-de-ms/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 477,
+    "titulo": "O último trecho livre do Rio Paraná protege ilhas em MS",
+    "curiosidade": "Criado em 1997 após o alagamento das Sete Quedas por Itaipu, o Parque Nacional de Ilha Grande soma 78.875 hectares entre o Paraná e quatro municípios de MS: Mundo Novo, Eldorado, Itaquiraí e Naviraí. A área guarda sítios arqueológicos e preserva várzeas e ilhas fluviais do Rio Paraná.",
+    "fonte": "ICMBio",
+    "fonte_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/mata-atlantica/lista-de-ucs/parna-de-ilha-grande/informacoes-sobre-visitacao-2013-parna-ilha-grande",
+    "categoria": "turismo"
+  },
+  {
+    "id": 478,
+    "titulo": "O museu da UCDB que guarda de etnias de MS a fósseis",
+    "curiosidade": "Dentro do Parque das Nações Indígenas, o Museu das Culturas Dom Bosco une história natural e etnologia em um único endereço. Administrado pela UCDB, o acervo reúne desde coleções sobre povos de Mato Grosso do Sul e do Xingu até insetos, minerais, conchas, animais taxidermizados e fósseis.",
+    "fonte": "UCDB",
+    "fonte_url": "https://site.ucdb.br/conheca-nosso-campus/museu-das-culturas-dom-bosco",
+    "categoria": "turismo"
+  },
+  {
+    "id": 479,
+    "titulo": "A eclusa de Três Lagoas que liga o Rio Paraná ao Tietê",
+    "curiosidade": "Em operação desde 1969 entre Três Lagoas (MS) e Castilho/Andradina (SP), a Usina Hidrelétrica de Jupiá tem 1.551,2 MW de potência e barragem de quase 5,5 km. Mais que gerar energia para cerca de 2,3 milhões de pessoas, sua eclusa abriu caminho para a navegação entre os rios Paraná e Tietê.",
+    "fonte": "CTG Brasil",
+    "fonte_url": "https://www.ctgbr.com.br/unidade/uhe-jupia/",
+    "categoria": "economia"
+  },
+  {
+    "id": 480,
+    "titulo": "As duas cidades de MS que bateram recorde no algodão",
+    "curiosidade": "No ciclo 2017/2018, Mato Grosso do Sul alcançou a maior produtividade de algodão do Brasil, colhendo 328,7 arrobas por hectare e superando estados tradicionais como Bahia e Goiás. O detalhe curioso é que quase toda essa produção estadual estava concentrada em apenas dois municípios: Chapadão do Sul e Costa Rica.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2018/09/28/ms-registra-melhor-produtividade-do-pais-na-safra-de-algodao-aponta-ampasul.ghtml",
+    "categoria": "economia"
+  },
+  {
+    "id": 481,
+    "titulo": "Camapuã virou 'Capital do Bezerro' em lei estadual",
+    "curiosidade": "A 135 km de Campo Grande, Camapuã ganhou o título de 'Capital do Bezerro de Qualidade', conquistado após fortes investimentos dos criadores locais em genética e tecnologia. Em 2014, o município somava quase 580 mil cabeças de gado, o sexto maior rebanho de MS segundo o IBGE.",
+    "fonte": "g1 MS",
+    "fonte_url": "https://g1.globo.com/mato-grosso-do-sul/noticia/2015/10/capital-do-bezerro-de-qualidade-em-ms-sedia-circuito-pecuario.html",
+    "categoria": "economia"
+  },
+  {
+    "id": 482,
+    "titulo": "O cavalo pantaneiro sobreviveu a dois séculos de seleção",
+    "curiosidade": "Descendente de cavalos trazidos pelos colonizadores, o Cavalo Pantaneiro enfrentou mais de dois séculos de seleção natural sem quase nenhuma interferência humana no Pantanal. Quase dizimado pela 'peste das cadeiras' no fim do século XIX, ele sobreviveu graças à rusticidade e é peça-chave na lida do gado.",
+    "fonte": "Embrapa Pantanal",
+    "fonte_url": "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/784346?mode=full",
+    "categoria": "fauna"
+  },
+  {
+    "id": 483,
+    "titulo": "O som do bugio e das águas virou música da UFMS na COP15",
+    "curiosidade": "No projeto Pantanal Sounds, pesquisadores da UFMS em parceria com as universidades de Harvard e Paris 8 gravam cantos de aves, rugidos de bugios, vento e água no Pantanal. As paisagens sonoras se transformam em composições musicais contemporâneas apresentadas até em eventos internacionais como a COP15.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/artes-23-08-2011-08/entre-canto-de-aves-e-rugido-do-bugio-pantanal-ganha-voz-em-pesquisa-musical",
+    "categoria": "cultura"
+  },
+  {
+    "id": 484,
+    "titulo": "O Pé de Cedro da canção famosa morreu após 85 anos",
+    "curiosidade": "Plantado nos anos 1930 pelo menino Zacarias Mourão, então com 11 anos, às margens do rio em Coxim, o Pé de Cedro inspirou um dos maiores clássicos da música sertaneja brasileira. Danificada em 2006 e sustentada por cabos de aço, a árvore símbolo da cidade acabou morrendo aos 85 anos, em abril de 2024.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/comportamento-23-08-2011-08/ja-era-belo-pe-de-cedro-de-musica-famosa-arvore-morreu-em-coxim",
+    "categoria": "cultura"
+  },
+  {
+    "id": 485,
+    "titulo": "A cilada com pólvora que destruiu a igreja de Nioaque",
+    "curiosidade": "Durante a Retirada da Laguna, em 1867, tropas paraguaias previram o retorno dos brasileiros a Nioaque e esconderam um barril de pólvora dentro da igreja da vila. Quando os soldados voltaram e um deles riscou um isqueiro no local, uma explosão devastadora destruiu o templo e causou várias mortes.",
+    "fonte": "Prefeitura de Nioaque",
+    "fonte_url": "https://www.nioaque.ms.gov.br/portal/noticias/0/3/1274/nioaque-174-anos-de-fundacao",
+    "categoria": "historia"
+  },
+  {
+    "id": 486,
+    "titulo": "A ponte de moldes ingleses que uniu duas cidades em 1921",
+    "curiosidade": "Inaugurada em 1921 com 63 metros de extensão e 23 de altura sobre o rio Aquidauana, a Ponte Velha (Ponte Roldão Carlos de Oliveira) foi adaptada de um projeto ferroviário inglês. Erguida sobre pilares de pedra com treliças de ferro, ela foi a primeira ligação terrestre entre Aquidauana e Anastácio.",
+    "fonte": "Cidade Turismo",
+    "fonte_url": "https://cidadeturismo.com.br/centro-oeste/mato-grosso-do-sul/aquidauana/atrativo/ponte-velha-roldao-carlos-de-oliveira",
+    "categoria": "historia"
   }
 ]
