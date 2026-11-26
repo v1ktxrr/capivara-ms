@@ -1,7 +1,7 @@
 {
   "name": "api-curiosidades-ms",
   "version": "1.0.0",
-  "description": "API pública com 385 curiosidades sobre Mato Grosso do Sul, com suporte a Curiosidade do Dia e Widget para sites.",
+  "description": "API pública com 368 curiosidades sobre Mato Grosso do Sul, com suporte a Curiosidade do Dia e Widget para sites.",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

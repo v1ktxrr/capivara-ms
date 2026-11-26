@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import sys
 
 def rtf_to_text(rtf_content):
     # Convert RTF hex escapes like \'ed -> character in latin1/cp1252
@@ -84,6 +85,11 @@ if __name__ == '__main__':
     out_dir = os.path.join(project_dir, 'src', 'data')
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, 'curiosidades.json')
+
+    # O JSON foi limpo e categorizado à mão depois da extração; reextrair apaga isso
+    if os.path.exists(out_path) and '--force' not in sys.argv:
+        sys.exit(f"{out_path} já existe e tem categorias e limpeza feitas à mão.\n"
+                 "Reextrair do RTF apaga esse trabalho. Use --force se for mesmo isso.")
 
     curiosidades = parse_curiosidades(rtf_path)
     print(f"Total curiosidades extraídas: {len(curiosidades)}")

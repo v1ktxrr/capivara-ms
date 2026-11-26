@@ -23,6 +23,11 @@ try {
 
 const PORT = process.env.PORT || 3000;
 
+// Contagem por categoria, calculada uma vez a partir dos dados
+const CATEGORIAS = Object.entries(
+  CURIOSIDADES.reduce((acc, c) => ({ ...acc, [c.categoria]: (acc[c.categoria] || 0) + 1 }), {})
+).map(([slug, total]) => ({ slug, total })).sort((a, b) => a.slug.localeCompare(b.slug));
+
 function setCorsHeaders(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, HEAD, OPTIONS');
@@ -133,6 +138,11 @@ const server = http.createServer((req, res) => {
     }, CACHE_1H);
   }
 
+  // GET /api/v1/categorias
+  if (pathname === '/api/v1/categorias' || pathname === '/api/categorias') {
+    return sendJson(res, 200, { success: true, data: CATEGORIAS }, CACHE_1H);
+  }
+
   // GET /api/v1/curiosities/:id
   const singleMatch = pathname.match(/^\/api\/(?:v1\/)?curiosities\/(\d+)$/);
   if (singleMatch) {
@@ -154,10 +164,18 @@ const server = http.createServer((req, res) => {
     }
     const limit = Math.min(100, rawLimit);
 
-    let filtered = CURIOSIDADES;
+    const categoria = searchParams.get('categoria');
+    if (categoria !== null && !CATEGORIAS.some(c => c.slug === categoria)) {
+      return sendJson(res, 400, {
+        success: false,
+        error: `Categoria inválida. Use uma destas: ${CATEGORIAS.map(c => c.slug).join(', ')}.`
+      });
+    }
+
+    let filtered = categoria ? CURIOSIDADES.filter(c => c.categoria === categoria) : CURIOSIDADES;
     if (query) {
       const q = normalize(query);
-      filtered = CURIOSIDADES.filter(c =>
+      filtered = filtered.filter(c =>
         normalize(c.titulo).includes(q) ||
         normalize(c.curiosidade).includes(q) ||
         normalize(c.fonte).includes(q)
@@ -176,7 +194,8 @@ const server = http.createServer((req, res) => {
         limit,
         total,
         total_pages: totalPages,
-        query: query || null
+        query: query || null,
+        categoria
       },
       data: paginatedItems
     }, CACHE_1H);

@@ -4,6 +4,8 @@ import assert from 'node:assert';
 import { spawn } from 'node:child_process';
 import { getCuriosityOfDay, secondsUntilMidnightMS } from './src/utils/daily.js';
 
+const CATEGORIAS = ['cultura', 'economia', 'fauna', 'flora', 'gastronomia', 'geografia', 'historia', 'turismo'];
+
 console.log('--- Executando Testes de Verificação da API MS ---');
 
 // 1. Check data file
@@ -12,9 +14,9 @@ assert.strictEqual(fs.existsSync(dataPath), true, 'O arquivo curiosidades.json d
 
 const curiosidades = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
 assert.strictEqual(Array.isArray(curiosidades), true, 'Dados devem ser um array');
-assert.strictEqual(curiosidades.length, 385, 'Devem existir exatamente 385 curiosidades');
+assert.strictEqual(curiosidades.length, 368, "Devem existir exatamente 368 curiosidades");
 
-console.log('✓ 1. Validação de dados (385 curiosidades extraídas e válidas): PASSOU');
+console.log('✓ 1. Validação de dados (368 curiosidades válidas): PASSOU');
 
 // 2. Validate fields of items
 curiosidades.forEach((item, index) => {
@@ -22,9 +24,12 @@ curiosidades.forEach((item, index) => {
   assert.ok(item.titulo && item.titulo.trim().length > 0, `Título em branco no item ID ${item.id}`);
   assert.ok(item.curiosidade && item.curiosidade.trim().length > 0, `Curiosidade em branco no item ID ${item.id}`);
   assert.ok(item.fonte && item.fonte.trim().length > 0, `Fonte em branco no item ID ${item.id}`);
+  assert.ok(CATEGORIAS.includes(item.categoria), `Categoria inválida no item ID ${item.id}: ${item.categoria}`);
 });
+assert.strictEqual(new Set(curiosidades.map(c => c.id)).size, curiosidades.length, 'IDs devem ser únicos');
+assert.strictEqual(new Set(curiosidades.map(c => c.titulo)).size, curiosidades.length, 'Títulos não podem se repetir');
 
-console.log('✓ 2. Validação da estrutura dos campos (id, titulo, curiosidade, fonte): PASSOU');
+console.log('✓ 2. Validação da estrutura dos campos (id, titulo, curiosidade, fonte, categoria): PASSOU');
 
 // 3. Test Daily Curiosity deterministic function
 const day1 = getCuriosityOfDay(curiosidades, '2026-07-27');
@@ -99,6 +104,19 @@ try {
   assert.strictEqual((await get('/api/v1/random', 'HEAD')).status, 200, 'HEAD deve ser aceito');
   assert.strictEqual((await get('/api/v1/random', 'POST')).status, 405);
   assert.strictEqual((await get('/rota-inexistente')).status, 404);
+
+  // Categorias
+  r = await get('/api/v1/categorias');
+  assert.deepStrictEqual(r.body.data.map(c => c.slug), CATEGORIAS);
+  assert.strictEqual(r.body.data.reduce((n, c) => n + c.total, 0), curiosidades.length, 'as contagens somam o total');
+  const fauna = r.body.data.find(c => c.slug === 'fauna').total;
+  r = await get('/api/v1/curiosities?categoria=fauna&limit=100');
+  assert.strictEqual(r.body.meta.total, fauna);
+  assert.ok(r.body.data.every(c => c.categoria === 'fauna'));
+  r = await get('/api/v1/curiosities?categoria=fauna&q=onca');
+  assert.ok(r.body.meta.total > 0 && r.body.data.every(c => c.categoria === 'fauna'), 'categoria e busca combinam');
+  assert.strictEqual((await get('/api/v1/curiosities?categoria=futebol')).status, 400);
+  assert.strictEqual((await get('/api/v1/curiosities/328')).status, 404, 'id removido por duplicado dá 404');
 
   // Cache
   const maxAge = (c) => Number(/max-age=(\d+)/.exec(c)?.[1]);

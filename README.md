@@ -1,6 +1,6 @@
 # API Curiosidades MS
 
-API pública REST/JSON com 385 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
+API pública REST/JSON com 368 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
 item aleatório e um widget para embutir em sites. Node puro, sem dependências.
 
 ```bash
@@ -32,9 +32,16 @@ Cada curiosidade tem este formato:
   "id": 1,
   "titulo": "O japonês mais campo-grandense que existe",
   "curiosidade": "O sobá chegou na mala dos imigrantes de Okinawa...",
-  "fonte": "Taxonomia Cultural e Ecológica de MS / Hashitag"
+  "fonte": "Taxonomia Cultural e Ecológica de MS / Hashitag",
+  "categoria": "gastronomia"
 }
 ```
+
+Categorias: `cultura`, `economia`, `fauna`, `flora`, `gastronomia`, `geografia`, `historia`, `turismo`.
+Cada curiosidade tem uma só.
+
+Os ids não são sequenciais: duplicados foram removidos sem renumerar, para que nenhum id mude de
+item. Um id removido dá 404.
 
 ## Rotas
 
@@ -62,10 +69,19 @@ Lista paginada, com busca opcional.
 | `q` (ou `search`) | — | Procura no título, no texto e na fonte. Ignora acento e maiúsculas: `soba` encontra "sobá". |
 | `page` | `1` | Inteiro maior que zero. |
 | `limit` | `20` | Inteiro maior que zero. Acima de 100 vira 100. |
+| `categoria` | — | Só itens dessa categoria. Combina com `q`. Categoria que não existe dá 400. |
 
 `page` ou `limit` inválidos (`abc`, `0`, negativo, decimal) dão 400.
 
-`meta`: `page`, `limit`, `total`, `total_pages`, `query`.
+`meta`: `page`, `limit`, `total`, `total_pages`, `query`, `categoria`.
+
+### `GET /api/v1/categorias`
+
+As categorias e quantas curiosidades cada uma tem:
+
+```json
+{ "success": true, "data": [{ "slug": "cultura", "total": 67 }, ...] }
+```
 
 ```bash
 curl "http://localhost:3000/api/v1/curiosities?q=pantanal&limit=5"
@@ -86,7 +102,7 @@ Total de curiosidades e dados básicos do estado.
 | `/today` | `public, max-age=<segundos até a meia-noite em MS>` |
 | `/today?date=...` | `public, max-age=86400` |
 | `/random` | `no-store` |
-| `/curiosities`, `/curiosities/:id`, `/stats` | `public, max-age=3600` |
+| `/curiosities`, `/curiosities/:id`, `/categorias`, `/stats` | `public, max-age=3600` |
 | arquivos estáticos (`/widget.js`, `/embed`, `/`) | `public, max-age=3600` |
 | qualquer erro | `no-store` |
 
@@ -111,5 +127,10 @@ página `/embed`, para usar num `<iframe>`.
 
 ## Dados
 
-As curiosidades ficam em `src/data/curiosidades.json`, extraídas de `Curiosidades-MS.rtf` com
-`npm run parse-data` (`scripts/parse_rtf.py`).
+As curiosidades ficam em `src/data/curiosidades.json`. **Esse arquivo é a fonte oficial dos dados:**
+edite nele. Ele foi extraído de `Curiosidades-MS.rtf` com `scripts/parse_rtf.py` e depois limpo
+(duplicados removidos, fontes padronizadas) e categorizado à mão. Por isso o `npm run parse-data`
+se recusa a sobrescrever o JSON; com `--force` ele reextrai do RTF e apaga esse trabalho.
+
+O `npm test` confere que cada item tem todos os campos, uma categoria válida, id único e título
+que não se repete.
