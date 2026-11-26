@@ -127,10 +127,25 @@ página `/embed`, para usar num `<iframe>`.
 
 ## Dados
 
-As curiosidades ficam em `src/data/curiosidades.json`. **Esse arquivo é a fonte oficial dos dados:**
-edite nele. Ele foi extraído de `Curiosidades-MS.rtf` com `scripts/parse_rtf.py` e depois limpo
-(duplicados removidos, fontes padronizadas) e categorizado à mão. Por isso o `npm run parse-data`
-se recusa a sobrescrever o JSON; com `--force` ele reextrai do RTF e apaga esse trabalho.
+Todas as curiosidades ficam em um arquivo só, [`src/data/curiosidades.json`](src/data/curiosidades.json).
+Não há banco de dados: a API carrega o arquivo quando sobe.
 
-O `npm test` confere que cada item tem todos os campos, uma categoria válida, id único e título
-que não se repete.
+## Como contribuir
+
+Quer sugerir uma curiosidade nova ou corrigir uma existente? Edite o JSON e abra um pull request.
+
+1. Adicione o item no fim da lista, com o próximo `id` livre (maior id + 1). Nunca reaproveite um id
+   que já foi usado.
+2. Preencha `titulo`, `curiosidade`, `fonte` e `categoria` (uma das 8 listadas acima).
+3. Escreva em português do Brasil, em um ou dois parágrafos curtos.
+4. A fonte precisa permitir que alguém confira o fato: um livro, um órgão público, uma matéria de
+   jornal ou um artigo científico.
+5. Confira se o fato já não está na base com outras palavras: use a busca (`?q=`).
+6. Rode `npm test` antes de abrir o PR. Ele confere que cada item tem todos os campos, uma
+   categoria válida, id único e título que não se repete.
+
+Precisa de Node 18 ou mais novo. Não há dependências para instalar.
+
+## Licença
+
+[MIT](LICENSE): vale para o código e para os textos das curiosidades.

@@ -23,3 +23,7 @@ build/
 .pytest_cache/
 *.log
 .DS_Store
+# --- locais: instruções de agentes ligadas ao Shared Brain e notas internas ---
+CLAUDE.md
+AGENTS.md
+.planning/

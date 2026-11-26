@@ -7,7 +7,6 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "parse-data": "python3 scripts/parse_rtf.py",
     "test": "node test.js"
   },
   "keywords": [
@@ -20,6 +19,9 @@
     "daily-curiosity",
     "widget"
   ],
-  "author": "API MS",
-  "license": "MIT"
+  "author": "Victor",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
 }
