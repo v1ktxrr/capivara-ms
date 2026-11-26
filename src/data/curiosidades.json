@@ -72,28 +72,28 @@
   {
     "id": 11,
     "titulo": "Um estado do tamanho da Alemanha",
-    "curiosidade": "O Mato Grosso do Sul é gigante. Para teres uma ideia da escala, os seus mais de 357 mil quilómetros quadrados equivalem praticamente ao território inteiro da Alemanha. É muito espaço para gerir!",
+    "curiosidade": "O Mato Grosso do Sul é gigante. Para você ter uma ideia da escala, seus mais de 357 mil quilômetros quadrados equivalem praticamente ao território inteiro da Alemanha. É muito espaço para gerir!",
     "fonte": "Mato Grosso do Sul (State) - Mapy.com",
     "categoria": "geografia"
   },
   {
     "id": 12,
     "titulo": "O primeiro europeu a pisar o MS",
-    "curiosidade": "Esquece os bandeirantes por um momento. O primeiro europeu a dar as caras nestas terras foi o explorador português Aleixo Garcia, logo em 1524, muito antes de existir qualquer planeamento oficial de colonização.",
+    "curiosidade": "Esqueça os bandeirantes por um momento. O primeiro europeu a dar as caras nestas terras foi o explorador português Aleixo Garcia, logo em 1524, muito antes de existir qualquer planejamento oficial de colonização.",
     "fonte": "Mato Grosso do Sul (State) - Mapy.com",
     "categoria": "historia"
   },
   {
     "id": 13,
     "titulo": "A bomba de vitamina C do Cerrado",
-    "curiosidade": "A guavira não é só saborosa e difícil de apanhar. Dependendo da espécie, esta pequena fruta nativa consegue ter até 20 vezes mais vitamina C do que uma laranja.",
+    "curiosidade": "A guavira não é só saborosa e difícil de catar. Dependendo da espécie, esta pequena fruta nativa consegue ter até 20 vezes mais vitamina C do que uma laranja.",
     "fonte": "GUAVIRA MS (Documentário)",
     "categoria": "flora"
   },
   {
     "id": 15,
     "titulo": "Três mundos num só estado",
-    "curiosidade": "O MS é um verdadeiro cruzamento da natureza. O território divide-se em três biomas distintos: o Cerrado domina a maior parte (61%), o Pantanal cobre a zona oeste (25%) e a Mata Atlântica ainda resiste nas áreas a leste e sul (14%).",
+    "curiosidade": "O MS é um verdadeiro cruzamento da natureza. O território se divide em três biomas distintos: o Cerrado domina a maior parte (61%), o Pantanal cobre a zona oeste (25%) e a Mata Atlântica ainda resiste nas áreas a leste e sul (14%).",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "geografia"
   },
@@ -107,7 +107,7 @@
   {
     "id": 17,
     "titulo": "A mistura mais improvável: Sertanejo e Dança Japonesa",
-    "curiosidade": "O sucesso do sobá é tão grande que Campo Grande criou um festival anual na Feira Central. É o único evento no mundo onde podes comer um prato de origem asiática a ouvir música sertaneja enquanto assistes a danças folclóricas de Okinawa.",
+    "curiosidade": "O sucesso do sobá é tão grande que Campo Grande criou um festival anual na Feira Central. É o único evento no mundo onde dá para comer um prato de origem asiática ouvindo música sertaneja enquanto se assiste a danças folclóricas de Okinawa.",
     "fonte": "Taxonomia Cultural e Ecológica de MS",
     "categoria": "cultura"
   },
@@ -121,7 +121,7 @@
   {
     "id": 19,
     "titulo": "A capital da erva-mate no Centro-Oeste",
-    "curiosidade": "O tereré não é só a bebida oficial e património imaterial do estado. O MS é, de forma disparada, o maior produtor de erva-mate de toda a região Centro-Oeste do Brasil.",
+    "curiosidade": "O tereré não é só a bebida oficial e patrimônio imaterial do estado. O MS é, de forma disparada, o maior produtor de erva-mate de toda a região Centro-Oeste do Brasil.",
     "fonte": "Mato Grosso do Sul (State) - Mapy.com",
     "categoria": "cultura"
   },
@@ -142,28 +142,28 @@
   {
     "id": 22,
     "titulo": "A força que ilumina milhões",
-    "curiosidade": "O rio Paraná, que banha o leste do MS, é a força motriz da central de Itaipu, uma das maiores hidroelétricas do mundo. A energia gerada por estas águas é vital para sustentar as economias tanto do Brasil como do Paraguai.",
+    "curiosidade": "O rio Paraná, que banha o leste do MS, é a força motriz da usina de Itaipu, uma das maiores hidrelétricas do mundo. A energia gerada por estas águas é vital para sustentar as economias tanto do Brasil como do Paraguai.",
     "fonte": "Paraná River Facts For Kids",
     "categoria": "economia"
   },
   {
     "id": 23,
     "titulo": "O pacto dos fazendeiros",
-    "curiosidade": "A famosa lenda do \"Cramulhão da Garrafa\" diz que grandes fazendeiros enriqueceram a fazer pactos demoníacos. Na verdade, psicólogos e historiadores explicam que este mito urbano nasceu da tensão social perante o enriquecimento rápido e desigual do agronegócio na região.",
+    "curiosidade": "A famosa lenda do \"Cramulhão da Garrafa\" diz que grandes fazendeiros enriqueceram fazendo pactos demoníacos. Na verdade, psicólogos e historiadores explicam que este mito urbano nasceu da tensão social perante o enriquecimento rápido e desigual do agronegócio na região.",
     "fonte": "Cultura Urbana e Lendas Urbanas de MS",
     "categoria": "cultura"
   },
   {
     "id": 24,
     "titulo": "A potência da rádio no MS",
-    "curiosidade": "Num mundo dominado pelo streaming, a rádio ainda é rainha no estado. Existem aplicações locais que reúnem mais de 200 estações AM, FM e web rádio, mostrando que a comunicação regional continua a ter uma força massiva fora dos grandes ecrãs.",
+    "curiosidade": "Num mundo dominado pelo streaming, a rádio ainda é rainha no estado. Existem aplicativos locais que reúnem mais de 200 estações AM, FM e web rádio, mostrando que a comunicação regional continua tendo uma força massiva fora das telas.",
     "fonte": "Cultura Urbana e Lendas Urbanas / Rádio MS",
     "categoria": "cultura"
   },
   {
     "id": 26,
     "titulo": "O verdadeiro \"Texas Brasileiro\"",
-    "curiosidade": "O Mato Grosso do Sul tem uma cultura tão enraizada no agronegócio que Campo Grande ganhou a alcunha de \"Texas do Brasil\". Estima-se que 60% da população consuma ativamente música sertaneja, deixando todos os outros estilos musicais a dividir a fatia dos restantes 40%.",
+    "curiosidade": "O Mato Grosso do Sul tem uma cultura tão enraizada no agronegócio que Campo Grande ganhou o apelido de \"Texas do Brasil\". Estima-se que 60% da população consuma ativamente música sertaneja, deixando todos os outros estilos musicais dividindo a fatia dos 40% restantes.",
     "fonte": "Cultura Urbana e Lendas Urbanas de MS / Per Raps",
     "categoria": "economia"
   },
@@ -177,21 +177,21 @@
   {
     "id": 28,
     "titulo": "O sacrifício à Lua",
-    "curiosidade": "As famosas vitórias-régias gigantes do Pantanal carregam uma lenda tupi-guarani intensa. A história conta que uma jovem indígena se apaixonou pela Lua e atirou-se às águas para a tentar alcançar, sendo transformada nesta planta imponente pelos deuses.",
+    "curiosidade": "As famosas vitórias-régias gigantes do Pantanal carregam uma lenda tupi-guarani intensa. A história conta que uma jovem indígena se apaixonou pela Lua e se atirou nas águas para tentar alcançá-la, sendo transformada nesta planta imponente pelos deuses.",
     "fonte": "Giant Water Lily Legend (Wikipedia)",
     "categoria": "cultura"
   },
   {
     "id": 29,
     "titulo": "O estado com dois aniversários",
-    "curiosidade": "O estado celebra a sua criação a 11 de outubro (data de 1977), mas a burocracia demorou. O Mato Grosso do Sul só começou a existir de facto e de direito a 1 de janeiro de 1979, já sob a assinatura do então presidente Ernesto Geisel.",
+    "curiosidade": "O estado celebra a sua criação em 11 de outubro (data de 1977), mas a burocracia demorou. O Mato Grosso do Sul só começou a existir de fato e de direito em 1º de janeiro de 1979, já sob a assinatura do então presidente Ernesto Geisel.",
     "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
     "categoria": "historia"
   },
   {
     "id": 30,
     "titulo": "O \"boom\" populacional do Velho Oeste",
-    "curiosidade": "O estado sofreu uma explosão demográfica graças à política da \"Marcha para o Oeste\". Para teres uma ideia do impacto, nos últimos 50 anos, a população sul-mato-grossense multiplicou-se por dez devido aos fluxos migratórios.",
+    "curiosidade": "O estado sofreu uma explosão demográfica graças à política da \"Marcha para o Oeste\". Para você ter uma ideia do impacto, nos últimos 50 anos, a população sul-mato-grossense se multiplicou por dez devido aos fluxos migratórios.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -212,21 +212,21 @@
   {
     "id": 33,
     "titulo": "Uma receita exclusiva no mundo inteiro",
-    "curiosidade": "O sobá de Campo Grande é tão único que não o vais encontrar igual em mais lado nenhum (nem mesmo no Japão!). A receita foi tão bem adaptada à realidade local que, em 2006, foi tombada pelo IPHAN como património imaterial.",
+    "curiosidade": "O sobá de Campo Grande é tão único que você não vai encontrar igual em nenhum outro lugar (nem mesmo no Japão!). A receita foi tão bem adaptada à realidade local que, em 2006, foi tombada pelo IPHAN como patrimônio imaterial.",
     "fonte": "Hashitag - Made in Japan",
     "categoria": "gastronomia"
   },
   {
     "id": 34,
     "titulo": "A matriarca da dança de rua",
-    "curiosidade": "A força dos festivais de arte urbana e dança no estado deve muito a um nome pioneiro: Sarah Figueiró. A artista plástica e professora abriu os caminhos para as artes do movimento no MS e continua a ser a grande homenageada nos eventos do setor.",
+    "curiosidade": "A força dos festivais de arte urbana e dança no estado deve muito a um nome pioneiro: Sarah Figueiró. A artista plástica e professora abriu os caminhos para as artes do movimento no MS e continua sendo a grande homenageada nos eventos do setor.",
     "fonte": "MS Dance Fest 2025",
     "categoria": "cultura"
   },
   {
     "id": 36,
     "titulo": "Os fazendeiros guardiões",
-    "curiosidade": "Nem tudo é desmatamento. Há mais de 15 anos que proprietários privados no MS se organizam em associações para criar RPPNs (Reservas Particulares do Património Natural), abdicando de plantar para blindar e proteger pedaços inteiros do Pantanal e do Cerrado.",
+    "curiosidade": "Nem tudo é desmatamento. Há mais de 15 anos que proprietários privados no MS se organizam em associações para criar RPPNs (Reservas Particulares do Patrimônio Natural), abdicando de plantar para blindar e proteger pedaços inteiros do Pantanal e do Cerrado.",
     "fonte": "History of Private Land Conservation (WWF Brasil)",
     "categoria": "geografia"
   },
@@ -240,14 +240,14 @@
   {
     "id": 39,
     "titulo": "A ameaça invisível à coroa do Cerrado",
-    "curiosidade": "A guavira corre perigo. Como a soja e a pastagem geram muito mais dinheiro rápido, muitos \"guavirais\" nativos estão a ser destruídos para dar lugar ao agronegócio, o que já está a prejudicar a produção artesanal de polpas e sumos locais.",
+    "curiosidade": "A guavira corre perigo. Como a soja e a pastagem geram muito mais dinheiro rápido, muitos \"guavirais\" nativos estão sendo destruídos para dar lugar ao agronegócio, o que já está prejudicando a produção artesanal de polpas e sucos locais.",
     "fonte": "Guavira - Slow Food Brasil",
     "categoria": "flora"
   },
   {
     "id": 40,
     "titulo": "Uma montanha de ferro no pântano",
-    "curiosidade": "Em pleno Pantanal ergue-se o Maciço do Urucum. Além de ser o ponto mais alto da região de Corumbá, a formação esconde reservas gigantescas de ferro e manganês, gerando um eterno braço de ferro entre a mineração pesada e a conservação ambiental.",
+    "curiosidade": "Em pleno Pantanal se ergue o Maciço do Urucum. Além de ser o ponto mais alto da região de Corumbá, a formação esconde reservas gigantescas de ferro e manganês, gerando um eterno braço de ferro entre a mineração pesada e a conservação ambiental.",
     "fonte": "Maciço do Urucum (Wikipedia)",
     "categoria": "geografia"
   },
@@ -282,21 +282,21 @@
   {
     "id": 46,
     "titulo": "A autoestrada da vida selvagem",
-    "curiosidade": "A fronteira oeste do Pantanal funciona como um corredor biológico secreto. Espécies raras, como a tartaruga-escorpião-da-lama, utilizam esta faixa de terra e água como rota segura para transitar entre a Amazónia e a Mata Atlântica.",
+    "curiosidade": "A fronteira oeste do Pantanal funciona como um corredor biológico secreto. Espécies raras, como a tartaruga-escorpião-da-lama, utilizam esta faixa de terra e água como rota segura para transitar entre a Amazônia e a Mata Atlântica.",
     "fonte": "The impact of Protected Areas on Pantaneiro Communities",
     "categoria": "fauna"
   },
   {
     "id": 51,
     "titulo": "Os arquitetos originais da terra",
-    "curiosidade": "Séculos antes do primeiro bandeirante desbravar o MS, a bacia do Paraguai e os cerrados já eram dominados e ativamente geridos por nações indígenas complexas, como os Guarani, os Terena e os Caiapó, que moldaram o arquétipo da região.",
+    "curiosidade": "Séculos antes do primeiro bandeirante desbravar o MS, a bacia do Paraguai e os cerrados já eram dominados e ativamente manejados por nações indígenas complexas, como os Guarani, os Terena e os Caiapó, que moldaram o arquétipo da região.",
     "fonte": "Mato Grosso do Sul Facts For Kids",
     "categoria": "historia"
   },
   {
     "id": 53,
     "titulo": "O fogo que gera vida",
-    "curiosidade": "O ecossistema do Cerrado possui uma biologia paradoxal: precisa do fogo para renascer. As populações indígenas originais compreendiam esta lei natural e usavam queimadas controladas para estimular o rebentamento das plantas e alimentar a fauna.",
+    "curiosidade": "O ecossistema do Cerrado possui uma biologia paradoxal: precisa do fogo para renascer. As populações indígenas originais compreendiam esta lei natural e usavam queimadas controladas para estimular o rebrote das plantas e alimentar a fauna.",
     "fonte": "Cerrado - Wikipedia",
     "categoria": "flora"
   },
@@ -310,7 +310,7 @@
   {
     "id": 56,
     "titulo": "A canetada que criou o estado",
-    "curiosidade": "O Mato Grosso do Sul nasceu oficialmente a 11 de outubro de 1977. Foi através de uma lei complementar assinada pelo então presidente Ernesto Geisel que a região sul se separou finalmente do vizinho do norte.",
+    "curiosidade": "O Mato Grosso do Sul nasceu oficialmente em 11 de outubro de 1977. Foi através de uma lei complementar assinada pelo então presidente Ernesto Geisel que a região sul se separou finalmente do vizinho do norte.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -324,35 +324,35 @@
   {
     "id": 59,
     "titulo": "O prato oficial das comitivas",
-    "curiosidade": "O arroz carreteiro nasceu da pura necessidade de sobrevivência nas viagens. Como os peões precisavam de levar comida não perecível no lombo das mulas, a mistura de carne seca e arroz tornou-se a refeição perfeita para o acampamento.",
+    "curiosidade": "O arroz carreteiro nasceu da pura necessidade de sobrevivência nas viagens. Como os peões precisavam levar comida não perecível no lombo das mulas, a mistura de carne seca e arroz se tornou a refeição perfeita para o acampamento.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 60,
     "titulo": "O boi indiano que dominou o Pantanal",
-    "curiosidade": "O rebanho que sustenta a economia do estado tem origens asiáticas. No final do século XIX, o gado Zebu foi trazido da Índia e dominou a região graças à sua resistência brutal ao calor e ao clima húmido do Pantanal.",
+    "curiosidade": "O rebanho que sustenta a economia do estado tem origens asiáticas. No final do século XIX, o gado Zebu foi trazido da Índia e dominou a região graças à sua resistência brutal ao calor e ao clima úmido do Pantanal.",
     "fonte": "A Gastronomia do MS",
     "categoria": "economia"
   },
   {
     "id": 62,
     "titulo": "O \"pão de queijo\" da fronteira",
-    "curiosidade": "A chipa é o lanche de rua mais icónico do estado. De origem paraguaia, esta iguaria de polvilho doce e queijo meia cura tem uma crosta firme e um interior denso, sendo a prima distante e rebelde do tradicional pão de queijo.",
+    "curiosidade": "A chipa é o lanche de rua mais icônico do estado. De origem paraguaia, esta iguaria de polvilho doce e queijo meia cura tem uma crosta firme e um interior denso, sendo a prima distante e rebelde do tradicional pão de queijo.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 63,
     "titulo": "A sopa que deu errado",
-    "curiosidade": "A Sopa Paraguaia é, na verdade, um bolo salgado de milho e queijo. A lenda diz que a receita nasceu de um erro militar durante a Guerra do Paraguai, quando um caldo engrossou demais no fogo e acabou por virar o acompanhamento obrigatório do churrasco local.",
+    "curiosidade": "A Sopa Paraguaia é, na verdade, um bolo salgado de milho e queijo. A lenda diz que a receita nasceu de um erro militar durante a Guerra do Paraguai, quando um caldo engrossou demais no fogo e acabou virando o acompanhamento obrigatório do churrasco local.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 65,
     "titulo": "O caldo afrodisíaco do Pantanal",
-    "curiosidade": "O famoso Caldo de Piranha exige um preparo exaustivo para dissolver os espinhos do peixe. O resultado é uma sopa aveludada, rica em colagénio, que a sabedoria popular pantaneira jura a pés juntos ser um poderoso estimulante físico e afrodisíaco natural.",
+    "curiosidade": "O famoso Caldo de Piranha exige um preparo exaustivo para dissolver os espinhos do peixe. O resultado é uma sopa aveludada, rica em colágeno, que a sabedoria popular pantaneira jura a pés juntos ser um poderoso estimulante físico e afrodisíaco natural.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -365,8 +365,8 @@
   },
   {
     "id": 67,
-    "titulo": "A magia do gelado que vai ao forno",
-    "curiosidade": "O \"sorvete assado\" é uma sobremesa regional que desafia a lógica. O gelado é servido sobre frutas, coberto com merengue e levado a um forno bem quente. O truque? O merengue funciona como um escudo térmico, tostando por fora sem deixar o interior derreter.",
+    "titulo": "A magia do sorvete que vai ao forno",
+    "curiosidade": "O \"sorvete assado\" é uma sobremesa regional que desafia a lógica. O sorvete é servido sobre frutas, coberto com merengue e levado a um forno bem quente. O truque? O merengue funciona como um escudo térmico, tostando por fora sem deixar o interior derreter.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -380,14 +380,14 @@
   {
     "id": 69,
     "titulo": "O pão de queijo da Bolívia",
-    "curiosidade": "Se achavas que a chipa era a única rival do pão de queijo, tens de provar o Cuñapé. Trazido pela forte influência da fronteira boliviana, é um pequeno pão de polvilho esférico com uma textura incrivelmente elástica que conquistou o paladar do estado.",
+    "curiosidade": "Se você achava que a chipa era a única rival do pão de queijo, precisa provar o Cuñapé. Trazido pela forte influência da fronteira boliviana, é um pequeno pão de polvilho esférico com uma textura incrivelmente elástica que conquistou o paladar do estado.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 70,
     "titulo": "Iscas de Jacaré: entre o porco e o peixe",
-    "curiosidade": "Consumida estritamente a partir de criadouros legais, a carne de jacaré surpreende quem a prova. Com uma textura semelhante ao lombo de porco e um sabor subtil a peixe, é servida nas ruas e restaurantes em forma de pequenas iscas fritas, panadas em farinha de mandioca local.",
+    "curiosidade": "Consumida estritamente a partir de criadouros legais, a carne de jacaré surpreende quem a prova. Com uma textura semelhante ao lombo de porco e um sabor sutil de peixe, é servida nas ruas e restaurantes em forma de pequenas iscas fritas, empanadas em farinha de mandioca local.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -422,7 +422,7 @@
   {
     "id": 75,
     "titulo": "O peixe que serve de forno",
-    "curiosidade": "O pacu e a piraputanga destacam-se pela grande riqueza de gordura natural. A estratégia local mais eficaz para os preparar é assá-los inteiros e recheados com uma farofa de mandioca temperada, que absorve toda a gordura e os sucos libertados durante a cozedura.",
+    "curiosidade": "O pacu e a piraputanga se destacam pela grande riqueza de gordura natural. A estratégia local mais eficaz para prepará-los é assá-los inteiros e recheados com uma farofa de mandioca temperada, que absorve toda a gordura e os sucos liberados durante o cozimento.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -443,7 +443,7 @@
   {
     "id": 78,
     "titulo": "A autoestrada dos Bandeirantes",
-    "curiosidade": "Para chegarem ao antigo território do Mato Grosso à procura de ouro, os exploradores paulistas não abriam caminho pelo mato denso. Usaram os rios como estradas, subindo águas como as do Tietê, Sucuri e Pardo até atingirem a bacia do rio Paraguai.",
+    "curiosidade": "Para chegarem ao antigo território do Mato Grosso em busca de ouro, os exploradores paulistas não abriam caminho pelo mato denso. Usaram os rios como estradas, subindo águas como as do Tietê, Sucuri e Pardo até atingirem a bacia do rio Paraguai.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -456,15 +456,15 @@
   },
   {
     "id": 80,
-    "titulo": "O pavor económico de Cuiabá",
-    "curiosidade": "A região norte resistiu ativamente à separação do estado durante décadas. O motivo não era apego territorial, mas sim pavor económico: havia o medo real de que a emancipação do sul provocasse o esvaziamento e o colapso da economia estadual.",
+    "titulo": "O pavor econômico de Cuiabá",
+    "curiosidade": "A região norte resistiu ativamente à separação do estado durante décadas. O motivo não era apego territorial, mas sim pavor econômico: havia o medo real de que a emancipação do sul provocasse o esvaziamento e o colapso da economia estadual.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 81,
     "titulo": "O lobby que adormeceu",
-    "curiosidade": "A pressão civil pela divisão oficializou-se em 1932 com a fundação da \"Liga Divisionista\", uma entidade criada exclusivamente para forçar a criação da nova unidade federativa. Ironicamente, o projeto perdeu fôlego e a liga ficou desativada durante décadas.",
+    "curiosidade": "A pressão civil pela divisão se oficializou em 1932 com a fundação da \"Liga Divisionista\", uma entidade criada exclusivamente para forçar a criação da nova unidade federativa. Ironicamente, o projeto perdeu fôlego e a liga ficou desativada durante décadas.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -478,14 +478,14 @@
   {
     "id": 83,
     "titulo": "O escudo de fronteira",
-    "curiosidade": "Para além do jogo político, o desmembramento do estado teve um pilar estratégico militar: o governo central queria impulsionar o povoamento para fortalecer rapidamente a vigilância e a soberania nas vastas fronteiras locais com a Bolívia e o Paraguai.",
+    "curiosidade": "Além do jogo político, o desmembramento do estado teve um pilar estratégico militar: o governo central queria impulsionar o povoamento para fortalecer rapidamente a vigilância e a soberania nas vastas fronteiras locais com a Bolívia e o Paraguai.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 85,
     "titulo": "A economia de luxo do cerrado",
-    "curiosidade": "A guavira deixou de ser uma fruta silvestre apanhada no pasto para dinamizar uma economia turística sofisticada em Bonito. Hoje, a fruta nativa é processada em licores finos, gelados sem lactose, bombons e até em molhos exóticos que acompanham pastéis de carne de jacaré.",
+    "curiosidade": "A guavira deixou de ser uma fruta silvestre colhida no pasto para dinamizar uma economia turística sofisticada em Bonito. Hoje, a fruta nativa é processada em licores finos, sorvetes sem lactose, bombons e até em molhos exóticos que acompanham pastéis de carne de jacaré.",
     "fonte": "A Gastronomia do MS",
     "categoria": "economia"
   },
@@ -583,21 +583,21 @@
   {
     "id": 101,
     "titulo": "O primeiro governador reeleito",
-    "curiosidade": "Apesar da criação do estado na década de 70, a reeleição no executivo estadual só foi alcançada muito mais tarde. Zeca do PT fez história na política local ao tornar-se o primeiro governador reeleito de Mato Grosso do Sul, em 2002.",
+    "curiosidade": "Apesar da criação do estado na década de 70, a reeleição no executivo estadual só foi alcançada muito mais tarde. Zeca do PT fez história na política local ao se tornar o primeiro governador reeleito de Mato Grosso do Sul, em 2002.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 102,
     "titulo": "A privatização da energia",
-    "curiosidade": "A distribuição de energia elétrica foi um monopólio puramente estatal até ao final da década de 90. A Empresa Energética do Estado de Mato Grosso do Sul foi privatizada em 1997, transferindo o peso da infraestrutura de rede para o setor privado.",
+    "curiosidade": "A distribuição de energia elétrica foi um monopólio puramente estatal até o final da década de 90. A Empresa Energética do Estado de Mato Grosso do Sul foi privatizada em 1997, transferindo o peso da infraestrutura de rede para o setor privado.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 104,
     "titulo": "Os espanhóis no rio da Prata",
-    "curiosidade": "Muito antes da chegada dos bandeirantes paulistas, os espanhóis já exploravam a região do estado. Entraram pelo estuário do Rio da Prata e subiram os cursos de água em direção ao norte numa procura implacável por riquezas minerais.",
+    "curiosidade": "Muito antes da chegada dos bandeirantes paulistas, os espanhóis já exploravam a região do estado. Entraram pelo estuário do Rio da Prata e subiram os cursos de água em direção ao norte em uma busca implacável por riquezas minerais.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -611,35 +611,35 @@
   {
     "id": 106,
     "titulo": "A Sopa de Amendoim",
-    "curiosidade": "A fronteira com a Bolívia introduziu pratos pesados para combater os dias de frio rigoroso. A Sopa de Maní é um caldo de inverno denso, confecionado com amendoim moído, batata frita e legumes, sendo altamente energético e aveludado.",
+    "curiosidade": "A fronteira com a Bolívia introduziu pratos pesados para combater os dias de frio rigoroso. A Sopa de Maní é um caldo de inverno denso, preparado com amendoim moído, batata frita e legumes, sendo altamente energético e aveludado.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 107,
     "titulo": "O ensopado pré-colombiano",
-    "curiosidade": "O Locro é uma herança andina direta que sobrevive forte no estado. Trata-se de um ensopado rústico de milho branco em grãos, carne e abóbora, cozido lentamente até libertar todo o amido para aquecer o corpo.",
+    "curiosidade": "O Locro é uma herança andina direta que sobrevive forte no estado. Trata-se de um ensopado rústico de milho branco em grãos, carne e abóbora, cozido lentamente até liberar todo o amido para aquecer o corpo.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 108,
     "titulo": "O gado do século XVI",
-    "curiosidade": "A pecuária comercial que hoje domina o Pantanal teve um início distante. As primeiras cabeças de gado foram introduzidas pelos colonizadores portugueses ainda no século XVI, o que forçou séculos de adaptação genética do rebanho ao clima húmido.",
+    "curiosidade": "A pecuária comercial que hoje domina o Pantanal teve um início distante. As primeiras cabeças de gado foram introduzidas pelos colonizadores portugueses ainda no século XVI, o que forçou séculos de adaptação genética do rebanho ao clima úmido.",
     "fonte": "A Gastronomia do MS",
     "categoria": "historia"
   },
   {
     "id": 111,
     "titulo": "A lei da fruta símbolo",
-    "curiosidade": "A guavira não é apenas um ícone cultural no imaginário popular; o seu estatuto está gravado na legislação. Em 2017, a Lei nº 5.082 oficializou este pequeno fruto do cerrado como a Fruta Símbolo do Estado do Mato Grosso do Sul.",
+    "curiosidade": "A guavira não é apenas um ícone cultural no imaginário popular; seu status está gravado na legislação. Em 2017, a Lei nº 5.082 oficializou este pequeno fruto do cerrado como a Fruta Símbolo do Estado do Mato Grosso do Sul.",
     "fonte": "A Gastronomia do MS",
     "categoria": "cultura"
   },
   {
     "id": 113,
     "titulo": "A coquetelaria do cerrado",
-    "curiosidade": "A alta gastronomia transformou a fruta num insumo para a mixologia. Bares especializados em Bonito exploram a acidez natural e os óleos essenciais da guavira, misturando-a com destilados para criar cocktails de autor exclusivos.",
+    "curiosidade": "A alta gastronomia transformou a fruta num insumo para a mixologia. Bares especializados em Bonito exploram a acidez natural e os óleos essenciais da guavira, misturando-a com destilados para criar coquetéis de autor exclusivos.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -653,7 +653,7 @@
   {
     "id": 117,
     "titulo": "O rio sagrado dos Guarani",
-    "curiosidade": "Muito antes das barcaças de soja dominarem a logística, o rio Paraná já era considerado sagrado. As nações indígenas Guarani que habitavam as suas margens há séculos construíram grande parte da sua espiritualidade e folclore em redor das suas águas.",
+    "curiosidade": "Muito antes das barcaças de soja dominarem a logística, o rio Paraná já era considerado sagrado. As nações indígenas Guarani que habitavam as suas margens há séculos construíram grande parte da sua espiritualidade e folclore em torno de suas águas.",
     "fonte": "Paraná River Facts For Kids",
     "categoria": "historia"
   },
@@ -688,7 +688,7 @@
   {
     "id": 122,
     "titulo": "6.000 tigelas por noite",
-    "curiosidade": "O Sobá é uma verdadeira máquina económica. Apenas na Feira Central de Campo Grande, estima-se que sejam servidas até 6.000 tigelas deste prato numa única noite de pico, sustentando toda a engrenagem gastronómica da Esplanada Ferroviária.",
+    "curiosidade": "O Sobá é uma verdadeira máquina econômica. Apenas na Feira Central de Campo Grande, estima-se que sejam servidas até 6.000 tigelas deste prato numa única noite de pico, sustentando toda a engrenagem gastronômica da Esplanada Ferroviária.",
     "fonte": "A Gastronomia do MS",
     "categoria": "economia"
   },
@@ -702,28 +702,28 @@
   {
     "id": 124,
     "titulo": "O ecossistema de empregos",
-    "curiosidade": "O prato típico da capital não alimenta apenas os clientes. Desde o fabrico da massa e a preparação do caldo até ao atendimento nas mesas, a cadeia produtiva do Sobá gera, em média, dois mil empregos diretos e indiretos no município.",
+    "curiosidade": "O prato típico da capital não alimenta apenas os clientes. Da fabricação da massa e do preparo do caldo até o atendimento nas mesas, a cadeia produtiva do Sobá gera, em média, dois mil empregos diretos e indiretos no município.",
     "fonte": "A Gastronomia do MS",
     "categoria": "economia"
   },
   {
     "id": 125,
     "titulo": "O bioma dominante (e esquecido)",
-    "curiosidade": "O Pantanal rouba quase sempre as luzes da ribalta turística, mas não é o dono do estado. O bioma que realmente domina o território sul-mato-grossense é o Cerrado, cobrindo cerca de 61% da área total da região.",
+    "curiosidade": "O Pantanal quase sempre rouba os holofotes do turismo, mas não é o dono do estado. O bioma que realmente domina o território sul-mato-grossense é o Cerrado, cobrindo cerca de 61% da área total da região.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "geografia"
   },
   {
     "id": 127,
-    "titulo": "A monitorização dos gigantes",
-    "curiosidade": "O estado funciona como um laboratório a céu aberto. Organizações internacionais mantêm parcerias com institutos de pesquisa locais para monitorizar de perto os passos e a saúde de espécies ameaçadas emblemáticas, como o tatu-canastra e o lobo-guará.",
+    "titulo": "O monitoramento dos gigantes",
+    "curiosidade": "O estado funciona como um laboratório a céu aberto. Organizações internacionais mantêm parcerias com institutos de pesquisa locais para monitorar de perto os passos e a saúde de espécies ameaçadas emblemáticas, como o tatu-canastra e o lobo-guará.",
     "fonte": "Programa Cerrado Pantanal (WWF)",
     "categoria": "fauna"
   },
   {
     "id": 128,
     "titulo": "O paraíso dos morcegos",
-    "curiosidade": "Nas zonas de transição ecológica de MS, os pequenos mamíferos dominam em número de espécies. Apenas a família dos morcegos (Phyllostomidae) conta com 63 espécies diferentes registadas, que são fundamentais para a polinização e controlo de insetos.",
+    "curiosidade": "Nas zonas de transição ecológica de MS, os pequenos mamíferos dominam em número de espécies. Apenas a família dos morcegos (Phyllostomidae) conta com 63 espécies diferentes registradas, que são fundamentais para a polinização e controle de insetos.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "fauna"
   },
@@ -737,14 +737,14 @@
   {
     "id": 130,
     "titulo": "Sorvetes do cerrado",
-    "curiosidade": "Frutas exóticas de que muita gente de fora nunca ouviu falar, como a bocaiúva, a mangaba, o cajamanga e o pequi, foram transformadas num negócio lucrativo no estado, através de gelados artesanais e picolés que engarrafam o sabor puro do cerrado.",
+    "curiosidade": "Frutas exóticas de que muita gente de fora nunca ouviu falar, como a bocaiúva, a mangaba, o cajamanga e o pequi, foram transformadas num negócio lucrativo no estado, através de sorvetes artesanais e picolés que engarrafam o sabor puro do cerrado.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 131,
     "titulo": "O Aquário Gigante do Pantanal",
-    "curiosidade": "Campo Grande orgulha-se de abrigar o Bioparque Pantanal, reconhecido simplesmente como o maior aquário de água doce do mundo. O complexo recria fielmente os rios da região e tem até tanques dedicados em exclusivo às imensas vitórias-régias.",
+    "curiosidade": "Campo Grande se orgulha de abrigar o Bioparque Pantanal, reconhecido simplesmente como o maior aquário de água doce do mundo. O complexo recria fielmente os rios da região e tem até tanques dedicados exclusivamente às imensas vitórias-régias.",
     "fonte": "Bioparque Pantanal / Guia de Bonito MS",
     "categoria": "turismo"
   },
@@ -758,28 +758,28 @@
   {
     "id": 133,
     "titulo": "O monumento à linguiça",
-    "curiosidade": "O orgulho de Maracaju pelo seu embutido histórico ultrapassou as cozinhas. À entrada da cidade, existe um monumento gigantesco: uma escultura de uma linguiça enorme cruzada num espeto, que dá as boas-vindas aos fãs de churrasco.",
+    "curiosidade": "O orgulho de Maracaju pelo seu embutido histórico ultrapassou as cozinhas. Na entrada da cidade, existe um monumento gigantesco: uma escultura de uma linguiça enorme cruzada num espeto, que dá as boas-vindas aos fãs de churrasco.",
     "fonte": "7 Linguica De Maracaju Royalty-Free Images",
     "categoria": "cultura"
   },
   {
     "id": 134,
     "titulo": "Uma capital a caminho do milhão",
-    "curiosidade": "Esquece a imagem de um interior apenas feito de mato e boi. Campo Grande é uma verdadeira metrópole regional que suga a densidade demográfica do estado, tendo batido a marca dos 942 mil habitantes no último censo de 2022.",
+    "curiosidade": "Esqueça a imagem de um interior apenas feito de mato e boi. Campo Grande é uma verdadeira metrópole regional que suga a densidade demográfica do estado, tendo batido a marca dos 942 mil habitantes no último censo de 2022.",
     "fonte": "Campo Grande - Data Commons",
     "categoria": "geografia"
   },
   {
     "id": 135,
     "titulo": "Refúgios de asfalto",
-    "curiosidade": "Num estado onde a música sertaneja impera, as periferias criaram os seus próprios oásis. Pistas como o RDD Skate Park e a da Coophavilla II, em Campo Grande, são pólos vitais de resistência da cultura de rua, do rap e dos desportos radicais.",
+    "curiosidade": "Num estado onde a música sertaneja impera, as periferias criaram os seus próprios oásis. Pistas como o RDD Skate Park e a da Coophavilla II, em Campo Grande, são polos vitais de resistência da cultura de rua, do rap e dos esportes radicais.",
     "fonte": "Central do Skate MS / Cultura Urbana e Lendas",
     "categoria": "cultura"
   },
   {
     "id": 136,
     "titulo": "O ritmo que cruzou fronteiras",
-    "curiosidade": "O isolamento das fazendas pantaneiras gerou uma banda sonora própria. Batidas trazidas do Paraguai e da Argentina, como o chamamé e o vanerão, entranharam-se nas raízes do estado e hoje são as melodias de eleição nos grandes bailes do interior.",
+    "curiosidade": "O isolamento das fazendas pantaneiras gerou uma trilha sonora própria. Batidas trazidas do Paraguai e da Argentina, como o chamamé e o vanerão, se entranharam nas raízes do estado e hoje são as melodias preferidas nos grandes bailes do interior.",
     "fonte": "Wild Expedition MS",
     "categoria": "cultura"
   },
@@ -800,14 +800,14 @@
   {
     "id": 141,
     "titulo": "O pântano ameaçado pela sede",
-    "curiosidade": "O Pantanal está a sentir o peso do clima. Dados hidrológicos recentes apontam que o aumento de secas extremas na bacia ameaça o ciclo natural de cheias que historicamente mantém o ecossistema vivo.",
+    "curiosidade": "O Pantanal está sentindo o peso do clima. Dados hidrológicos recentes apontam que o aumento de secas extremas na bacia ameaça o ciclo natural de cheias que historicamente mantém o ecossistema vivo.",
     "fonte": "Rainfall and Extreme Drought Detection (MDPI)",
     "categoria": "geografia"
   },
   {
     "id": 143,
     "titulo": "A fruta que virou relíquia de quintal",
-    "curiosidade": "O amor pela guavira é tamanho que as populações urbanas não querem depender da natureza brava. Hoje é comum os moradores recolherem sementes no campo para plantar \"guavirais\" domésticos no quintal de casa, tentando engarrafar o sabor da infância.",
+    "curiosidade": "O amor pela guavira é tamanho que as populações urbanas não querem depender da natureza brava. Hoje é comum os moradores coletarem sementes no campo para plantar \"guavirais\" domésticos no quintal de casa, tentando engarrafar o sabor da infância.",
     "fonte": "GUAVIRA MS (Documentário)",
     "categoria": "flora"
   },
@@ -835,7 +835,7 @@
   {
     "id": 147,
     "titulo": "A primeira Polícia do Pantanal",
-    "curiosidade": "Na década de 80, o Pantanal sofria uma devastação brutal às mãos de caçadores e grandes empresas pesqueiras. Para travar a sangria ambiental, o governo estadual foi forçado a criar e instalar a primeira companhia de Polícia Florestal dedicada exclusivamente à região.",
+    "curiosidade": "Na década de 80, o Pantanal sofria uma devastação brutal às mãos de caçadores e grandes empresas pesqueiras. Para conter a sangria ambiental, o governo estadual foi forçado a criar e instalar a primeira companhia de Polícia Florestal dedicada exclusivamente à região.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -849,7 +849,7 @@
   {
     "id": 149,
     "titulo": "O estado rachado ao meio",
-    "curiosidade": "As águas dividem a demografia do MS. A bacia do rio Paraná ocupa 47% do estado e concentra 78% da população. Já a bacia do Alto Paraguai ocupa os restantes 53% do território, mas é praticamente vazia de habitantes devido às áreas alagadas do Pantanal.",
+    "curiosidade": "As águas dividem a demografia do MS. A bacia do rio Paraná ocupa 47% do estado e concentra 78% da população. Já a bacia do Alto Paraguai ocupa os 53% restantes do território, mas é praticamente vazia de habitantes devido às áreas alagadas do Pantanal.",
     "fonte": "Characterisation and assessment of PRNH",
     "categoria": "geografia"
   },
@@ -863,20 +863,20 @@
   {
     "id": 151,
     "titulo": "O exército de marsupiais",
-    "curiosidade": "Quando se pensa na fauna local, as onças e os jacarés dominam a imaginação. No entanto, a biodiversidade silenciosa é imensa: os biólogos já catalogaram pelo menos 31 espécies diferentes de marsupiais (como os gambás) a viver nos ecossistemas do estado.",
+    "curiosidade": "Quando se pensa na fauna local, as onças e os jacarés dominam a imaginação. No entanto, a biodiversidade silenciosa é imensa: os biólogos já catalogaram pelo menos 31 espécies diferentes de marsupiais (como os gambás) vivendo nos ecossistemas do estado.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "fauna"
   },
   {
     "id": 152,
     "titulo": "O escudo da fronteira",
-    "curiosidade": "Gerir cerca de 400 km de fronteira com a Bolívia e o Paraguai exigiu medidas drásticas nos anos 80. O estado foi pioneiro ao criar o Grupo de Operações de Fronteira (GOF), uma força tática focada em reprimir o contrabando e a caça ilegal na linha que divide os países.",
+    "curiosidade": "Administrar cerca de 400 km de fronteira com a Bolívia e o Paraguai exigiu medidas drásticas nos anos 80. O estado foi pioneiro ao criar o Grupo de Operações de Fronteira (GOF), uma força tática focada em reprimir o contrabando e a caça ilegal na linha que divide os países.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 153,
-    "titulo": "A fuga aos impostos que salva a natureza",
+    "titulo": "A fuga dos impostos que salva a natureza",
     "curiosidade": "A criação de Reservas Particulares (RPPNs) disparou entre os fazendeiros. Além da consciência ecológica, a manobra tem um forte apelo financeiro: transformar parte da terra em reserva isenta o proprietário do imposto rural (ITR) e agrega um enorme valor à marca da fazenda.",
     "fonte": "History of Private Land Conservation",
     "categoria": "geografia"
@@ -898,21 +898,21 @@
   {
     "id": 157,
     "titulo": "O peixe desenhado para a brasa",
-    "curiosidade": "O Pintado é considerado o rei indiscutível do churrasco pantaneiro. O seu estatuto premium vem de uma vantagem anatómica: a total ausência de espinhos intramusculares em formato de \"Y\", o que permite cortes de postas grossas e limpas diretas para o fogo.",
+    "curiosidade": "O Pintado é considerado o rei indiscutível do churrasco pantaneiro. Seu status premium vem de uma vantagem anatômica: a total ausência de espinhos intramusculares em formato de \"Y\", o que permite cortes de postas grossas e limpas diretas para o fogo.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
   {
     "id": 158,
     "titulo": "Um clima bipolar",
-    "curiosidade": "A posição continental do estado não permite meio-termo. Cidades que enfrentam um calor sufocante e seco acima dos 40°C durante o verão podem, meses depois, registar geadas destrutivas com a entrada de massas polares através do sul do continente.",
+    "curiosidade": "A posição continental do estado não permite meio-termo. Cidades que enfrentam um calor sufocante e seco acima dos 40°C durante o verão podem, meses depois, registrar geadas destrutivas com a entrada de massas polares através do sul do continente.",
     "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
     "categoria": "geografia"
   },
   {
     "id": 159,
     "titulo": "O quilombo do turismo",
-    "curiosidade": "A apenas 45 km da capital, a comunidade de Furnas do Dionísio é um reduto vivo de resistência. Este quilombo histórico, encravado num vale, transformou-se num polo de turismo rural, preservando a agricultura artesanal e a memória afro-brasileira no Centro-Oeste.",
+    "curiosidade": "A apenas 45 km da capital, a comunidade de Furnas do Dionísio é um reduto vivo de resistência. Este quilombo histórico, encravado num vale, se transformou em um polo de turismo rural, preservando a agricultura artesanal e a memória afro-brasileira no Centro-Oeste.",
     "fonte": "A Gastronomia do MS / Tourist Regions",
     "categoria": "turismo"
   },
@@ -926,14 +926,14 @@
   {
     "id": 161,
     "titulo": "A selva sem identidade própria",
-    "curiosidade": "O Pantanal não possui uma flora endémica, ou seja, não tem plantas que só existam lá. É um verdadeiro mosaico ecológico, formado por retalhos de vegetação da Floresta Amazónica, do Cerrado, do Chaco e da Mata Atlântica que se adaptaram aos alagamentos.",
+    "curiosidade": "O Pantanal não possui uma flora endêmica, ou seja, não tem plantas que só existam lá. É um verdadeiro mosaico ecológico, formado por retalhos de vegetação da Floresta Amazônica, do Cerrado, do Chaco e da Mata Atlântica que se adaptaram aos alagamentos.",
     "fonte": "Hidrovia Report - Wetland Hydrology",
     "categoria": "flora"
   },
   {
     "id": 162,
-    "titulo": "Cerveja com sabor a cerrado",
-    "curiosidade": "A guavira não serve apenas para sumos e gelados. O alto teor de açúcar da fruta torna-a perfeita para a fermentação, e várias cervejarias artesanais do estado já utilizam o fruto para criar cervejas exclusivas com notas cítricas locais.",
+    "titulo": "Cerveja com sabor de cerrado",
+    "curiosidade": "A guavira não serve apenas para sucos e sorvetes. O alto teor de açúcar da fruta a torna perfeita para a fermentação, e várias cervejarias artesanais do estado já utilizam o fruto para criar cervejas exclusivas com notas cítricas locais.",
     "fonte": "Guavira - Slow Food Brasil",
     "categoria": "gastronomia"
   },
@@ -947,21 +947,21 @@
   {
     "id": 164,
     "titulo": "A arte dos índios cavaleiros",
-    "curiosidade": "A etnia Kadiwéu é famosa pela sua cerâmica e pintura corporal. As mulheres da tribo não usam tintas industriais: extraem pigmentos naturais de diferentes tipos de terra e seivas para traçar padrões geométricos incrivelmente complexos, que são marca registada do estado.",
+    "curiosidade": "A etnia Kadiwéu é famosa pela sua cerâmica e pintura corporal. As mulheres da tribo não usam tintas industriais: extraem pigmentos naturais de diferentes tipos de terra e seivas para traçar padrões geométricos incrivelmente complexos, que são marca registrada do estado.",
     "fonte": "Wild Expedition MS / Cartilha Patrimônio Cultural",
     "categoria": "cultura"
   },
   {
     "id": 165,
     "titulo": "Uma rodovia feita de água",
-    "curiosidade": "Durante a época das cheias, o Rio Paraguai transforma-se na única verdadeira autoestrada do Pantanal. É ele que garante o acesso e o escoamento de mantimentos para centenas de fazendas e comunidades ribeirinhas que ficam meses isoladas por terra.",
+    "curiosidade": "Durante a época das cheias, o Rio Paraguai se transforma na única verdadeira estrada do Pantanal. É ele que garante o acesso e o escoamento de mantimentos para centenas de fazendas e comunidades ribeirinhas que ficam meses isoladas por terra.",
     "fonte": "Blue Action Paper / Hidrovia Report",
     "categoria": "geografia"
   },
   {
     "id": 166,
     "titulo": "O \"pão de alho\" pantaneiro",
-    "curiosidade": "Num churrasco sul-mato-grossense raiz, o pão de alho é muitas vezes dispensado. O acompanhamento obrigatório para limpar o paladar entre as carnes é a mandioca amarela (macaxeira), servida cozida a desfazer-se ou frita em blocos grossos.",
+    "curiosidade": "Num churrasco sul-mato-grossense raiz, o pão de alho é muitas vezes dispensado. O acompanhamento obrigatório para limpar o paladar entre as carnes é a mandioca amarela (macaxeira), servida cozida até desmanchar ou frita em blocos grossos.",
     "fonte": "Regional Cuisine of MS",
     "categoria": "gastronomia"
   },
@@ -975,7 +975,7 @@
   {
     "id": 168,
     "titulo": "A elegância do Art Déco no faroeste",
-    "curiosidade": "O centro histórico de Campo Grande esconde uma herança arquitetónica valiosa. Graças à riqueza trazida pela ferrovia nas décadas de 30 e 40, a cidade foi tomada por casarões e edifícios de linhas retas e elegantes, típicas do requinte do estilo Art Déco.",
+    "curiosidade": "O centro histórico de Campo Grande esconde uma herança arquitetônica valiosa. Graças à riqueza trazida pela ferrovia nas décadas de 30 e 40, a cidade foi tomada por casarões e edifícios de linhas retas e elegantes, típicas do requinte do estilo Art Déco.",
     "fonte": "Cultura Urbana e Lendas Urbanas de MS",
     "categoria": "historia"
   },
@@ -1002,8 +1002,8 @@
   },
   {
     "id": 176,
-    "titulo": "O pequeno-almoço dos campeões (Quebra-Torto)",
-    "curiosidade": "Nas fazendas pantaneiras, a primeira refeição do dia não tem pão com manteiga. O famoso \"Quebra-Torto\" é um prato pesado, servido de madrugada, cheio de arroz carreteiro, ovos fritos e mandioca, feito exclusivamente para garantir que o peão aguente o trabalho bruto a cavalo até ao meio-dia.",
+    "titulo": "O café da manhã dos campeões (Quebra-Torto)",
+    "curiosidade": "Nas fazendas pantaneiras, a primeira refeição do dia não tem pão com manteiga. O famoso \"Quebra-Torto\" é um prato pesado, servido de madrugada, cheio de arroz carreteiro, ovos fritos e mandioca, feito exclusivamente para garantir que o peão aguente o trabalho bruto a cavalo até o meio-dia.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
@@ -1038,21 +1038,21 @@
   {
     "id": 181,
     "titulo": "O voo do gigante",
-    "curiosidade": "Símbolo inquestionável do Pantanal, o Tuiuiú não passa despercebido. Com o seu colar vermelho e bico enorme, as asas desta ave podem chegar a quase três metros de envergadura quando abertas, o que a torna na maior ave voadora de todo o Brasil.",
+    "curiosidade": "Símbolo inquestionável do Pantanal, o Tuiuiú não passa despercebido. Com o seu colar vermelho e bico enorme, as asas desta ave podem chegar a quase três metros de envergadura quando abertas, o que a torna a maior ave voadora de todo o Brasil.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "fauna"
   },
   {
     "id": 182,
-    "titulo": "A maior colónia da ilha",
-    "curiosidade": "Campo Grande não se limitou a adotar a culinária asiática. Graças às intensas levas de imigração iniciadas em 1914 para trabalhar na ferrovia, a capital abriga hoje a terceira maior colónia de descendentes de imigrantes da ilha de Okinawa de todo o mundo.",
+    "titulo": "A maior colônia da ilha",
+    "curiosidade": "Campo Grande não se limitou a adotar a culinária asiática. Graças às intensas levas de imigração iniciadas em 1914 para trabalhar na ferrovia, a capital abriga hoje a terceira maior colônia de descendentes de imigrantes da ilha de Okinawa de todo o mundo.",
     "fonte": "Taxonomia Cultural e Ecológica de MS",
     "categoria": "cultura"
   },
   {
     "id": 183,
     "titulo": "As cheias com fuso horário",
-    "curiosidade": "A dinâmica do Pantanal desafia a lógica. Como a planície é absurdamente plana, a água das chuvas de verão no norte demora meses a escorrer. O resultado é que no sul do Pantanal a maior época de cheias e alagamentos acontece em pleno período de seca.",
+    "curiosidade": "A dinâmica do Pantanal desafia a lógica. Como a planície é absurdamente plana, a água das chuvas de verão no norte demora meses para escorrer. O resultado é que no sul do Pantanal a maior época de cheias e alagamentos acontece em pleno período de seca.",
     "fonte": "Hidrovia Report - Wetland Hydrology",
     "categoria": "geografia"
   },
@@ -1066,7 +1066,7 @@
   {
     "id": 186,
     "titulo": "Tereré: a lei da sobrevivência",
-    "curiosidade": "Enquanto os estados do sul do Brasil bebem o chimarrão a ferver, o MS inverteu a regra por pura necessidade. O tereré usa a mesma erva-mate, mas é servido com água estupidamente gelada, sendo o único mecanismo viável para o corpo suportar o calor de 40°C.",
+    "curiosidade": "Enquanto os estados do sul do Brasil bebem o chimarrão fervendo, o MS inverteu a regra por pura necessidade. O tereré usa a mesma erva-mate, mas é servido com água estupidamente gelada, sendo o único mecanismo viável para o corpo suportar o calor de 40°C.",
     "fonte": "A Gastronomia do MS",
     "categoria": "cultura"
   },
@@ -1094,7 +1094,7 @@
   {
     "id": 190,
     "titulo": "O folclore do contrabando",
-    "curiosidade": "Cidades como Ponta Porã conviveram durante décadas com o ciclo massivo do contrabando (do café aos eletrónicos). Esta economia paralela foi tão forte que moldou tensões sociais, lendas urbanas locais e até inspirou músicas sobre os temidos \"muambeiros\" da fronteira.",
+    "curiosidade": "Cidades como Ponta Porã conviveram durante décadas com o ciclo massivo do contrabando (do café aos eletrônicos). Esta economia paralela foi tão forte que moldou tensões sociais, lendas urbanas locais e até inspirou músicas sobre os temidos \"muambeiros\" da fronteira.",
     "fonte": "Livro História do Mato Grosso do Sul / Cultura Urbana de MS",
     "categoria": "historia"
   },
@@ -1108,91 +1108,91 @@
   {
     "id": 192,
     "titulo": "A capital secreta do interior",
-    "curiosidade": "Enquanto Campo Grande atrai os holofotes, Dourados funciona como a verdadeira \"capital do interior\". Com mais de 240 mil habitantes, a cidade é um motor económico brutal, sustentando grande parte da produção agroindustrial e universitária da região sul.",
+    "curiosidade": "Enquanto Campo Grande atrai os holofotes, Dourados funciona como a verdadeira \"capital do interior\". Com mais de 240 mil habitantes, a cidade é um motor econômico brutal, sustentando grande parte da produção agroindustrial e universitária da região sul.",
     "fonte": "Climate: Mato Grosso do Sul in Brazil",
     "categoria": "economia"
   },
   {
     "id": 193,
     "titulo": "Os livros que protegem a história",
-    "curiosidade": "O estado não protege o seu património apenas com leis vagas. Existe um sistema rigoroso chamado \"Livros do Tombo\" (dividido em História, Belas Artes e Saberes), onde relíquias arqueológicas e tradições imateriais são formalmente registadas para nunca serem apagadas.",
+    "curiosidade": "O estado não protege o seu patrimônio apenas com leis vagas. Existe um sistema rigoroso chamado \"Livros do Tombo\" (dividido em História, Belas Artes e Saberes), onde relíquias arqueológicas e tradições imateriais são formalmente registradas para nunca serem apagadas.",
     "fonte": "Cartilha Patrimônio Cultural de MS",
     "categoria": "historia"
   },
   {
     "id": 194,
     "titulo": "Um cofre de óleos essenciais",
-    "curiosidade": "A guavira vale muito mais do que a sua polpa doce. As sementes da fruta estão carregadas de ácidos gordos puros, e os óleos extraídos da casca já estão na mira da indústria cosmética e de aromatizantes pelo seu alto valor de mercado.",
+    "curiosidade": "A guavira vale muito mais do que a sua polpa doce. As sementes da fruta estão carregadas de ácidos graxos puros, e os óleos extraídos da casca já estão na mira da indústria cosmética e de aromatizantes pelo seu alto valor de mercado.",
     "fonte": "GUABIROBA, GUABIRÁ (Documentário)",
     "categoria": "flora"
   },
   {
     "id": 195,
     "titulo": "A blindagem invisível do gado",
-    "curiosidade": "O MS é um autêntico milagre sanitário. Mesmo com um rebanho bovino gigantesco a pastar livremente ao lado de animais selvagens (que podem ser portadores de vírus), o estado mantém o cobiçado estatuto de zona livre de febre aftosa há mais de 15 anos.",
+    "curiosidade": "O MS é um autêntico milagre sanitário. Mesmo com um rebanho bovino gigantesco pastando livremente ao lado de animais selvagens (que podem ser portadores de vírus), o estado mantém o cobiçado status de zona livre de febre aftosa há mais de 15 anos.",
     "fonte": "Risk of resident wildlife as source of disease",
     "categoria": "economia"
   },
   {
     "id": 197,
     "titulo": "O buraco que engoliu a floresta",
-    "curiosidade": "O Buraco das Araras não é apenas um ponto no mapa. Trata-se de uma dolina colossal (uma caverna gigantesca que colapsou) que criou um ecossistema isolado no fundo. Hoje, a cratera possui um trilho de 970 metros desenhado especificamente para fotógrafos de vida selvagem.",
+    "curiosidade": "O Buraco das Araras não é apenas um ponto no mapa. Trata-se de uma dolina colossal (uma caverna gigantesca que colapsou) que criou um ecossistema isolado no fundo. Hoje, a cratera possui uma trilha de 970 metros desenhado especificamente para fotógrafos de vida selvagem.",
     "fonte": "Tourism Cares Maps",
     "categoria": "turismo"
   },
   {
     "id": 199,
     "titulo": "O cerco ao Cerrado",
-    "curiosidade": "A biodiversidade local corre contra o tempo. Dados de monitorização por satélite mostram que o Brasil perdeu 15% das suas florestas naturais nas últimas quatro décadas, empurrando a preservação do bioma do Cerrado em MS para um ponto de rutura crítico.",
+    "curiosidade": "A biodiversidade local corre contra o tempo. Dados de monitoramento por satélite mostram que o Brasil perdeu 15% das suas florestas naturais nas últimas quatro décadas, empurrando a preservação do bioma do Cerrado em MS para um ponto de ruptura crítico.",
     "fonte": "MapBiomas Brasil",
     "categoria": "geografia"
   },
   {
     "id": 200,
     "titulo": "Fazendeiros que viraram guardas",
-    "curiosidade": "Um estudo feito com 34 Reservas Particulares (RPPNs) no MS revelou um dado surpreendente: a prioridade absoluta dos donos dessas terras não é explorar o turismo lucrativo, mas sim promover a investigação científica e a conservação cega da flora nativa.",
+    "curiosidade": "Um estudo feito com 34 Reservas Particulares (RPPNs) no MS revelou um dado surpreendente: a prioridade absoluta dos donos dessas terras não é explorar o turismo lucrativo, mas sim promover a pesquisa científica e a conservação cega da flora nativa.",
     "fonte": "Characterisation and assessment of PRNH",
     "categoria": "geografia"
   },
   {
     "id": 201,
     "titulo": "Muito além do boi e da soja",
-    "curiosidade": "Para não ficar refém de apenas duas indústrias pesadas, o interior do estado começou a reagir. Cooperativas e instituições locais injetam fundos na tecnologia para a fruticultura, a apicultura e a piscicultura, criando novas formas de rendimento para os pequenos produtores.",
+    "curiosidade": "Para não ficar refém de apenas duas indústrias pesadas, o interior do estado começou a reagir. Cooperativas e instituições locais injetam fundos na tecnologia para a fruticultura, a apicultura e a piscicultura, criando novas fontes de renda para os pequenos produtores.",
     "fonte": "Sistema Famasul",
     "categoria": "economia"
   },
   {
     "id": 203,
     "titulo": "O rapel para o centro da terra",
-    "curiosidade": "Em Bonito, o Abismo Anhumas desafia os turistas convencionais. Trata-se de uma caverna profunda onde a única forma de acesso é descer 72 metros pendurado numa corda de rapel, aterrando num lago subterrâneo cristalino cercado por cones de calcário gigantes.",
+    "curiosidade": "Em Bonito, o Abismo Anhumas desafia os turistas convencionais. Trata-se de uma caverna profunda onde a única forma de acesso é descer 72 metros pendurado numa corda de rapel, chegando a um lago subterrâneo cristalino cercado por cones de calcário gigantes.",
     "fonte": "Guia de Bonito MS (Acqua Viagens)",
     "categoria": "turismo"
   },
   {
     "id": 204,
     "titulo": "As veias esquecidas do estado",
-    "curiosidade": "Toda a gente fala do rio Paraguai e do Paraná, mas o mapa hidrográfico do estado esconde outras forças. Rios menos mediáticos, como o Aporé, Sucuriú, Ivinhema e Iguatemi, são as verdadeiras veias que irrigam o agronegócio e dão de beber à fauna de ponta a ponta.",
+    "curiosidade": "Todo mundo fala do rio Paraguai e do Paraná, mas o mapa hidrográfico do estado esconde outras forças. Rios menos midiáticos, como o Aporé, Sucuriú, Ivinhema e Iguatemi, são as verdadeiras veias que irrigam o agronegócio e dão de beber à fauna de ponta a ponta.",
     "fonte": "Risk of resident wildlife as source of disease",
     "categoria": "geografia"
   },
   {
     "id": 205,
     "titulo": "O alerta do aquecimento global",
-    "curiosidade": "O estado tem sentido na pele a força das alterações climáticas. Dados científicos comprovaram que 2024 foi o primeiro ano em que o mundo quebrou a barreira global de 1,5°C de aquecimento, um limite crítico que agravou diretamente a intensidade das secas no Pantanal.",
+    "curiosidade": "O estado tem sentido na pele a força das mudanças climáticas. Dados científicos comprovaram que 2024 foi o primeiro ano em que o mundo quebrou a barreira global de 1,5°C de aquecimento, um limite crítico que agravou diretamente a intensidade das secas no Pantanal.",
     "fonte": "Revista Fapesp",
     "categoria": "geografia"
   },
   {
     "id": 207,
     "titulo": "A avenida que divide dois países",
-    "curiosidade": "A fronteira entre Ponta Porã (MS) e Pedro Juan Caballero (Paraguai) é tão fluida que não há muros, rios ou cercas de arame. A linha internacional é literalmente uma avenida urbana movimentada onde se pode colocar um pé em cada país apenas atravessando a passadeira.",
+    "curiosidade": "A fronteira entre Ponta Porã (MS) e Pedro Juan Caballero (Paraguai) é tão fluida que não há muros, rios ou cercas de arame. A linha internacional é literalmente uma avenida urbana movimentada onde se pode colocar um pé em cada país apenas atravessando a faixa de pedestres.",
     "fonte": "Risk of resident wildlife as source of disease",
     "categoria": "geografia"
   },
   {
     "id": 208,
     "titulo": "O doce quilombola do Centro-Oeste",
-    "curiosidade": "A apenas 45 km da capital, a comunidade quilombola de Furnas do Dionísio encontrou na cana-de-açúcar a sua salvação económica e cultural. A produção de rapadura e melaço nos antigos engenhos de madeira atrai multidões e garante a sobrevivência da história afro-brasileira no estado.",
+    "curiosidade": "A apenas 45 km da capital, a comunidade quilombola de Furnas do Dionísio encontrou na cana-de-açúcar a sua salvação econômica e cultural. A produção de rapadura e melaço nos antigos engenhos de madeira atrai multidões e garante a sobrevivência da história afro-brasileira no estado.",
     "fonte": "A Gastronomia do MS / Tourist Regions",
     "categoria": "gastronomia"
   },
@@ -1213,7 +1213,7 @@
   {
     "id": 211,
     "titulo": "Muito mais do que um aquário",
-    "curiosidade": "O Bioparque Pantanal não é um mero cenário para tirar fotografias. Os seus imensos tanques de águas doces funcionam como um complexo laboratório biológico, onde cientistas locais trabalham focados na preservação genética de espécies em risco de extinção da bacia pantaneira.",
+    "curiosidade": "O Bioparque Pantanal não é um mero cenário para tirar fotos. Os seus imensos tanques de águas doces funcionam como um complexo laboratório biológico, onde cientistas locais trabalham focados na preservação genética de espécies em risco de extinção da bacia pantaneira.",
     "fonte": "Baía Vitória-régia – Bio Parque Pantanal",
     "categoria": "turismo"
   },
@@ -1227,21 +1227,21 @@
   {
     "id": 214,
     "titulo": "A onça que vale mais viva do que morta",
-    "curiosidade": "Historicamente abatidas por atacarem o rebanho, as onças-pintadas estão a ganhar um novo estatuto. Fazendas pioneiras perceberam que manter a onça viva e usar o território para o ecoturismo e safaris fotográficos gera um lucro absurdamente maior do que os bezerros que ela devora.",
+    "curiosidade": "Historicamente abatidas por atacarem o rebanho, as onças-pintadas estão ganhando um novo status. Fazendas pioneiras perceberam que manter a onça viva e usar o território para o ecoturismo e safaris fotográficos gera um lucro absurdamente maior do que os bezerros que ela devora.",
     "fonte": "Pantanal Conservation Area / WWF",
     "categoria": "fauna"
   },
   {
     "id": 216,
     "titulo": "O estado de duas águas",
-    "curiosidade": "A geografia de MS é gerida por dois motores hídricos completamente distintos. A metade leste escoa para a potente Bacia do Paraná (focada na indústria e eletricidade), enquanto a parte oeste drena lentamente para a Bacia do Paraguai, o sistema que inunda e dá vida ao Pantanal.",
+    "curiosidade": "A geografia de MS é comandada por dois motores hídricos completamente distintos. A metade leste escoa para a potente Bacia do Paraná (focada na indústria e eletricidade), enquanto a parte oeste drena lentamente para a Bacia do Paraguai, o sistema que inunda e dá vida ao Pantanal.",
     "fonte": "Characterisation and assessment of PRNH",
     "categoria": "geografia"
   },
   {
     "id": 217,
-    "titulo": "O comboio musical do Pantanal",
-    "curiosidade": "A histórica linha férrea da Noroeste do Brasil (NOB) gerou uma das rotas de passageiros mais poéticas do país. A viagem de Campo Grande até Corumbá originou o famoso \"Trem do Pantanal\", experiência tão marcante que acabou por ser eternizada como hino da música popular do estado.",
+    "titulo": "O trem musical do Pantanal",
+    "curiosidade": "A histórica linha férrea da Noroeste do Brasil (NOB) gerou uma das rotas de passageiros mais poéticas do país. A viagem de Campo Grande até Corumbá originou o famoso \"Trem do Pantanal\", experiência tão marcante que acabou sendo eternizada como hino da música popular do estado.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
@@ -1262,13 +1262,13 @@
   {
     "id": 221,
     "titulo": "O paraíso tropical escondido",
-    "curiosidade": "O clima de MS não é apenas feito de cerrado seco e calor extremo. No extremo sudoeste do estado, mesmo a sul do Pantanal, esconde-se um microclima de floresta tropical onde não existe estação seca e chove de forma constante o ano inteiro.",
+    "curiosidade": "O clima de MS não é apenas feito de cerrado seco e calor extremo. No extremo sudoeste do estado, logo ao sul do Pantanal, esconde-se um microclima de floresta tropical onde não existe estação seca e chove de forma constante o ano inteiro.",
     "fonte": "Climate Regionalization in Mato Grosso do Sul (SciELO)",
     "categoria": "geografia"
   },
   {
     "id": 222,
-    "titulo": "O Forte blindado pelo património",
+    "titulo": "O Forte blindado pelo patrimônio",
     "curiosidade": "O Forte de Coimbra, cravado em Corumbá, não é apenas uma velharia militar que protegeu as fronteiras platinas. A sua estrutura de pedra é tão vital para a memória de resistência do país que foi um dos primeiros monumentos de MS a ser tombado pelo governo federal.",
     "fonte": "Cartilha Patrimônio Cultural de MS / IPHAN",
     "categoria": "historia"
@@ -1276,35 +1276,35 @@
   {
     "id": 223,
     "titulo": "O porto que parou no tempo",
-    "curiosidade": "O Casario do Porto de Corumbá transporta quem o visita direto para o século XIX. Este imenso complexo arquitetónico à beira do rio Paraguai foi o centro financeiro do comércio sul-americano e hoje está protegido à prova de bala como património histórico nacional.",
+    "curiosidade": "O Casario do Porto de Corumbá transporta quem o visita direto para o século XIX. Este imenso complexo arquitetônico à beira do rio Paraguai foi o centro financeiro do comércio sul-americano e hoje está protegido à prova de bala como patrimônio histórico nacional.",
     "fonte": "Cartilha Patrimônio Cultural de MS",
     "categoria": "historia"
   },
   {
     "id": 224,
     "titulo": "O cão selvagem que ninguém vê",
-    "curiosidade": "Esquece a onça-pintada por um minuto. O Pantanal é o campo de caça de um dos predadores mais raros da América do Sul: o cachorro-do-mato-vinagre (bush dog). Este carnívoro pequeno, ágil e que caça em alcateias é uma autêntica lenda que até os biólogos têm dificuldade em avistar.",
+    "curiosidade": "Esqueça a onça-pintada por um minuto. O Pantanal é o campo de caça de um dos predadores mais raros da América do Sul: o cachorro-do-mato-vinagre (bush dog). Este carnívoro pequeno, ágil e que caça em alcateias é uma autêntica lenda que até os biólogos têm dificuldade em avistar.",
     "fonte": "Hidrovia Report - Wetland Hydrology",
     "categoria": "fauna"
   },
   {
     "id": 225,
-    "titulo": "Três nações a beber da mesma água",
-    "curiosidade": "A colossal Bacia do Alto Paraguai ignora completamente a política humana. Este sistema de águas estende-se por mais de 624 mil quilómetros quadrados, dividindo-se entre o Brasil (62%), a Bolívia (20%) e o Paraguai (18%), exigindo diplomacia constante para não secar.",
+    "titulo": "Três nações bebendo da mesma água",
+    "curiosidade": "A colossal Bacia do Alto Paraguai ignora completamente a política humana. Este sistema de águas estende-se por mais de 624 mil quilômetros quadrados, dividindo-se entre o Brasil (62%), a Bolívia (20%) e o Paraguai (18%), exigindo diplomacia constante para não secar.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "geografia"
   },
   {
     "id": 226,
     "titulo": "Uma gruta protegida por decreto",
-    "curiosidade": "As águas turquesa da Gruta do Lago Azul, em Bonito, são tão surreais que o turismo teve de ser colocado em segundo plano. A gruta e as suas estalactites receberam proteção máxima de tombamento federal para garantir que o turismo de massas não destrói os fósseis afundados no local.",
+    "curiosidade": "As águas turquesa da Gruta do Lago Azul, em Bonito, são tão surreais que o turismo teve de ser colocado em segundo plano. A gruta e as suas estalactites receberam proteção máxima de tombamento federal para garantir que o turismo de massa não destrua os fósseis afundados no local.",
     "fonte": "Cartilha Patrimônio Cultural de MS",
     "categoria": "turismo"
   },
   {
     "id": 227,
     "titulo": "A missão dos 11 milhões de árvores",
-    "curiosidade": "Para evitar que o Pantanal acabe por secar de vez, uma mega coligação ambiental criou o Pacto das Cabeceiras. A meta bruta é recuperar 700 quilómetros de rios planálticos através da plantação massiva de mais de 11 milhões de árvores, gerando mais de mil postos de trabalho diretos.",
+    "curiosidade": "Para evitar que o Pantanal acabe secando de vez, uma mega coalizão ambiental criou o Pacto das Cabeceiras. A meta bruta é recuperar 700 quilômetros de rios planálticos através da plantação massiva de mais de 11 milhões de árvores, gerando mais de mil postos de trabalho diretos.",
     "fonte": "Infographics show the importance of the Pantanal",
     "categoria": "geografia"
   },
@@ -1332,7 +1332,7 @@
   {
     "id": 232,
     "titulo": "O lobo que perde terreno para a soja",
-    "curiosidade": "O desmatamento e o avanço agressivo das plantações no planalto estão a empurrar o lobo-guará para um beco sem saída. A perda brutal da cobertura de cerrado raso é hoje a maior ameaça à sobrevivência do maior canídeo da América do Sul no território sul-mato-grossense.",
+    "curiosidade": "O desmatamento e o avanço agressivo das plantações no planalto estão empurrando o lobo-guará para um beco sem saída. A perda brutal da cobertura de cerrado raso é hoje a maior ameaça à sobrevivência do maior canídeo da América do Sul no território sul-mato-grossense.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "fauna"
   },
@@ -1346,14 +1346,14 @@
   {
     "id": 234,
     "titulo": "O cérebro do estado",
-    "curiosidade": "Campo Grande não dita as regras apenas na política. O município é a central absoluta do ensino superior e da investigação no MS, abrigando milhares de mentes focadas no vasto complexo da UFMS, que exporta inovações agrárias e biológicas para o resto do mundo.",
+    "curiosidade": "Campo Grande não dita as regras apenas na política. O município é a central absoluta do ensino superior e da pesquisa no MS, abrigando milhares de mentes focadas no vasto complexo da UFMS, que exporta inovações agrárias e biológicas para o resto do mundo.",
     "fonte": "Mato Grosso do Sul Facts For Kids",
     "categoria": "economia"
   },
   {
     "id": 235,
     "titulo": "O relógio implacável da Guavira",
-    "curiosidade": "A natureza da guavira exige paciência. Nos arbustos nativos, as flores brancas só abrem os botões em meados de setembro. A planta gasta exatamente dois meses de maturação intensiva sob o sol para libertar o fruto doce apenas no pico de novembro.",
+    "curiosidade": "A natureza da guavira exige paciência. Nos arbustos nativos, as flores brancas só abrem os botões em meados de setembro. A planta gasta exatamente dois meses de maturação intensiva sob o sol para liberar o fruto doce apenas no pico de novembro.",
     "fonte": "Rancho da Guavira em Bonito-MS",
     "categoria": "flora"
   },
@@ -1381,7 +1381,7 @@
   {
     "id": 245,
     "titulo": "Um país dentro do estado",
-    "curiosidade": "As dimensões do MS são continentais. Cruzar o território de leste a oeste exige percorrer cerca de 710 quilómetros em linha reta. De norte a sul, são mais de 600 quilómetros de variações drásticas de relevo, ecossistemas e sotaques.",
+    "curiosidade": "As dimensões do MS são continentais. Cruzar o território de leste a oeste exige percorrer cerca de 710 quilômetros em linha reta. De norte a sul, são mais de 600 quilômetros de variações drásticas de relevo, ecossistemas e sotaques.",
     "fonte": "Climate: Mato Grosso do Sul in Brazil (Worlddata)",
     "categoria": "geografia"
   },
@@ -1409,7 +1409,7 @@
   {
     "id": 251,
     "titulo": "A rota dos jacarés de estrada",
-    "curiosidade": "Nas estradas de terra que cortam o Pantanal, é comum ver jacarés a apanhar sol nas margens após as chuvas. Eles aproveitam o calor retido no solo para regular a temperatura corporal, exigindo atenção redobrada dos condutores.",
+    "curiosidade": "Nas estradas de terra que cortam o Pantanal, é comum ver jacarés tomando sol nas margens após as chuvas. Eles aproveitam o calor retido no solo para regular a temperatura corporal, exigindo atenção redobrada dos motoristas.",
     "fonte": "Risk of resident wildlife as source of disease / Biodiversidade em MS",
     "categoria": "fauna"
   },
@@ -1423,7 +1423,7 @@
   {
     "id": 255,
     "titulo": "O canto do tuiuiú na seca",
-    "curiosidade": "Ao contrário de outras aves grandes que migram para longe durante as secas severas do Pantanal, o tuiuiú adapta-se reduzindo o território de caça e concentrando-se à volta dos últimos charcos com água acumulada.",
+    "curiosidade": "Ao contrário de outras aves grandes que migram para longe durante as secas severas do Pantanal, o tuiuiú se adapta reduzindo o território de caça e se concentrando em volta das últimas poças com água acumulada.",
     "fonte": "Biodiversidade e Conservação em MS",
     "categoria": "fauna"
   },
@@ -1444,14 +1444,14 @@
   {
     "id": 261,
     "titulo": "A rota secreta das araras-vermelhas",
-    "curiosidade": "As falésias do Buraco das Araras não abrigam apenas a espécie azul; o local tornou-se um viveiro natural protegido onde centenas de araras-vermelhas constroem os seus ninhos seguros nas paredes de calcário.",
+    "curiosidade": "As falésias do Buraco das Araras não abrigam apenas a espécie azul; o local se tornou um viveiro natural protegido onde centenas de araras-vermelhas constroem os seus ninhos seguros nas paredes de calcário.",
     "fonte": "Tourism Cares Maps / Buraco das Araras",
     "categoria": "fauna"
   },
   {
     "id": 262,
     "titulo": "O segredo térmico do tereré gelado",
-    "curiosidade": "Beber tereré com água gelada e limão espremido não é só refrescante; a infusão rápida evita a libertação excessiva de taninos amargos da erva-mate, tornando a bebida mais leve para o consumo prolongado no calor.",
+    "curiosidade": "Beber tereré com água gelada e limão espremido não é só refrescante; a infusão rápida evita a liberação excessiva de taninos amargos da erva-mate, tornando a bebida mais leve para o consumo prolongado no calor.",
     "fonte": "A Gastronomia do MS",
     "categoria": "cultura"
   },
@@ -1465,7 +1465,7 @@
   {
     "id": 266,
     "titulo": "O refúgio dos índios cavaleiros",
-    "curiosidade": "Os Kadiwéu são historicamente conhecidos como os \"índios cavaleiros\" do Pantanal. O povo herdou essa alcunha devido à sua impressionante habilidade com cavalos e à tática de combate a cavalo que os tornou implacáveis na defesa do seu território durante séculos de conflitos na fronteira.",
+    "curiosidade": "Os Kadiwéu são historicamente conhecidos como os \"índios cavaleiros\" do Pantanal. O povo herdou essa apelido devido à sua impressionante habilidade com cavalos e à tática de combate a cavalo que os tornou implacáveis na defesa do seu território durante séculos de conflitos na fronteira.",
     "fonte": "Wild Expedition MS / Cartilha Patrimônio Cultural",
     "categoria": "cultura"
   },
@@ -1507,14 +1507,14 @@
   {
     "id": 279,
     "titulo": "O veto popular que falhou",
-    "curiosidade": "Durante os debates acesos sobre a divisão do antigo estado de Mato Grosso na década de 70, políticos do norte tentaram barrar a separação sob o argumento de que o sul colapsaria economicamente sem o apoio da capital antiga. A história provou o exato oposto.",
+    "curiosidade": "Durante os debates acalorados sobre a divisão do antigo estado de Mato Grosso na década de 70, políticos do norte tentaram barrar a separação sob o argumento de que o sul colapsaria economicamente sem o apoio da capital antiga. A história provou o exato oposto.",
     "fonte": "Livro História do Mato Grosso do Sul",
     "categoria": "historia"
   },
   {
     "id": 289,
     "titulo": "O pastel boliviano de Corumbá",
-    "curiosidade": "A culinária de fronteira tem estrelas improváveis. Em Corumbá, a Saltenha tornou-se o salgado de rua mais cobiçado: uma massa assada ligeiramente adocicada que esconde um recheio picante e suculento de frango ou carne com sotaque andino.",
+    "curiosidade": "A culinária de fronteira tem estrelas improváveis. Em Corumbá, a Saltenha se tornou o salgado de rua mais cobiçado: uma massa assada ligeiramente adocicada que esconde um recheio picante e suculento de frango ou carne com sotaque andino.",
     "fonte": "A Gastronomia do MS",
     "categoria": "gastronomia"
   },
