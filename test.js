@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert';
+import { spawn } from 'node:child_process';
 import { getCuriosityOfDay } from './src/utils/daily.js';
 
 console.log('--- Executando Testes de Verificação da API MS ---');
@@ -43,5 +44,61 @@ const pantanalMatches = curiosidades.filter(c =>
 assert.ok(pantanalMatches.length > 0, 'Busca por "pantanal" deve retornar itens');
 
 console.log(`✓ 4. Validação de busca por palavra-chave ("pantanal" encontrou ${pantanalMatches.length} resultados): PASSOU`);
+
+// 5. Testes HTTP: sobe o servidor de verdade numa porta livre
+const PORT = 3000 + Math.floor(Math.random() * 1000) + 5000;
+const server = spawn(process.execPath, ['src/server.js'], { env: { ...process.env, PORT: String(PORT) } });
+try {
+  await new Promise((resolve, reject) => {
+    server.stdout.on('data', (d) => d.toString().includes('rodando') && resolve());
+    server.on('exit', (code) => reject(new Error(`Servidor saiu com código ${code}`)));
+    setTimeout(() => reject(new Error('Servidor não subiu em 5s')), 5000);
+  });
+
+  const BASE = `http://localhost:${PORT}`;
+  const get = async (p, method = 'GET') => {
+    const r = await fetch(BASE + p, { method });
+    return { status: r.status, body: method === 'HEAD' ? null : await r.json().catch(() => null) };
+  };
+
+  let r = await get('/api/v1/today?date=2026-07-27');
+  assert.strictEqual(r.status, 200);
+  assert.strictEqual(r.body.data.id, day1.curiosity.id, '/today deve usar a mesma seleção determinística');
+
+  for (const bad of ['banana', '2026-02-30', '2026-7-27']) {
+    r = await get(`/api/v1/today?date=${bad}`);
+    assert.strictEqual(r.status, 400, `date=${bad} deve dar 400`);
+  }
+
+  for (const bad of ['page=abc', 'limit=xyz', 'page=0', 'limit=-5', 'page=1.5']) {
+    r = await get(`/api/v1/curiosities?${bad}`);
+    assert.strictEqual(r.status, 400, `${bad} deve dar 400`);
+  }
+
+  r = await get('/api/v1/curiosities?limit=500');
+  assert.strictEqual(r.status, 200);
+  assert.strictEqual(r.body.meta.limit, 100, 'limit acima de 100 é limitado a 100');
+  assert.strictEqual(r.body.data.length, 100);
+
+  r = await get('/api/v1/curiosities?page=2&limit=10');
+  assert.strictEqual(r.body.data[0].id, curiosidades[10].id, 'paginação deve pular os 10 primeiros');
+
+  const comAcento = await get(`/api/v1/curiosities?q=${encodeURIComponent('sobá')}`);
+  const semAcento = await get('/api/v1/curiosities?q=SOBA');
+  assert.ok(comAcento.body.meta.total > 0, 'busca por "sobá" deve achar itens');
+  assert.strictEqual(semAcento.body.meta.total, comAcento.body.meta.total, 'busca deve ignorar acento e caixa');
+
+  r = await get('/api/v1/curiosities/1');
+  assert.strictEqual(r.body.data.id, 1);
+  assert.strictEqual((await get('/api/v1/curiosities/99999')).status, 404);
+  assert.strictEqual((await get('/api/v1/random')).status, 200);
+  assert.strictEqual((await get('/api/v1/random', 'HEAD')).status, 200, 'HEAD deve ser aceito');
+  assert.strictEqual((await get('/api/v1/random', 'POST')).status, 405);
+  assert.strictEqual((await get('/rota-inexistente')).status, 404);
+
+  console.log('✓ 5. Validação das rotas HTTP (parâmetros, busca sem acento, HEAD, erros): PASSOU');
+} finally {
+  server.kill();
+}
 
 console.log('\n✨ TODOS OS TESTES PASSARAM COM SUCESSO! ✨\n');

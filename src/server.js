@@ -25,7 +25,7 @@ const PORT = process.env.PORT || 3000;
 
 function setCorsHeaders(res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
+  res.setHeader('Access-Control-Allow-Methods', 'GET, HEAD, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 }
 
@@ -48,6 +48,22 @@ function sendFile(res, filePath, contentType) {
   });
 }
 
+// Minúsculas e sem acento: "soba" encontra "sobá"
+const normalize = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+// Inteiro positivo ou o padrão se ausente; null se inválido
+function parsePositiveInt(value, fallback) {
+  if (value === null || value === '') return fallback;
+  return /^\d+$/.test(value) && Number(value) >= 1 ? Number(value) : null;
+}
+
+// AAAA-MM-DD e data que existe de fato (rejeita 2026-02-30)
+function isValidDate(s) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const d = new Date(`${s}T00:00:00Z`);
+  return !isNaN(d) && d.toISOString().slice(0, 10) === s;
+}
+
 const server = http.createServer((req, res) => {
   const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   const pathname = reqUrl.pathname;
@@ -61,7 +77,8 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (req.method !== 'GET') {
+  // HEAD: o Node já omite o corpo sozinho (usado por monitores de uptime e CDNs)
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
     return sendJson(res, 405, { success: false, error: 'Método não permitido' });
   }
 
@@ -70,6 +87,9 @@ const server = http.createServer((req, res) => {
   // GET /api/v1/today or /api/today
   if (pathname === '/api/v1/today' || pathname === '/api/today') {
     const dateOverride = searchParams.get('date');
+    if (dateOverride !== null && !isValidDate(dateOverride)) {
+      return sendJson(res, 400, { success: false, error: 'Parâmetro "date" deve estar no formato AAAA-MM-DD.' });
+    }
     const result = getCuriosityOfDay(CURIOSIDADES, dateOverride);
     return sendJson(res, 200, {
       success: true,
@@ -119,16 +139,20 @@ const server = http.createServer((req, res) => {
   // GET /api/v1/curiosities or /api/curiosities
   if (pathname === '/api/v1/curiosities' || pathname === '/api/curiosities') {
     const query = searchParams.get('q') || searchParams.get('search') || '';
-    const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10));
-    const limit = Math.min(100, Math.max(1, parseInt(searchParams.get('limit') || '20', 10)));
+    const page = parsePositiveInt(searchParams.get('page'), 1);
+    const rawLimit = parsePositiveInt(searchParams.get('limit'), 20);
+    if (page === null || rawLimit === null) {
+      return sendJson(res, 400, { success: false, error: 'Parâmetros "page" e "limit" devem ser inteiros maiores que zero.' });
+    }
+    const limit = Math.min(100, rawLimit);
 
     let filtered = CURIOSIDADES;
     if (query) {
-      const qLower = query.toLowerCase();
+      const q = normalize(query);
       filtered = CURIOSIDADES.filter(c =>
-        c.titulo.toLowerCase().includes(qLower) ||
-        c.curiosidade.toLowerCase().includes(qLower) ||
-        c.fonte.toLowerCase().includes(qLower)
+        normalize(c.titulo).includes(q) ||
+        normalize(c.curiosidade).includes(q) ||
+        normalize(c.fonte).includes(q)
       );
     }
 
