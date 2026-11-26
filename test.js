@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert';
 import { spawn } from 'node:child_process';
-import { getCuriosityOfDay } from './src/utils/daily.js';
+import { getCuriosityOfDay, secondsUntilMidnightMS } from './src/utils/daily.js';
 
 console.log('--- Executando Testes de Verificação da API MS ---');
 
@@ -34,6 +34,10 @@ const day2 = getCuriosityOfDay(curiosidades, '2026-07-28');
 assert.strictEqual(day1.curiosity.id, day1Repeat.curiosity.id, 'A curiosidade para a mesma data deve ser idêntica');
 assert.notStrictEqual(day1.curiosity.id, day2.curiosity.id, 'A curiosidade para dias consecutivos deve ser diferente');
 
+// 22:00 em Campo Grande (UTC-4) = 02:00 UTC do dia seguinte → faltam 2h para a troca
+assert.strictEqual(secondsUntilMidnightMS(new Date('2026-07-28T02:00:00Z')), 7200);
+assert.strictEqual(secondsUntilMidnightMS(new Date('2026-07-28T04:00:00Z')), 86400, 'exatamente à meia-noite faltam 24h');
+
 console.log('✓ 3. Validação do Algoritmo Determinístico da Curiosidade do Dia: PASSOU');
 
 // 4. Test Search filter
@@ -58,7 +62,7 @@ try {
   const BASE = `http://localhost:${PORT}`;
   const get = async (p, method = 'GET') => {
     const r = await fetch(BASE + p, { method });
-    return { status: r.status, body: method === 'HEAD' ? null : await r.json().catch(() => null) };
+    return { status: r.status, cache: r.headers.get('cache-control'), body: method === 'HEAD' ? null : await r.json().catch(() => null) };
   };
 
   let r = await get('/api/v1/today?date=2026-07-27');
@@ -95,6 +99,16 @@ try {
   assert.strictEqual((await get('/api/v1/random', 'HEAD')).status, 200, 'HEAD deve ser aceito');
   assert.strictEqual((await get('/api/v1/random', 'POST')).status, 405);
   assert.strictEqual((await get('/rota-inexistente')).status, 404);
+
+  // Cache
+  const maxAge = (c) => Number(/max-age=(\d+)/.exec(c)?.[1]);
+  const hoje = maxAge((await get('/api/v1/today')).cache);
+  assert.ok(hoje > 0 && hoje <= 86400, '/today sem data expira até a meia-noite');
+  assert.strictEqual((await get('/api/v1/today?date=2026-07-27')).cache, 'public, max-age=86400');
+  assert.strictEqual((await get('/api/v1/random')).cache, 'no-store', '/random nunca vai para o cache');
+  assert.strictEqual((await get('/api/v1/curiosities/1')).cache, 'public, max-age=3600');
+  assert.strictEqual((await get('/api/v1/curiosities/99999')).cache, 'no-store', 'erro não vai para o cache');
+  assert.strictEqual((await get('/api/v1/curiosities?page=abc')).cache, 'no-store');
 
   console.log('✓ 5. Validação das rotas HTTP (parâmetros, busca sem acento, HEAD, erros): PASSOU');
 } finally {

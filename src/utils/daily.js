@@ -3,6 +3,15 @@
  * based on the current date in Mato Grosso do Sul timezone (America/Campo_Grande).
  */
 
+/** Segundos até a meia-noite em Campo Grande, quando a curiosidade do dia troca. */
+export function secondsUntilMidnightMS(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'America/Campo_Grande', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(now);
+  const get = (type) => Number(parts.find(p => p.type === type).value);
+  return 86400 - (get('hour') * 3600 + get('minute') * 60 + get('second'));
+}
+
 export function getCuriosityOfDay(items, dateOverride = null) {
   if (!items || items.length === 0) return null;
 

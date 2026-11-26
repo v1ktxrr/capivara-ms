@@ -2,7 +2,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getCuriosityOfDay } from './utils/daily.js';
+import { getCuriosityOfDay, secondsUntilMidnightMS } from './utils/daily.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -29,9 +29,15 @@ function setCorsHeaders(res) {
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 }
 
-function sendJson(res, statusCode, data) {
+// Os dados só mudam a cada deploy, então respostas de sucesso podem ficar em cache
+const CACHE_1H = 'public, max-age=3600';
+
+function sendJson(res, statusCode, data, cacheControl = 'no-store') {
   setCorsHeaders(res);
-  res.writeHead(statusCode, { 'Content-Type': 'application/json; charset=utf-8' });
+  res.writeHead(statusCode, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': statusCode < 400 ? cacheControl : 'no-store'
+  });
   res.end(JSON.stringify(data, null, 2));
 }
 
@@ -42,7 +48,7 @@ function sendFile(res, filePath, contentType) {
       res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
       res.end('Ficheiro não encontrado');
     } else {
-      res.writeHead(200, { 'Content-Type': contentType });
+      res.writeHead(200, { 'Content-Type': contentType, 'Cache-Control': CACHE_1H });
       res.end(content);
     }
   });
@@ -99,7 +105,9 @@ const server = http.createServer((req, res) => {
         timezone: 'America/Campo_Grande'
       },
       data: result.curiosity
-    });
+    }, dateOverride
+      ? 'public, max-age=86400' // data fixa: a resposta não muda
+      : `public, max-age=${secondsUntilMidnightMS()}`); // troca à meia-noite em MS
   }
 
   // GET /api/v1/random or /api/random
@@ -122,7 +130,7 @@ const server = http.createServer((req, res) => {
         capital: 'Campo Grande',
         fonte_dados: 'Curiosidades-MS Dataset'
       }
-    });
+    }, CACHE_1H);
   }
 
   // GET /api/v1/curiosities/:id
@@ -133,7 +141,7 @@ const server = http.createServer((req, res) => {
     if (!item) {
       return sendJson(res, 404, { success: false, error: `Curiosidade com ID ${id} não encontrada.` });
     }
-    return sendJson(res, 200, { success: true, data: item });
+    return sendJson(res, 200, { success: true, data: item }, CACHE_1H);
   }
 
   // GET /api/v1/curiosities or /api/curiosities
@@ -171,7 +179,7 @@ const server = http.createServer((req, res) => {
         query: query || null
       },
       data: paginatedItems
-    });
+    }, CACHE_1H);
   }
 
   // --- STATIC ASSETS & EMBED WIDGET ---
