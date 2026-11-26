@@ -1720,5 +1720,149 @@
     "curiosidade": "A poesia sul-mato-grossense carrega a marca profunda da solidão das estradas de terra, do calor extremo e da vida fronteiriça, eternizada por escritores locais que deram voz literária à alma do Pantanal.",
     "fonte": "Taxonomia Cultural e Ecológica de MS",
     "categoria": "cultura"
+  },
+  {
+    "id": 386,
+    "titulo": "Uma perereca nova no Parque do Pombo",
+    "curiosidade": "Em Três Lagoas, pesquisadores da UFMS, da Unicamp e da Unesp identificaram uma nova espécie de perereca-macaco no Parque Natural Municipal do Pombo. Quando a descoberta foi anunciada, ela ainda nem tinha nome científico: a descrição oficial estava em andamento.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/nova-especie-de-perereca-macaco-e-descoberta-em-parque-de-mato-grosso-do-sul",
+    "categoria": "fauna"
+  },
+  {
+    "id": 387,
+    "titulo": "Tetra de cauda vermelha estreia no Bioparque",
+    "curiosidade": "Um tetra de cauda vermelha recém-descoberto num afluente do Rio Corrientes, na divisa entre Mato Grosso e Mato Grosso do Sul, foi a primeira espécie a se reproduzir dentro do Bioparque Pantanal. A reprodução aconteceu no tanque Veredas, o primeiro a receber peixes desde a abertura do aquário.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/descoberta-em-ms-especie-tem-reproducao-inedita-no-bioparque-pantanal",
+    "categoria": "fauna"
+  },
+  {
+    "id": 388,
+    "titulo": "Inventário do Pantanal acha 104 peixes novos",
+    "curiosidade": "Em 2020, pesquisadores do Laboratório de Ictiologia do Imasul anunciaram 104 novas espécies de peixes catalogadas na Bacia do Alto Paraguai. A descoberta ampliou em 40% o número de espécies conhecidas até então na região do Pantanal.",
+    "fonte": "Imasul (Instituto de Meio Ambiente de Mato Grosso do Sul)",
+    "fonte_url": "https://www.imasul.ms.gov.br/?p=86492",
+    "categoria": "fauna"
+  },
+  {
+    "id": 389,
+    "titulo": "O santo que toma banho no rio Paraguai",
+    "curiosidade": "O Banho de São João de Corumbá e Ladário foi registrado pelo Iphan como Patrimônio Imaterial em maio de 2021. O ponto alto da festa é o ritual no rio Paraguai, que lembra o batismo de Jesus por São João nas águas do Jordão, e à noite os devotos saem em procissão até o rio.",
+    "fonte": "Brasil de Fato",
+    "fonte_url": "https://brasildefato.com.br/2021/06/11/fe-e-festa-conheca-a-tradicao-do-banho-de-sao-joao",
+    "categoria": "cultura"
+  },
+  {
+    "id": 390,
+    "titulo": "Trilha de 400 km passa por dentro de parque",
+    "curiosidade": "Dentro do Parque Estadual das Várzeas do Rio Ivinhema, no sul do estado, passam 61 km da Rota dos Pioneiros, uma trilha de longo curso com cerca de 400 km. O trecho, pelos rios Baia, Curutuba e Ivinhema, já é percorrido em passeios de caiaque.",
+    "fonte": "Imasul (Instituto de Meio Ambiente de Mato Grosso do Sul)",
+    "fonte_url": "https://www.imasul.ms.gov.br/imasul-sinaliza-trecho-de-trilha-aquatica-que-passa-pelo-parque-estadual-das-varzeas-do-rio-ivinhema",
+    "categoria": "turismo"
+  },
+  {
+    "id": 391,
+    "titulo": "Trilha de caiaque pelas rotas das monções",
+    "curiosidade": "Em Coxim, uma trilha aquática de nove quilômetros leva o visitante do distrito de Silviolândia até a cidade, pelo rio Taquari, seguindo rotas das antigas navegações. A Rota das Monções liga São Gabriel do Oeste a Coxim e era caminho dos monçoeiros rumo a Cuiabá.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/familia-cria-trilha-para-desbravar-antigas-navegacoes-e-o-rio-taquari",
+    "categoria": "turismo"
+  },
+  {
+    "id": 392,
+    "titulo": "Ponta Porã toma a liderança da soja em MS",
+    "curiosidade": "Em 2024, Ponta Porã passou Maracaju e virou a maior produtora de soja de Mato Grosso do Sul, com 869.400 toneladas. Segundo a reportagem, que usa dados da Produção Agrícola Municipal do IBGE, Maracaju liderava havia anos.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/ponta-pora-assume-lideranca-e-desbanca-maracaju-como-maior-produtora-de-soja",
+    "categoria": "economia"
+  },
+  {
+    "id": 393,
+    "titulo": "Cidade de MS é vice-líder nacional em cana",
+    "curiosidade": "Nova Alvorada do Sul colheu 7,73 milhões de toneladas de cana-de-açúcar em 2025, segundo a Produção Agrícola Municipal do IBGE. Só Uberaba, em Minas Gerais, ficou à frente no ranking nacional de municípios.",
+    "fonte": "A Crítica (Campo Grande)",
+    "fonte_url": "https://acritica.net/agro/nova-alvorada-do-sul-maior-produtor-cana-ms/",
+    "categoria": "economia"
+  },
+  {
+    "id": 394,
+    "titulo": "O território federal de Ponta Porã",
+    "curiosidade": "Em 1946, um decreto-lei federal ainda organizava o Território Federal de Ponta Porã, que tinha seis comarcas, sete municípios e dezoito distritos. Entre os municípios estavam Miranda, Nioaque, Bela Vista, Dourados, Maracaju, Ponta Porã e Porto Murtinho.",
+    "fonte": "Senado Federal (Legislação do Brasil)",
+    "fonte_url": "https://legis.senado.leg.br/norma/534093/publicacao/15637143",
+    "categoria": "historia"
+  },
+  {
+    "id": 395,
+    "titulo": "Cidade quer trocar nome para citar o Pantanal",
+    "curiosidade": "Rio Verde de Mato Grosso tem 57,9% da área coberta pelo Pantanal. Em junho de 2025, a Câmara Municipal aprovou a mudança do nome para Rio Verde do Pantanal, uma troca que depende de plebiscito.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/politica/municipio-sul-mato-grossense-pode-ganhar-pantanal-no-nome",
+    "categoria": "geografia"
+  },
+  {
+    "id": 396,
+    "titulo": "Casca de bocaiúva vira cosmético da UFMS",
+    "curiosidade": "Pesquisadores da UFMS usam a casca da bocaiúva, palmeira do Cerrado e do Pantanal, para fazer um extrato antioxidante e partículas esfoliantes naturais para cosméticos. O projeto Acrodermo venceu o Desafio de Inovação Pantanal Tech 2026 e está em validação laboratorial.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/tipico-de-ms-bocaiuva-vira-cosmetico-em-pesquisa-da-ufms-premiada-nacionalmente",
+    "categoria": "flora"
+  },
+  {
+    "id": 397,
+    "titulo": "Coxim já teve 11 municípios",
+    "curiosidade": "Coxim, hoje cidade às margens do Rio Taquari, já foi gigante. Em seu nascedouro, o território reunia os 11 municípios da região norte do estado. Dez deles se desmembraram de Coxim, entre eles Alcinópolis, Camapuã, Costa Rica, Pedro Gomes, Rio Verde e São Gabriel do Oeste.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/colunistas/em-pauta/coxim-foi-um-gigantesco-municipio-composto-por-11-das-atuais-cidades",
+    "categoria": "historia"
+  },
+  {
+    "id": 398,
+    "titulo": "Porto Murtinho vive cercada por um dique",
+    "curiosidade": "Porto Murtinho conviveu com enchentes que mudaram a vida da população. Entre 1970 e 1990 a cidade teve quatro cheias, a maior em 1982, quando moradores foram para a Cidade de Lona. O dique inaugurado em 1985 cerca toda a cidade e evitou uma enchente considerada uma das mais graves, em 1988.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/em-porto-murtinho-trajetoria-e-de-tragedias-e-de-reconstrucao",
+    "categoria": "geografia"
+  },
+  {
+    "id": 399,
+    "titulo": "Planta nova que só existe em Corumbá e Ladário",
+    "curiosidade": "Uma planta da família das margaridas, Dimerostemma pantanalense, foi descrita como espécie nova em 2024 na revista Phytotaxa. Ela é microendêmica dos municípios de Ladário e Corumbá, ou seja, só existe nessa parte do Pantanal.",
+    "fonte": "Phytotaxa (via Zenodo)",
+    "fonte_url": "https://zenodo.org/records/13693305",
+    "categoria": "flora"
+  },
+  {
+    "id": 400,
+    "titulo": "O morro que chora e o dragão guardião",
+    "curiosidade": "O Morro do Paxixi, no distrito de Camisão, em Aquidauana, tem nome tupi-guarani que significa Morro que chora. Segundo a tradição, as lágrimas dos deuses formaram as nascentes da região. Uma lenda fala de Tairandá, dragão protetor dos ciclos da natureza, cuja cabeça virou pedra voltada para o horizonte.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/entre-dragoes-e-guerreiros-esquecidos-guia-fala-de-lendas-em-trilhas-do-paxixi",
+    "categoria": "turismo"
+  },
+  {
+    "id": 401,
+    "titulo": "Festa terena acompanha as Plêiades",
+    "curiosidade": "Em Cachoeirinha, em maio, quando as Plêiades reaparecem no horizonte, os Terena celebram a festa oheokoti. Nela, os curadores, chamados koixomuneti, aparecem paramentados e pintados. A língua terena, da família aruak, ainda é falada pela maioria de quem se reconhece como Terena.",
+    "fonte": "Instituto Socioambiental (Povos Indígenas no Brasil)",
+    "fonte_url": "https://pib.socioambiental.org/pt/Povo:Terena",
+    "categoria": "cultura"
+  },
+  {
+    "id": 402,
+    "titulo": "Linguiça e mel de MS protegidos na Europa",
+    "curiosidade": "A linguiça de Maracaju, que tem indicação geográfica do INPI, e o mel do Pantanal estão na lista de produtos típicos protegidos pelo acordo entre Mercosul e União Europeia. Nenhum outro país pode vender produtos com esses nomes.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/economia/mel-e-linguica-de-ms-ficam-protegidos-contra-imitacao-apos-acordo-ue-mercosul",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 403,
+    "titulo": "678 espécies de aves no estado",
+    "curiosidade": "Um checklist publicado em 2022 na revista Papéis Avulsos de Zoologia, da USP, registra 678 espécies de aves em Mato Grosso do Sul. A grande maioria delas tem registros que comprovam a ocorrência no estado.",
+    "fonte": "Papéis Avulsos de Zoologia (USP)",
+    "fonte_url": "https://revistas.usp.br/paz/article/view/193961",
+    "categoria": "fauna"
   }
 ]
