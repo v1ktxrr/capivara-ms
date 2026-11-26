@@ -15,9 +15,9 @@ let CURIOSIDADES = [];
 try {
   const fileData = fs.readFileSync(DATA_PATH, 'utf-8');
   CURIOSIDADES = JSON.parse(fileData);
-  console.log(`[API-MS] Base de dados carregada com sucesso: ${CURIOSIDADES.length} curiosidades.`);
+  console.log(`[cAPIvara MS] Base de dados carregada com sucesso: ${CURIOSIDADES.length} curiosidades.`);
 } catch (err) {
-  console.error(`[API-MS] Erro ao carregar base de dados:`, err.message);
+  console.error(`[cAPIvara MS] Erro ao carregar base de dados:`, err.message);
   process.exit(1);
 }
 
@@ -133,7 +133,7 @@ const server = http.createServer((req, res) => {
         estado: 'Mato Grosso do Sul',
         sigla: 'MS',
         capital: 'Campo Grande',
-        fonte_dados: 'Curiosidades-MS Dataset'
+        fonte_dados: 'cAPIvara MS'
       }
     }, CACHE_1H);
   }
@@ -228,5 +228,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`[API-MS] Servidor rodando em http://localhost:${PORT}`);
+  console.log(`[cAPIvara MS] Servidor rodando em http://localhost:${PORT}`);
 });

@@ -10,7 +10,7 @@
     
     if (!container) {
       container = document.createElement('div');
-      container.id = 'curiosidade-ms-widget';
+      container.id = 'capivara-ms-widget';
       if (currentScript && currentScript.parentNode) {
         currentScript.parentNode.insertBefore(container, currentScript.nextSibling);
       } else {
@@ -103,7 +103,7 @@
         <h3 class="title">Carregando...</h3>
         <p class="text">Obtendo a curiosidade do dia em Mato Grosso do Sul...</p>
         <div class="footer">
-          <span class="source">API Curiosidades MS</span>
+          <span class="source">cAPIvara MS</span>
           <div class="actions">
             <button class="btn" id="btn-random">🎲 Aleatória</button>
           </div>

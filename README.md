@@ -1,6 +1,6 @@
-# API Curiosidades MS
+# cAPIvara MS
 
-API pública REST/JSON com 246 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
+API pública e aberta (REST/JSON) com 246 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
 item aleatório e um widget para embutir em sites. Node puro, sem dependências.
 
 ```bash

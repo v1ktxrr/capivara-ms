@@ -6,7 +6,7 @@ import { getCuriosityOfDay, secondsUntilMidnightMS } from './src/utils/daily.js'
 
 const CATEGORIAS = ['cultura', 'economia', 'fauna', 'flora', 'gastronomia', 'geografia', 'historia', 'turismo'];
 
-console.log('--- Executando Testes de Verificação da API MS ---');
+console.log('--- Executando Testes de Verificação da cAPIvara MS ---');
 
 // 1. Check data file
 const dataPath = path.join(process.cwd(), 'src', 'data', 'curiosidades.json');
