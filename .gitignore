@@ -27,3 +27,5 @@ build/
 CLAUDE.md
 AGENTS.md
 .planning/
+.wrangler/
+.dev.vars

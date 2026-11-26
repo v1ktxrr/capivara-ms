@@ -166,10 +166,10 @@
 
       <div class="panel">
         <div class="tabs">
-          <button class="tab-btn active" onclick="switchTab('js')">JavaScript (Fetch)</button>
-          <button class="tab-btn" onclick="switchTab('react')">React / Next.js</button>
-          <button class="tab-btn" onclick="switchTab('python')">Python</button>
-          <button class="tab-btn" onclick="switchTab('curl')">cURL</button>
+          <button class="tab-btn active" onclick="switchTab('js', this)">JavaScript (Fetch)</button>
+          <button class="tab-btn" onclick="switchTab('react', this)">React / Next.js</button>
+          <button class="tab-btn" onclick="switchTab('python', this)">Python</button>
+          <button class="tab-btn" onclick="switchTab('curl', this)">cURL</button>
         </div>
 
         <div class="code-box">
@@ -297,10 +297,17 @@ curl -X GET "http://localhost:3000/api/v1/random"
 curl -X GET "http://localhost:3000/api/v1/curiosities?q=pantanal"`
     };
 
-    function switchTab(lang) {
+    // Os exemplos apontam para onde a página está publicada (localhost no desenvolvimento)
+    const comOrigem = (texto) => texto.replaceAll('http://localhost:3000', location.origin);
+    ['widget-code', 'iframe-code'].forEach(id => {
+      const el = document.getElementById(id);
+      el.textContent = comOrigem(el.textContent);
+    });
+
+    function switchTab(lang, botao) {
       document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-      event.target.classList.add('active');
-      document.getElementById('code-snippet').textContent = snippets[lang];
+      (botao || document.querySelector('.tab-btn'))?.classList.add('active');
+      document.getElementById('code-snippet').textContent = comOrigem(snippets[lang]);
     }
     switchTab('js');
 

@@ -69,17 +69,23 @@ assert.ok(pantanalMatches.length > 0, 'Busca por "pantanal" deve retornar itens'
 
 console.log(`✓ 4. Validação de busca por palavra-chave ("pantanal" encontrou ${pantanalMatches.length} resultados): PASSOU`);
 
-// 5. Testes HTTP: sobe o servidor de verdade numa porta livre
+// 5. Testes HTTP: sobe o servidor Node numa porta livre, ou usa BASE_URL
+// (ex.: o Workers local do `npm run worker:dev`) para testar outro ambiente com as mesmas checagens
 const PORT = 3000 + Math.floor(Math.random() * 1000) + 5000;
-const server = spawn(process.execPath, ['src/server.js'], { env: { ...process.env, PORT: String(PORT) } });
+const server = process.env.BASE_URL
+  ? null
+  : spawn(process.execPath, ['src/server.js'], { env: { ...process.env, PORT: String(PORT) } });
 try {
-  await new Promise((resolve, reject) => {
-    server.stdout.on('data', (d) => d.toString().includes('rodando') && resolve());
-    server.on('exit', (code) => reject(new Error(`Servidor saiu com código ${code}`)));
-    setTimeout(() => reject(new Error('Servidor não subiu em 5s')), 5000);
-  });
+  if (server) {
+    await new Promise((resolve, reject) => {
+      server.stdout.on('data', (d) => d.toString().includes('rodando') && resolve());
+      server.on('exit', (code) => reject(new Error(`Servidor saiu com código ${code}`)));
+      setTimeout(() => reject(new Error('Servidor não subiu em 5s')), 5000);
+    });
+  }
 
-  const BASE = `http://localhost:${PORT}`;
+  const BASE = process.env.BASE_URL || `http://localhost:${PORT}`;
+  console.log(`  testando rotas em ${BASE}`);
   const get = async (p, method = 'GET') => {
     const r = await fetch(BASE + p, { method });
     return { status: r.status, cache: r.headers.get('cache-control'), body: method === 'HEAD' ? null : await r.json().catch(() => null) };
@@ -145,7 +151,7 @@ try {
 
   console.log('✓ 5. Validação das rotas HTTP (parâmetros, busca sem acento, HEAD, erros): PASSOU');
 } finally {
-  server.kill();
+  server?.kill();
 }
 
 console.log('\n✨ TODOS OS TESTES PASSARAM COM SUCESSO! ✨\n');

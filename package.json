@@ -8,7 +8,9 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "test": "node test.js",
-    "checar-lote": "node scripts/checar-lote.js"
+    "checar-lote": "node scripts/checar-lote.js",
+    "worker:dev": "npx --yes wrangler@4.157.0 dev",
+    "worker:deploy": "npx --yes wrangler@4.157.0 deploy"
   },
   "keywords": [
     "mato-grosso-do-sul",

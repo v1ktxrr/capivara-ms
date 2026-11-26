@@ -1,12 +1,28 @@
 # cAPIvara MS
 
 API pública e aberta (REST/JSON) com 347 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
-item aleatório e um widget para embutir em sites. Node puro, sem dependências.
+item aleatório e um widget para embutir em sites. JavaScript puro, sem dependências: roda no Node e no
+Cloudflare Workers com o mesmo código ([`src/app.js`](src/app.js)).
 
 ```bash
 npm start      # sobe em http://localhost:3000 (ou na porta de PORT)
 npm test       # valida os dados e testa as rotas HTTP
 ```
+
+## Publicar no Cloudflare Workers (grátis)
+
+A API foi feita para o plano gratuito do Cloudflare Workers. `src/worker.js` é a entrada, e os
+arquivos de `public/` (landing, widget e embed) são servidos como assets estáticos.
+
+```bash
+npm run worker:dev                              # roda localmente no runtime do Workers, em :8787
+BASE_URL=http://127.0.0.1:8787 npm test          # mesmos testes, contra o Workers local
+npm run worker:deploy                           # publica (pede login no Cloudflare na 1ª vez)
+```
+
+O primeiro deploy publica em `capivara-ms.<sua-conta>.workers.dev`. Para usar um domínio próprio,
+descomente a linha `routes` em [`wrangler.toml`](wrangler.toml) com um domínio que esteja na sua
+conta do Cloudflare.
 
 ## Formato das respostas
 
