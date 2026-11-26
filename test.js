@@ -3,6 +3,7 @@ import path from 'node:path';
 import assert from 'node:assert';
 import { spawn } from 'node:child_process';
 import { getCuriosityOfDay, secondsUntilMidnightMS } from './src/utils/daily.js';
+import { palavras, semelhanca, LIMITE_REPETIDO } from './src/utils/similar.js';
 
 const CATEGORIAS = ['cultura', 'economia', 'fauna', 'flora', 'gastronomia', 'geografia', 'historia', 'turismo'];
 
@@ -28,6 +29,19 @@ curiosidades.forEach((item, index) => {
 });
 assert.strictEqual(new Set(curiosidades.map(c => c.id)).size, curiosidades.length, 'IDs devem ser únicos');
 assert.strictEqual(new Set(curiosidades.map(c => c.titulo)).size, curiosidades.length, 'Títulos não podem se repetir');
+curiosidades.forEach(c => {
+  if (c.fonte_url !== undefined) assert.match(c.fonte_url, /^https?:\/\/\S+$/, `fonte_url inválida no item ID ${c.id}`);
+});
+
+// O mesmo fato contado com outras palavras não pode entrar duas vezes
+const W = curiosidades.map(palavras);
+for (let i = 0; i < W.length; i++) {
+  for (let j = i + 1; j < W.length; j++) {
+    const s = semelhanca(W[i], W[j]);
+    assert.ok(s < LIMITE_REPETIDO, `#${curiosidades[i].id} e #${curiosidades[j].id} parecem o mesmo fato (${s.toFixed(2)})`);
+  }
+}
+assert.ok(semelhanca(curiosidades[0], { titulo: curiosidades[0].titulo, curiosidade: curiosidades[0].curiosidade }) === 1);
 
 console.log('✓ 2. Validação da estrutura dos campos (id, titulo, curiosidade, fonte, categoria): PASSOU');
 

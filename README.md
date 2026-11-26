@@ -136,13 +136,25 @@ Quer sugerir uma curiosidade nova ou corrigir uma existente? Edite o JSON e abra
 
 1. Adicione o item no fim da lista, com o próximo `id` livre (maior id + 1). Nunca reaproveite um id
    que já foi usado.
-2. Preencha `titulo`, `curiosidade`, `fonte` e `categoria` (uma das 8 listadas acima).
+2. Preencha `titulo`, `curiosidade`, `fonte`, `fonte_url` e `categoria` (uma das 8 listadas acima).
+   `fonte_url` é o endereço da página que confirma o fato. Os itens antigos não têm esse campo;
+   os novos precisam ter.
 3. Escreva em português do Brasil, em um ou dois parágrafos curtos.
-4. A fonte precisa permitir que alguém confira o fato: um livro, um órgão público, uma matéria de
-   jornal ou um artigo científico.
-5. Confira se o fato já não está na base com outras palavras: use a busca (`?q=`).
+4. A fonte precisa permitir que alguém confira o fato: um órgão público, uma universidade, uma
+   matéria de jornal ou um artigo científico.
+5. Antes de colar no JSON, passe os itens novos pelo verificador. Ele confere os campos, se a
+   `fonte_url` abre e se o fato já existe na base com outras palavras:
+
+   ```bash
+   npm run checar-lote -- meus-itens.json
+   ```
+
 6. Rode `npm test` antes de abrir o PR. Ele confere que cada item tem todos os campos, uma
-   categoria válida, id único e título que não se repete.
+   categoria válida, id único, título que não se repete e nenhum fato repetido.
+
+Para pesquisar curiosidades com um agente de IA, use o prompt em
+[`docs/prompt-pesquisa-curiosidades.md`](docs/prompt-pesquisa-curiosidades.md). Ele já devolve os
+itens no formato que o verificador aceita.
 
 Precisa de Node 18 ou mais novo. Não há dependências para instalar.
 
