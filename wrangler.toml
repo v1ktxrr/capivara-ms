@@ -3,10 +3,14 @@ name = "capivara-ms"
 main = "src/worker.js"
 compatibility_date = "2026-11-01"
 
+# O endereço *.workers.dev fica sempre ligado (o wrangler o desliga quando há rota)
+workers_dev = true
+
+# Domínio próprio: descomente quando o domínio estiver na mesma conta do Cloudflare do login.
+# Fica antes de [assets]: no TOML, o que vem depois de uma [seção] pertence a ela.
+# routes = [{ pattern = "api.meumsnews.com.br", custom_domain = true }]
+
 # Landing, widget e embed vêm de public/; o que não for arquivo cai na API (src/worker.js)
 [assets]
 directory = "./public"
 not_found_handling = "none"
-
-# Domínio próprio: descomente quando o domínio estiver na sua conta do Cloudflare
-# routes = [{ pattern = "api.meumsnews.com.br", custom_domain = true }]
