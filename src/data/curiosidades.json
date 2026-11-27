@@ -3416,5 +3416,389 @@
     "fonte": "Living Lab MS",
     "fonte_url": "https://www.livinglabms.com.br/livinglabms?lang=en",
     "categoria": "economia"
+  },
+  {
+    "id": 598,
+    "titulo": "Água Clara nasceu na ferrovia com nome de outro rio",
+    "curiosidade": "Antes de se chamar Água Clara, a estação ferroviária inaugurada em 31 de dezembro de 1912 na Estrada de Ferro Itapura-Corumbá recebeu outro batismo: Rio Verde. Só depois o povoado às margens dos trilhos adotou o nome atual.",
+    "fonte": "Estações Ferroviárias do Brasil",
+    "fonte_url": "http://www.estacoesferroviarias.com.br/ms_nob/aguaclara.htm",
+    "categoria": "historia"
+  },
+  {
+    "id": 599,
+    "titulo": "Acordo devolveu 9,3 mil hectares em Antônio João",
+    "curiosidade": "Em novembro de 2024, indígenas Guarani-Kaiowá recuperaram a posse dos 9.317 hectares da Terra Indígena Nhanderu Marangatu, em Antônio João, após um conflito que se arrastava por quatro décadas. A recuperação veio por acordo no STF.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/reportagens-especiais/apos-decadas-de-luta-indigenas-recuperam-territorio-em-ano-historico-para-ms",
+    "categoria": "historia"
+  },
+  {
+    "id": 600,
+    "titulo": "O marco zero do Rio Paraná fica em MS",
+    "curiosidade": "Em Aparecida do Taboado fica o local conhecido como marco zero do Rio Paraná. Principal formador da Bacia do Prata, ele tem 4.880 km até o estuário e é considerado o oitavo maior rio do mundo em extensão.",
+    "fonte": "Prefeitura de Aparecida do Taboado",
+    "fonte_url": "https://www.aparecidadotaboado.ms.gov.br/portal/noticias/0/3/2656/marco-zero-do-rio-parana-e-tema-de-documentario-da-tv-cultura",
+    "categoria": "geografia"
+  },
+  {
+    "id": 601,
+    "titulo": "Monumento de Bela Vista homenageia brasileiros e paraguaios",
+    "curiosidade": "Conhecida como Princesa do Apa, Bela Vista tem o Monumento Nhandipá, nome guarani que significa 'Nós acabamos'. O marco homenageia os brasileiros e os paraguaios mortos em combate na Retirada da Laguna, sem escolher um lado.",
+    "fonte": "Prefeitura de Bela Vista",
+    "fonte_url": "https://www.belavista.ms.gov.br/portal/servicos/1001/historia/",
+    "categoria": "historia"
+  },
+  {
+    "id": 602,
+    "titulo": "Ponte de R$ 165 mi em Brasilândia estreou sem asfalto",
+    "curiosidade": "Inaugurada em setembro de 2009, a ponte que liga Brasilândia (MS) a Paulicéia (SP) custou cerca de R$ 165 milhões. Curiosamente, foi inaugurada sem a pavimentação dos acessos nos dois lados da divisa, e a travessia só ficou completa depois.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/serra-inaugura-hoje-ponte-de-r-165-mi-que-liga-ms-a-sp-09-25-2009",
+    "categoria": "economia"
+  },
+  {
+    "id": 603,
+    "titulo": "Indígena de Caarapó tirou seu 1º RG aos 109 anos",
+    "curiosidade": "Nascido e criado na Aldeia Indígena Te'ýikue, em Caarapó, Cícero da Silva chegou aos 109 anos sem carteira de identidade pela dificuldade de ir até a cidade. Ele só emitiu o primeiro documento quando um posto foi instalado dentro da aldeia.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/aos-109-anos-indigena-tira-o-primeiro-rg-sem-sair-da-aldeia-onde-nasceu",
+    "categoria": "historia"
+  },
+  {
+    "id": 604,
+    "titulo": "Artesãs de Caarapó tingem lã no tear com plantas",
+    "curiosidade": "Desde 1997, mulheres de Caarapó reunidas em associação fazem peças no tear a partir da lã de carneiro, tingidas naturalmente com plantas como erva-mate, anileira, guajiru, gervão, ipê-roxo e jatobá.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/artes-23-08-2011-08/tear-e-orgulho-de-quem-ha-27-anos-luta-pelo-mundo-do-artesanato",
+    "categoria": "cultura"
+  },
+  {
+    "id": 605,
+    "titulo": "Dois Irmãos do Buriti nasceu de reforma agrária nos anos 70",
+    "curiosidade": "A origem de Dois Irmãos do Buriti está em meados dos anos 1970, quando um projeto de reforma agrária do Incra reuniu acampados de vários municípios na Fazenda Santo Inácio. Virou distrito de Anastácio e foi elevado a município em novembro de 1987.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/dois-irmaos-do-buriti-completa-37-anos-de-emancipacao",
+    "categoria": "historia"
+  },
+  {
+    "id": 606,
+    "titulo": "Eldorado faz festa para a maior produção de melancia",
+    "curiosidade": "Eldorado é citada pela Fundação de Cultura de MS como a maior produtora de melancia do Brasil. Para celebrar a colheita, o município realiza a Festa da Melancia, que já chegou à 13ª edição e virou um dos eventos do calendário local.",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/presidente-da-fundacao-de-cultura-de-ms-participa-da-13a-edicao-da-festa-da-melancia-em-eldorado/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 607,
+    "titulo": "Coluna Prestes acampou em Figueirão, cidade da figueira",
+    "curiosidade": "Em 21 de outubro de 1926, a Coluna Prestes estacionou suas tropas à margem do Córrego Figueirão. O nome da cidade vem de uma figueira no Vau da Jesuína, declarada símbolo cultural do município pela Lei 264 de 2012.",
+    "fonte": "Prefeitura de Figueirão",
+    "fonte_url": "https://www.figueirao.ms.gov.br/historia/",
+    "categoria": "historia"
+  },
+  {
+    "id": 608,
+    "titulo": "Ivinhema e Anaurilândia fazem aniversário no mesmo dia",
+    "curiosidade": "Ivinhema e Anaurilândia foram emancipadas no mesmo dia, 11 de novembro de 1963, e por isso comemoram o aniversário juntas. A data é lembrada todos os anos pelos dois municípios, que nasceram da mesma leva de emancipações do sul do estado.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/cinco-municipios-abrem-a-semana-comemorando-aniversario-de-61-anos",
+    "categoria": "historia"
+  },
+  {
+    "id": 609,
+    "titulo": "Felino raro de MS só teve quatro registros em 40 anos",
+    "curiosidade": "Uma câmera de monitoramento no Parque Natural Municipal Templo dos Pilates, em Alcinópolis, flagrou um gato-do-mato-pequeno, o quarto visto no estado em 40 anos. Os outros três eram filhotes resgatados em 2014 na região de Itaquiraí.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/em-40-anos-felino-raro-que-surpreendeu-pesquisadores-apareceu-so-4-vezes-em-ms",
+    "categoria": "fauna"
+  },
+  {
+    "id": 610,
+    "titulo": "Cientistas da UFMS descobrem cobra-papagaio 'bigoduda'",
+    "curiosidade": "Pesquisadores do laboratório Mapinguari, da UFMS, descreveram uma espécie inédita de serpente no Cerrado: a cobra-papagaio Leptophis mystacinus. O bicho ganhou esse nome por exibir uma faixa preta entre os olhos que lembra um bigode.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/nova-especie-de-cobra-papagaio-e-descoberta-no-cerrado-brasileiro/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 611,
+    "titulo": "Lago dentro da UFMS reúne 231 espécies de vertebrados",
+    "curiosidade": "Um guia produzido pelo Instituto de Biociências da UFMS mostrou que a área do Lago do Amor, dentro do campus em Campo Grande, funciona como um oásis urbano. Pesquisadores catalogaram 231 espécies ali: 150 aves, 30 mamíferos, 23 répteis, 19 peixes e 9 anfíbios.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/pesquisadores-da-ufms-identificam-mais-de-200-especies-de-animais-na-regiao-do-lago-do-amor/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 612,
+    "titulo": "Observadores acham 122 aves em 24h no Rio Ivinhema",
+    "curiosidade": "Em 24 horas, durante o Global Big Day, um grupo de cinco observadores registrou 122 aves no Parque Estadual das Várzeas do Rio Ivinhema, incluindo raridades como tricolino, joão-grilo e socoí-vermelho.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/aves-raras-sao-avistadas-por-observadores-em-unidades-de-conservacao-de-ms",
+    "categoria": "fauna"
+  },
+  {
+    "id": 613,
+    "titulo": "Temperatura do ninho define o sexo do jacaré-do-pantanal",
+    "curiosidade": "No jacaré-do-pantanal, a temperatura de incubação define o sexo dos filhotes: ninhos abaixo de 31,5 °C produzem fêmeas e, acima disso, principalmente machos, segundo pesquisadora da Embrapa Pantanal.",
+    "fonte": "Agrolink / Embrapa",
+    "fonte_url": "https://www.agrolink.com.br/colunistas/papel-da-temperatura-na-vida-dos-jacares_383832.html",
+    "categoria": "fauna"
+  },
+  {
+    "id": 614,
+    "titulo": "Tambaqui chega a 1,7 kg em 10 meses em pesquisa da Embrapa",
+    "curiosidade": "Pesquisadores da Embrapa Pesca e Aquicultura (TO) testaram o tambaqui em tanques-rede e chegaram a peixes de 1,7 kg em 10 meses, contra cerca de 1 kg em 12 meses de crescimento tradicional. A espécie pode diversificar a piscicultura de MS, dominada pela tilápia.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/tambaqui-dobra-ganho-de-peso-em-estudo-da-embrapa-e-vira-aposta-para-ms",
+    "categoria": "fauna"
+  },
+  {
+    "id": 615,
+    "titulo": "Os rios de MS têm peixes diferentes em cada bacia",
+    "curiosidade": "Metade das águas de MS está na bacia do Alto Rio Paraná e a outra metade na do Alto Rio Paraguai. Segundo o professor Fernando Carvalho, da UFMS, as bacias têm espécies de peixes distintas, e um projeto da universidade está mapeando os peixes dos rios sul-mato-grossenses.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/peixes-dos-rios-sul-mato-grossenses-estao-sendo-mapeados-em-pesquisa/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 616,
+    "titulo": "UFMS ensina a criar abelhas sem ferrão em Paranaíba",
+    "curiosidade": "Existem cerca de 250 espécies de abelhas sem ferrão só no Brasil. Em Paranaíba, um projeto da UFMS ensina, em teoria e oficinas práticas, a criar essas abelhas preservando a natureza e a vender os produtos obtidos delas.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/criacao-de-abelhas-sem-ferrao-estimula-comercio-e-incentiva-preservacao-ambiental-em-paranaiba/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 617,
+    "titulo": "Biobanco da UFMS congela células de onças da BR-262",
+    "curiosidade": "O grupo Reprocon, da UFMS, coleta material de onças-pintadas atropeladas, como uma na BR-262. Pedaços de tecido viram cultura de células, guardadas em nitrogênio líquido a -196 °C. O banco já tem mais de 70 amostras de felinos, 8 delas de onças atropeladas em rodovias.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/apos-morrer-na-rodovia-onca-tem-material-genetico-coletado-para-uso-futuro",
+    "categoria": "fauna"
+  },
+  {
+    "id": 618,
+    "titulo": "IA e imagens térmicas identificam bichos do Pantanal",
+    "curiosidade": "Um software desenvolvido no mestrado de Ciência da Computação da UFMS usa redes neurais e imagens térmicas para reconhecer automaticamente espécies que passam por armadilhas fotográficas no Pantanal, ajudando a mapear animais ameaçados.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/brasil/cidades/pesquisador-utiliza-imagens-termicas-para-identificar-animais-do-pantanal",
+    "categoria": "fauna"
+  },
+  {
+    "id": 619,
+    "titulo": "Campus do Pantanal descreveu serpente do Cerrado",
+    "curiosidade": "Um projeto de iniciação científica do Campus do Pantanal (CPAN/UFMS), em Corumbá, descreveu a serpente Apostolepis kikoi, do Cerrado. Os exemplares foram coletados em resgates de fauna na Chapada dos Guimarães (MT), e o nome homenageia Kiko Franco, pesquisador do Butantan.",
+    "fonte": "UFMS",
+    "fonte_url": "https://www.ufms.br/nova-especie-de-serpente-e-descrita-por-projeto-cientifico-realizado-no-campus-do-pantanal/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 620,
+    "titulo": "Rã-oval foi o 1º vertebrado batizado em nome de Corumbá",
+    "curiosidade": "Descoberta no Pantanal, a pequena rã-oval Elachistocleis corumbaensis entrou para a história da zoologia por um marco inédito: ela foi o primeiro animal vertebrado descrito pela ciência cujo nome presta homenagem oficial à cidade de Corumbá.",
+    "fonte": "UFMS / CPAN",
+    "fonte_url": "https://cpan.ufms.br/2018/01/11/foi-descrita-no-ultimo-dia-25-de-dezembro-uma-nova-especie-de-ra-oval-para-o-pantanal-brasileiro/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 621,
+    "titulo": "Camarão-fantasma pantaneiro é quase invisível na água",
+    "curiosidade": "Com só 6,5 cm na fase adulta, o camarão-fantasma (Macrobrachium pantanalense) ganhou o apelido por ser quase invisível na água. Antes confundido com o camarão-da-amazônia, é uma espécie distinta e pode ser visto no Bioparque Pantanal.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/camarao-fantasma-conheca-o-novo-morador-do-bioparque-pantanal",
+    "categoria": "fauna"
+  },
+  {
+    "id": 622,
+    "titulo": "Embrapa achou carrapato-estrela em bichos da UFMS",
+    "curiosidade": "Pesquisadores da Embrapa encontraram o carrapato-estrela, vetor da febre maculosa, em capivaras e quatis na área do Lago do Amor, em Campo Grande, perto da UFMS. A pesquisa defende ampliar o monitoramento para o estado todo.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/brasil/cidades/especialistas-em-carrapatos-monitoram-evolucao-da-febre-maculosa-na-capital",
+    "categoria": "fauna"
+  },
+  {
+    "id": 623,
+    "titulo": "Morcegos com raiva em alta, sem caso humano desde 1968",
+    "curiosidade": "Campo Grande confirmou em julho o 11º caso de raiva em morcego neste ano, igualando o total de 2025. O CCZ recomenda manter cães e gatos vacinados contra raiva. O último caso de raiva humana na capital foi em 1968.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/capital/campo-grande-confirma-11o-caso-de-raiva-em-morcegos-neste-ano",
+    "categoria": "fauna"
+  },
+  {
+    "id": 624,
+    "titulo": "Araras híbridas de cores únicas só vivem em Campo Grande",
+    "curiosidade": "Entre as mais de 500 araras que cortam o céu de Campo Grande, vivem exemplares híbridos raríssimos surgidos do cruzamento entre duas espécies diferentes. Com plumagem mais viva e fora do padrão, essas aves surgiram há cerca de 10 anos só na capital.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/raridade-as-araras-hibridas-que-so-existem-em-campo-grande",
+    "categoria": "fauna"
+  },
+  {
+    "id": 625,
+    "titulo": "Cientistas já rastrearam mais de 50 tatus-canastra em MS",
+    "curiosidade": "Em 16 anos, o ICAS já acompanhou mais de 50 tatus-canastra: 45 no Pantanal e 5 no Cerrado, em Três Lagoas e Ribas do Rio Pardo. As amostras coletadas podem confirmar, por análise genética, quem é o pai dos filhotes.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/pesquisa-no-pantanal-avanca-para-desvendar-a-reproducao-do-tatu-canastra",
+    "categoria": "fauna"
+  },
+  {
+    "id": 626,
+    "titulo": "Tamanduá-bandeira fez onça-pintada recuar em Miranda",
+    "curiosidade": "Na região da Caiman, em Miranda, o tamanduá-bandeira avançou três vezes contra Dakari, uma jovem onça-pintada monitorada por rádio-colar. A onça desistiu e recuou. O flagrante foi compartilhado por Lucas Morgado, do projeto Onçafari.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/tamandua-bandeira-enfrenta-onca-pintada-e-faz-felino-recuar-no-pantanal",
+    "categoria": "fauna"
+  },
+  {
+    "id": 627,
+    "titulo": "'Carnaval' de sucuris foi filmado no Rio Piratini",
+    "curiosidade": "Em Caarapó, um aglomerado de sucuris em acasalamento foi filmado às margens do Rio Piratini. Na primavera os machos localizam a fêmea por feromônios, e a bióloga Paula Helena Santa Rita chama essa época de 'Carnaval das espécies'.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/grupo-de-sucuris-em-acasalamento-chama-atencao-de-pecuarista-em-caarapo",
+    "categoria": "fauna"
+  },
+  {
+    "id": 628,
+    "titulo": "Bioparque reproduziu 13 peixes desconhecidos pela ciência",
+    "curiosidade": "Pesquisadores do Bioparque Pantanal, em Campo Grande, conseguiram reproduzir em laboratório 27 espécies brasileiras de forma inédita no mundo. O grupo inclui nada menos que 13 tipos de peixes ainda desconhecidos da ciência e sem nome oficial.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/bioparque-descobre-13-especies-de-peixes-e-faz-a-reproducao-de-forma-inedita",
+    "categoria": "fauna"
+  },
+  {
+    "id": 629,
+    "titulo": "Pintado ao urucum nasceu em Corumbá nos anos 1970",
+    "curiosidade": "O pintado ao molho de urucum foi criado pelo corumbaense Mestre João, na década de 1970. O peixe é empanado e frito, e vai ao forno com molho de leite de coco, creme de leite e pó de urucum, coberto com muçarela para gratinar.",
+    "fonte": "Correio do Estado",
+    "fonte_url": "https://correiodoestado.com.br/cidades/2019/01/22/pintado-ao-molho-de-urucum-e-prato-tipicamente-pantaneiro-e-saboroso.html",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 630,
+    "titulo": "Sashimi de piranha virou estrela nos barcos do Pantanal",
+    "curiosidade": "Pescadores pantaneiros jogavam a piranha de volta ao rio na esperança de pegar espécies nobres, como dourado e pacu. Hoje os piloteiros preparam sashimi de piranha fresco na hora, na barranca do rio ou junto ao camalote, e a pele frita vira aperitivo.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/-sashimi-fez-da-piranha-um-peixe-valorizado-na-pescaria-do-pantanal",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 631,
+    "titulo": "Festival em Corumbá serve pique a lo macho",
+    "curiosidade": "No Festival Gastronômico do Pantanal, em Corumbá, 15 estabelecimentos servem pratos com influências das fronteiras, como sarravulho, sopa paraguaia, saltenha e pique a lo macho, com preços de R$ 25 a R$ 60.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/corumba-lanca-festival-gastronomico-do-pantanal-esbanjando-sabores",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 632,
+    "titulo": "Queijaria de Paraíso das Águas levou 'Super Ouro' em MS",
+    "curiosidade": "A Queijaria Brun, de Paraíso das Águas, tocada por Silvana, que seguiu o legado do pai, Álido Brun, e começou nos anos 1990, levou o troféu 'Super Ouro' no 1º Concurso de Queijos Artesanais de MS, na Feira Central, durante a Ruraltur MS.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/queijaria-de-paraiso-das-aguas-leva-premio-super-ouro-como-a-mais-bem-avaliada",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 633,
+    "titulo": "Carne Sustentável do Pantanal exige pasto nativo",
+    "curiosidade": "A certificação Carne Sustentável do Pantanal, articulada pela ABPO com apoio do Sebrae/MS, exige dos pecuaristas pastagens nativas e recuperação de áreas degradadas. Quem adere ao subprograma estadual também ganha desconto no ICMS.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/produtores-de-ms-apostam-em-carne-sustentavel-pantaneira",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 634,
+    "titulo": "Chicha de milho fermentado anima festival em Corumbá",
+    "curiosidade": "No 18º Festival América do Sul, em Corumbá, a cozinheira boliviana Délia Duran Ribeiro, radicada há mais de 30 anos na cidade, serve saltenha, majadito e a tradicional chicha, bebida fermentada de milho.",
+    "fonte": "Agência de Notícias de MS",
+    "fonte_url": "https://agenciadenoticias.ms.gov.br/gastronomia-de-fronteira-sabores-que-contam-historias-em-mato-grosso-do-sul/",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 635,
+    "titulo": "Mojica de jacaré carrega herança indígena do povo Guató",
+    "curiosidade": "Segundo o chef Felipe Caran, a mojica é uma moqueca indígena originária do povo Guató. Ele explica que a palavra significa algo como 'o que vem do rio, misturado com mandioca', e a receita de peixe leva urucum (colorau).",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/fib-2024-chef-felipe-caran-abre-a-programacao-da-cozinha-show-com-receita-de-mojica-de-jacare/",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 636,
+    "titulo": "Burger Fest de CG mistura queijo nicola, camarão e furrundu",
+    "curiosidade": "No Burger Fest de Campo Grande, de 2018, entraram lanches com queijo nicola e camarão rosa no lugar da carne (Bros Burger), além do Morena Burger, com furrundu, doce de mamão com rapadura de cana.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/festival-de-hamburguer-comeca-hoje-com-lanches-gourmet-e-ate-receita-de-camarao",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 637,
+    "titulo": "Pequi, baru e jatobá viraram recheio de ovo de Páscoa",
+    "curiosidade": "Uma associação de produção orgânica de MS, a Broto Frutos Culinária do Cerrado, fez ovos de Páscoa com frutas do Cerrado: o brigadeiro de baru é o campeão, e há também pequi, bocaiúva e jatobá, com cacau 100%.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/de-bocaiuva-a-pequi-ovos-de-pascoa-tem-recheios-de-frutas-regionais",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 638,
+    "titulo": "Pacu ganha preparo a vácuo e azeite em pó em Campo Grande",
+    "curiosidade": "O tradicional pacu ganhou versão de cozinha molecular em oficinas gastronômicas em Campo Grande. Chefs ensinaram a cozinhar o peixe selado a vácuo a exatos 60 °C no método sous-vide, finalizado até com azeite transformado em pó.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/azeite-em-po-potencializa-sabor-do-pacu-e-vai-bem-ate-com-ganache-de-chocolate",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 639,
+    "titulo": "Cachaça de Nova Alvorada do Sul ganhou ouro em Portugal",
+    "curiosidade": "A cachaça Barão de Toledo, do Alambique Dallas, em Nova Alvorada do Sul, levou ouro no Spirits Selection 2026, em Portugal, entre mais de 2,3 mil destilados. O blend passa por três madeiras: aroeira, castanheira e carvalho francês.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/cachaca-de-ms-conquista-ouro-em-concurso-internacional-em-portugal",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 640,
+    "titulo": "Cachaçaria nascida na pandemia em Bonito levou dois prêmios",
+    "curiosidade": "Com o turismo parado na pandemia, a produção caseira de licores em Bonito virou a DiBonito Cachaça. Em menos de um mês, a Três Madeiras ficou em 3º lugar no Prêmio CNA Brasil Artesanal 2026 e levou prata no Brasil Selection by Concours Mondial de Bruxelles.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/cachacaria-comecou-na-cozinha-de-casa-e-levou-ms-para-podio",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 641,
+    "titulo": "Distrito de Aquidauana usa 300 litros de pequi em festa",
+    "curiosidade": "No distrito de Camisão, em Aquidauana, a 1ª Festa do Pequi usa cerca de 300 litros do fruto, colhido por moradores no morro do Paxixi, em pratos como pastel e coxinha e até em licor de pequi.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/para-quem-gosta-muito-de-pequi-vale-encarar-130-km-de-estrada-e-ir-ate-festival",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 642,
+    "titulo": "Queijaria de Rio Brilhante venceu concurso no Ruraltur",
+    "curiosidade": "Em Rio Brilhante, a Chácara Cabeceira Limpa, que começou em 2023 com queijo maturado de massa crua, levou o 1º lugar no concurso de queijos do Ruraltur MS. Em Jaraguari, a Queijaria Dazu passou a fazer queijo quando o leite cru deixou de compensar.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/do-leite-ao-premio-queijo-artesanal-impulsiona-renda-no-interior-de-ms",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 643,
+    "titulo": "Liga da Cerveja MS reuniu oito marcas e 24 torneiras em CG",
+    "curiosidade": "A união das cervejarias artesanais deu origem à Liga da Cerveja MS, que reuniu oito marcas e 24 torneiras de chope em Campo Grande. Bonito Beer, CapivaS e Morena Bier estavam entre elas, ao lado de seis opções de comida.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/cervejarias-se-unem-em-evento-com-24-torneiras-de-chope-e-gastronomia",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 644,
+    "titulo": "Bolinho de arroz sem farinha herdado de cuiabanos",
+    "curiosidade": "O bolinho de arroz de herança cuiabana, vendido numa lanchonete da Vila Planalto, em Campo Grande, leva arroz no lugar da farinha, e o arroz chega a ficar horas de molho. Sai ao lado da saltenha, na mesma lanchonete.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/com-saltenha-e-sarravulho-de-1-kg-lanchonete-tem-receitas-de-familia-boliviana",
+    "categoria": "gastronomia"
+  },
+  {
+    "id": 645,
+    "titulo": "Em Bonito, chef ensina pirão carnudo sem engrossar com trigo",
+    "curiosidade": "Para a chef Juanita Battilani, de Bonito, o pirão tem que ser gostoso, carnudo, com peixe, e não um caldo engrossado com trigo. Ela conta que o pessoal ama todos os pratos, mas pede o pirão à parte.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/sabor/do-quebra-torto-ao-jantar-chefs-mostram-riqueza-de-pratos-regionais",
+    "categoria": "gastronomia"
   }
 ]

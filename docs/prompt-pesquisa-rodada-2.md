@@ -1,6 +1,6 @@
 # Rodada 2: divisão de temas entre agentes
 
-> O prompt-base é `docs/prompt-pesquisa-curiosidades.md` (lista de 448 títulos, atualizada em 2026-11-27).
+> O prompt-base é `docs/prompt-pesquisa-curiosidades.md` (lista de 506 títulos, atualizada em 2026-11-27).
 > Cole o prompt-base inteiro e, **logo antes de "Não há limite de quantidade"**, acrescente o bloco
 > do agente. Eles dividem o território para não trazerem os mesmos fatos.
 
