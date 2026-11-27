@@ -21,22 +21,48 @@ try {
 const handle = createApp(CURIOSIDADES);
 const PORT = process.env.PORT || 3000;
 
-// No Workers estes arquivos vêm do binding de assets (wrangler.toml); aqui, do disco
-const ESTATICOS = {
-  '/': ['index.html', 'text/html; charset=utf-8'],
-  '/index.html': ['index.html', 'text/html; charset=utf-8'],
-  '/embed': ['embed.html', 'text/html; charset=utf-8'],
-  '/widget.js': ['widget.js', 'application/javascript; charset=utf-8'],
-  '/style.css': ['style.css', 'text/css; charset=utf-8']
+// No Workers os arquivos de public/ vêm do binding de assets (wrangler.toml); aqui, do disco
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.ico': 'image/x-icon',
+  '.webmanifest': 'application/manifest+json; charset=utf-8'
 };
+
+const ALIASES = {
+  '/': 'index.html',
+  '/embed': 'embed.html'
+};
+
+function resolvePublicFile(pathname) {
+  const rel = ALIASES[pathname] || pathname.replace(/^\/+/, '');
+  if (!rel || rel.includes('..')) return null;
+  const full = path.resolve(PUBLIC_DIR, rel);
+  if (!full.startsWith(PUBLIC_DIR + path.sep)) return null;
+  try {
+    if (!fs.statSync(full).isFile()) return null;
+  } catch {
+    return null;
+  }
+  const type = MIME[path.extname(full).toLowerCase()];
+  return type ? [full, type] : null;
+}
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-  const estatico = ESTATICOS[url.pathname];
-  if (estatico && (req.method === 'GET' || req.method === 'HEAD')) {
-    const [arquivo, tipo] = estatico;
-    res.writeHead(200, { 'Content-Type': tipo, 'Cache-Control': 'public, max-age=3600' });
-    return req.method === 'HEAD' ? res.end() : fs.createReadStream(path.join(PUBLIC_DIR, arquivo)).pipe(res);
+  if (req.method === 'GET' || req.method === 'HEAD') {
+    const estatico = resolvePublicFile(url.pathname);
+    if (estatico) {
+      const [arquivo, tipo] = estatico;
+      res.writeHead(200, { 'Content-Type': tipo, 'Cache-Control': 'public, max-age=3600' });
+      return req.method === 'HEAD' ? res.end() : fs.createReadStream(arquivo).pipe(res);
+    }
   }
 
   const resposta = handle(new Request(url, { method: req.method }));

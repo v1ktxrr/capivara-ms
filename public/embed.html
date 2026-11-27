@@ -71,11 +71,15 @@
       font-weight: 600;
     }
 
-    .dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
+    .capy-mark {
+      width: 17px;
+      height: 17px;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    html[data-theme="light"] .capy-mark {
+      color: #1c5331;
     }
 
     .cat {
@@ -173,7 +177,12 @@
 <body>
   <article class="card" aria-live="polite">
     <div class="bar">
-      <span class="status"><span class="dot" aria-hidden="true"></span><span id="mode">Curiosidade do dia</span></span>
+      <span class="status">
+        <svg class="capy-mark" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M64 56C63 39 74 30 86 33C95 36 99 45 97 54C132 54 172 57 199 65C219 71 230 86 230 110C230 120 229 128 225 135L184 135C178 135 174 139 174 143.5C174 148 178 152 184 152L218 152C208 162 193 166 168 166C165 182 166 198 171 212C173 218 169 222 162 222L44 222C35 222 30 217 29 207C26 168 32 112 64 56ZM108 90C108 85.5 112.5 82 119 82L149 82C155.5 82 160 85.5 160 90C160 94.5 155.5 98 149 98L119 98C112.5 98 108 94.5 108 90ZM195 93A8.5 7.5 0 1 0 212 93A8.5 7.5 0 1 0 195 93Z"/>
+        </svg>
+        <span id="mode">Curiosidade do dia</span>
+      </span>
       <span class="cat" id="cat">...</span>
     </div>
     <div class="body" id="body">
