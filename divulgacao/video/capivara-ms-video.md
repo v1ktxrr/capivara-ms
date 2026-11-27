@@ -11,14 +11,14 @@ postado_em:
 onde: [linkedin, x]
 link:
 usa_ia: não
-duracao: 22s
+duracao: 19.5s
 legenda:
 ---
 
 **Resumo:** um `curl` real, o JSON que vira placa de museu, 27 dias de curiosidades reais passando pelo
-`?date=` e a placa pousando no widget "Papo de Capivara" do Meu MS News. Fecha com a frase do site.
+`?date=` e "Do dia" de volta a hoje. Fecha com a frase do site. Trilha: "Flying", de Karmanjakah, com card de crédito no canto (assinatura do Victor).
 
 **Frase de destaque:** Mato Grosso do Sul tem história. Agora ela tem endpoint.
 
-**Origem:** feito em código com a skill motionmaxxing (`film/index.html`, runtime GSAP); som em código
-(`film/audio.py`). Detalhes, números das checagens e o que é ilustrativo em `film/NOTE.md`.
+**Origem:** feito em código com a skill motionmaxxing (`film/index.html`, runtime GSAP); som em `film/audio.py`
+(trilha + catraca da rolagem). Detalhes, números das checagens e o que é ilustrativo em `film/NOTE.md`.

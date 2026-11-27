@@ -1,4 +1,13 @@
-# NOTE — cAPIvara MS, "uma requisição" (22 s, 1920×1080, 30 fps, com som)
+# NOTE — cAPIvara MS, "uma requisição" (19,5 s, 1920×1080, 30 fps, com som)
+
+**Versão 2 (2026-11-27, depois da reação do Victor):** saiu a parte do portal Meu MS News; dos efeitos, ficou só a catraca da rolagem de datas; a trilha agora é "Flying", de Karmanjakah, a partir de 220,58 s, com a volta forte da música (225,25 s) caindo na transformação do JSON em placa; um card pequeno com o crédito da música fica no canto inferior esquerdo o filme todo, com barras que seguem a energia real da trilha (`data/eq.js`). O card é a assinatura pessoal do Victor em toda apresentação de projeto.
+
+O texto abaixo descreve a versão 1; onde diverge, vale o resumo acima e os números da seção "Números (versão 2)".
+
+## Números (versão 2)
+- `look.py film/final.mp4 --expect 19.5 --expect-audio`: G0 PASS (19,50 s, áudio presente), G2 PASS, G3 PASS (parada final de 0,83 s; último plano com 23% do filme). Som: −13,9 LUFS, pico real de −1,7 dBFS, LRA 3,4 LU.
+- `lint.mjs`: G5 FAIL **só por C1, o card da música no canto**, pedido explicitamente pelo Victor como crédito. Fica como exceção decidida por ele, não como defeito a corrigir.
+- Movimento médio de 1,4/255, ainda abaixo da faixa humana.
 
 ## A ideia
 O filme é uma requisição de verdade. Um `curl` é digitado. O JSON real chega, e as chaves viajam até a
