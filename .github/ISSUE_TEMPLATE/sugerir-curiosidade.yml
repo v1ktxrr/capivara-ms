@@ -1,0 +1,79 @@
+name: Sugerir uma curiosidade
+description: Conte uma história de Mato Grosso do Sul que ainda não está no acervo.
+title: "Sugestão: "
+labels: ["sugestão"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a contar a história de Mato Grosso do Sul. Não precisa saber programar: preencha os campos e a gente revisa antes de entrar no acervo.
+
+        Antes de enviar, dê uma busca rápida em https://capivara.meumsnews.com.br/#acervo para ver se a história já está lá.
+
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+      description: Uma frase curta e chamativa, como as do site.
+      placeholder: O japonês mais campo-grandense que existe
+    validations:
+      required: true
+
+  - type: textarea
+    id: curiosidade
+    attributes:
+      label: A curiosidade
+      description: Um ou dois parágrafos curtos, em português do Brasil, escritos com as suas palavras (não copie o texto da fonte).
+      placeholder: O sobá chegou na mala dos imigrantes de Okinawa, mas Campo Grande deu o seu próprio toque...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      options:
+        - historia
+        - cultura
+        - gastronomia
+        - fauna
+        - flora
+        - geografia
+        - economia
+        - turismo
+    validations:
+      required: true
+
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte
+      description: Quem confirma o fato. Órgão público, universidade, jornal ou artigo científico.
+      placeholder: Prefeitura de Campo Grande
+    validations:
+      required: true
+
+  - type: input
+    id: fonte_url
+    attributes:
+      label: Link da fonte
+      description: O endereço da página que confirma o fato.
+      placeholder: https://
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Algo mais? (opcional)
+      description: Onde aconteceu, ano, foto com licença livre, ou por que essa história importa para você.
+
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: O texto foi escrito por mim e pode ser publicado sob a licença MIT do projeto.
+          required: true
+        - label: O fato pode ser conferido no link da fonte.
+          required: true

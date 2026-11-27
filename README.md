@@ -228,7 +228,10 @@ Não há banco de dados: a API carrega o arquivo quando sobe.
 
 ## Como contribuir
 
-Quer sugerir uma curiosidade nova ou corrigir uma existente? Edite o JSON e abra um pull request.
+**Sem programar:** [preencha o formulário de sugestão](https://github.com/v1ktxrr/capivara-ms/issues/new?template=sugerir-curiosidade.yml). Ele abre uma issue com título, texto,
+categoria e fonte; a gente revisa e, se estiver tudo certo, a curiosidade entra no acervo.
+
+**Pelo código:** para sugerir uma curiosidade nova ou corrigir uma existente, edite o JSON e abra um pull request.
 
 1. Adicione o item no fim da lista, com o próximo `id` livre (maior id + 1). Nunca reaproveite um id
    que já foi usado.
