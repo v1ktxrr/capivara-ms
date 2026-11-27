@@ -72,12 +72,37 @@ e ela troca à meia-noite no horário de Campo Grande (`America/Campo_Grande`).
 | Parâmetro | Tipo | Descrição |
 |---|---|---|
 | `date` | `AAAA-MM-DD` | Opcional. Mostra a curiosidade de outro dia. Data inválida dá 400. |
+| `format` | `json` \| `text` | Opcional. `json` é o padrão. `text` devolve a mensagem pronta para bots (veja abaixo). Outro valor dá 400. |
 
 `meta`: `date`, `total_items`, `timezone`.
+
+Para WhatsApp, Telegram ou Discord, peça `format=text`: a resposta é `text/plain` pronta para colar
+(o `*título*` vira negrito no WhatsApp e no Telegram; a linha 🔗 só aparece se a curiosidade tem link da fonte).
+
+```bash
+curl "https://api.meumsnews.com.br/api/v1/today?format=text"
+```
+
+```text
+*O japonês mais campo-grandense que existe*
+
+O sobá chegou na mala dos imigrantes de Okinawa, mas Campo Grande deu o seu próprio toque. ...
+
+📍 Fonte: Taxonomia Cultural e Ecológica de MS / Hashitag
+🔗 https://url-da-fonte
+```
 
 ### `GET /api/v1/random`
 
 Uma curiosidade aleatória. Nunca fica em cache.
+
+| Parâmetro | Tipo | Descrição |
+|---|---|---|
+| `format` | `json` \| `text` | Opcional. Igual ao do `/today`: `text` devolve a mensagem pronta para colar no chat. |
+
+```bash
+curl "https://api.meumsnews.com.br/api/v1/random?format=text"
+```
 
 ### `GET /api/v1/curiosities`
 

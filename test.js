@@ -91,6 +91,11 @@ try {
     return { status: r.status, cache: r.headers.get('cache-control'), body: method === 'HEAD' ? null : await r.json().catch(() => null) };
   };
 
+  const getText = async (p, method = 'GET') => {
+    const r = await fetch(BASE + p, { method });
+    return { status: r.status, type: r.headers.get('content-type'), cache: r.headers.get('cache-control'), text: await r.text() };
+  };
+
   let r = await get('/api/v1/today?date=2026-07-27');
   assert.strictEqual(r.status, 200);
   assert.strictEqual(r.body.data.id, day1.curiosity.id, '/today deve usar a mesma seleção determinística');
@@ -125,6 +130,25 @@ try {
   assert.strictEqual((await get('/api/v1/random', 'HEAD')).status, 200, 'HEAD deve ser aceito');
   assert.strictEqual((await get('/api/v1/random', 'POST')).status, 405);
   assert.strictEqual((await get('/rota-inexistente')).status, 404);
+
+  // format=text: mensagem pronta para bots
+  const titulo27 = (await get('/api/v1/today?date=2026-07-27')).body.data.titulo;
+  for (const rota of ['/api/v1/today?format=text', '/api/v1/random?format=text']) {
+    const t = await getText(rota);
+    assert.strictEqual(t.status, 200);
+    assert.match(t.type, /^text\/plain; charset=utf-8/);
+    assert.ok(t.text.startsWith('*') && t.text.includes('📍 Fonte:'), `${rota} deve vir no formato de chat`);
+  }
+  assert.strictEqual((await getText('/api/v1/random?format=text')).cache, 'no-store');
+  assert.ok((await getText('/api/v1/today?format=text&date=2026-07-27')).text.startsWith(`*${titulo27}*`), 'texto e JSON da mesma data têm o mesmo título');
+  assert.strictEqual((await get('/api/v1/today?format=json&date=2026-07-27')).status, 200);
+  for (const rota of ['/api/v1/today?format=xml', '/api/v1/random?format=xml']) {
+    const e = await get(rota);
+    assert.strictEqual(e.status, 400);
+    assert.strictEqual(e.body.success, false);
+  }
+  assert.strictEqual((await getText('/api/v1/today?format=text', 'HEAD')).status, 200);
+  assert.strictEqual((await getText('/api/v1/today?format=text', 'HEAD')).text, '', 'HEAD não tem corpo');
 
   // Categorias
   r = await get('/api/v1/categorias');
