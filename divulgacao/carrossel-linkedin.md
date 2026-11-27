@@ -20,7 +20,7 @@ para mandar curiosidades. Mesma direção da landing, "Acervo com endpoint" (ver
 **Texto da arte:**
 1. Mato Grosso do Sul tem história. Agora ela tem endpoint.
 2. 1977. Muito aconteceu aqui antes disso.
-3. Então eu fiz uma API para espalhar essa história. 347 curiosidades, 8 categorias, 1 por dia.
+3. Então eu fiz uma API para espalhar essa história. 8 categorias, 1 por dia, 0 cadastro e chave.
 4. Cada curiosidade chega como uma placa de museu.
 5. Já sai pronta para bot de WhatsApp e Telegram.
 6. Pequena por fora, cuidada por dentro.
@@ -28,4 +28,4 @@ para mandar curiosidades. Mesma direção da landing, "Acervo com endpoint" (ver
 
 **Origem:** `carrossel/index.html`, gerado com `./gerar-carrossel.sh` (Chrome sem janela). Fotos de
 `public/images/` com os créditos do README. A placa usa a curiosidade do dia 27/11/2026 (id 210).
-O total de 347 é o de 27/11/2026: se a base crescer antes de postar, troque o número na lâmina 3.
+O total de curiosidades não aparece de propósito: ele cresce sempre.
