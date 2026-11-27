@@ -10,10 +10,12 @@
 
 **Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul.**
 
-Mato Grosso do Sul é um estado discreto. Pouca gente de fora sabe o que tem aqui, e muitas vezes nem
-quem mora aqui conhece direito: tem sul-mato-grossense que conhece mais o Sudeste do que o próprio
-estado. A cAPIvara MS junta curiosidades sobre a história, a cultura, a natureza e a economia do MS e
-entrega uma por dia, de graça, para qualquer site, aplicativo ou bot que queira contar essas histórias.
+Muito aconteceu por aqui antes de 1977, e muito continua acontecendo. Quase nada disso chega nos
+livros. A cAPIvara MS junta curiosidades sobre a história, a cultura, a natureza e a economia de Mato
+Grosso do Sul num acervo aberto, que cresce com quem conhece uma boa história, e entrega uma por dia,
+de graça, para qualquer site, aplicativo ou bot.
+
+[![Landing da cAPIvara MS: a curiosidade do dia aparece como uma placa de museu anotada com as chaves do JSON](docs/img/landing-topo.jpg)](https://capivara.meumsnews.com.br)
 
 **No ar em https://capivara.meumsnews.com.br.** Sem cadastro, sem chave e com CORS liberado:
 
@@ -33,7 +35,8 @@ que dominou as festas e bailes rurais do interior de MS.
 
 ## O que tem dentro
 
-- **347 curiosidades** em 8 categorias: cultura, economia, fauna, flora, gastronomia, geografia,
+- **Centenas de curiosidades**, e o número cresce (o total atual sai em
+  [`/api/v1/stats`](https://capivara.meumsnews.com.br/api/v1/stats)), em 8 categorias: cultura, economia, fauna, flora, gastronomia, geografia,
   história e turismo. Cada uma traz a fonte, e as mais novas trazem o link para conferir.
 - **Curiosidade do Dia**, a mesma para todo mundo e trocada à meia-noite no horário de Campo Grande.
 - **Busca** que ignora acentos, **filtro por categoria**, item aleatório e paginação.
@@ -41,6 +44,43 @@ que dominou as festas e bailes rurais do interior de MS.
 - **Widget** de uma linha para embutir em qualquer site.
 
 Ela já alimenta o widget "Papo de Capivara" do portal [Meu MS News](https://meumsnews.com.br).
+
+## A landing
+
+A página em [capivara.meumsnews.com.br](https://capivara.meumsnews.com.br) mistura a API com a
+história do estado. Tudo o que ela mostra vem de requisições reais, feitas no seu navegador:
+
+- **A placa do dia.** A Curiosidade do Dia aparece como uma placa de museu, com as chaves do JSON
+  (`"titulo"`, `"curiosidade"`, `"fonte"`) servindo de legenda na margem. Um seletor troca a placa
+  pela resposta crua, e dá para sortear outra ou escolher uma data.
+- **Cinco séculos numa rota só.** Uma linha do tempo de 1524 até hoje, montada a partir de
+  `/api/v1/curiosities?categoria=historia`.
+- **O acervo.** Busca sem acento, filtro pelas 8 categorias e quatro fotos de MS que abrem a
+  categoria correspondente.
+- **Playground, exemplos e widget.** Qualquer rota testada ao vivo, código pronto em JavaScript,
+  React, Python e cURL, e a prévia do widget nos temas claro e escuro.
+
+| | |
+|---|---|
+| ![Linha do tempo da história de MS montada a partir da API](docs/img/landing-linha-do-tempo.jpg) | ![Acervo com fotos reais do Pantanal, de Bonito, do tereré e do sobá](docs/img/landing-acervo.jpg) |
+
+São três vozes tipográficas: Newsreader para a história, Archivo para a interface e Spline Sans Mono
+para a máquina. O movimento fica na entrada do topo e nas respostas a cliques, e some com
+`prefers-reduced-motion`. Cores, fontes e princípios estão em [`DESIGN.md`](DESIGN.md). A landing é
+HTML, CSS e JavaScript puros, em [`public/`](public).
+
+### Créditos das fotos
+
+Todas são fotos reais, com licença livre:
+
+| Foto | Autor | Licença |
+|---|---|---|
+| [Capivara em Miranda, Pantanal de MS](https://commons.wikimedia.org/wiki/File:Wasserschwein-Capybara.JPG) | Martin Thurnherr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br) |
+| [Rio Sucuri, Bonito](https://commons.wikimedia.org/wiki/File:FlavioAndre_RioSucuri_Bonito_MS_(40367785564).jpg) | Flávio André/MTur | Domínio público |
+| [Tereré com água gelada](https://www.flickr.com/photos/7404931@N05/31944289375) | Anztowa | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.pt-br), recortada |
+| [Sobá da Feira Central, Campo Grande](https://commons.wikimedia.org/wiki/File:Sob%C3%A1.jpg) | Flávio André/MTur | Uso livre com atribuição |
+
+A licença MIT do projeto vale para o código e os textos, não para as fotos: cada uma segue a sua.
 
 ## Como foi feita
 
@@ -261,8 +301,9 @@ Precisa de Node 18 ou mais novo. Não há dependências para instalar.
 
 Feito por **Victor** ([@v1ktxrr](https://github.com/v1ktxrr)), de Mato Grosso do Sul, como um projeto
 pessoal e gratuito. Se você usa a cAPIvara MS em algum lugar, ou conhece uma história do estado que
-merece estar aqui, abra uma [issue](https://github.com/v1ktxrr/capivara-ms/issues) ou um pull request.
+merece estar aqui, [sugira pelo formulário](https://github.com/v1ktxrr/capivara-ms/issues/new?template=sugerir-curiosidade.yml) ou abra um pull request.
 
 ## Licença
 
-[MIT](LICENSE): vale para o código e para os textos das curiosidades.
+[MIT](LICENSE): vale para o código e para os textos das curiosidades. As fotos da landing têm licença
+própria, listada em [Créditos das fotos](#créditos-das-fotos).
