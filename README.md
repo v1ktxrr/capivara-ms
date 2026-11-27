@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="brand/capivara-ms-horizontal.svg" alt="cAPIvara MS" height="64">
+</p>
+
 # cAPIvara MS
 
 [![Testes](https://github.com/v1ktxrr/capivara-ms/actions/workflows/testes.yml/badge.svg)](https://github.com/v1ktxrr/capivara-ms/actions/workflows/testes.yml)

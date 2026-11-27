@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360">
+  <title>cAPIvara MS</title>
+  <g transform="translate(82, 8)">
+    <path fill="#1C5331" fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/>
+  </g>
+  <text x="210" y="316" text-anchor="middle" fill="#101B14" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">cAPIvara <tspan fill="#1C5331" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="48">MS</tspan></text>
+</svg>

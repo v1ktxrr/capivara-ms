@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>cAPIvara MS</title><g transform="translate(-29.45 -27.07) scale(1.219)">
+  
+  <!-- Small-size optical cut: slightly bolder eye, nostril and mouth notch for crisp 16-24 px rendering -->
+  <path fill="#1C5331" fill-rule="evenodd" d="
+    M64 56
+    C63 39 74 30 86 33
+    C95 36 99 45 97 54
+    C132 54 172 57 199 65
+    C219 71 230 86 230 110
+    C230 120 229 128 225 135
+    L184 135
+    C178 135 174 139 174 143.5
+    C174 148 178 152 184 152
+    L218 152
+    C208 162 193 166 168 166
+    C165 182 166 198 171 212
+    C173 218 169 222 162 222
+    L44 222
+    C35 222 30 217 29 207
+    C26 168 32 112 64 56
+    Z
+
+    M108 90
+    C108 85.5 112.5 82 119 82
+    L149 82
+    C155.5 82 160 85.5 160 90
+    C160 94.5 155.5 98 149 98
+    L119 98
+    C112.5 98 108 94.5 108 90
+    Z
+
+    M195 93
+    A8.5 7.5 0 1 0 212 93
+    A8.5 7.5 0 1 0 195 93
+    Z
+  "/>
+</g></svg>
