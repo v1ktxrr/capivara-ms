@@ -21,8 +21,7 @@ O símbolo **Capivara Busto** reduz o animal símbolo de Mato Grosso do Sul à s
 | Invertida | **Branco** | `#FFFFFF` | `255, 255, 255` | Marca invertida sobre fundos escuros (`#101B14`, `#1C5331`) |
 
 ## 4. Tipografia (lockups)
-- **`cAPIvara`**: *Plus Jakarta Sans Bold* (tracking `-2.5%`) — o `API` em maiúsculas destaca a natureza técnica do projeto sem quebrar a leitura.
-- **`MS`**: *JetBrains Mono Bold* — reforça o contexto de API / código e a sigla de Mato Grosso do Sul.
+- **`cAPIvaraMS`** (tudo junto, sem espaço): *Plus Jakarta Sans Bold* (tracking `-2.5%`), com `cAPIvara` em Tinta Mineral (`#101B14`) e `MS` em Verde-Mata (`#1C5331`). O `API` em maiúsculas destaca a natureza técnica do projeto e `MS` fecha a assinatura regional sem quebra visual.
 
 *(Nota: os arquivos SVG de lockup usam `<text>` web para integração leve; para impressão ou distribuição sem dependência de fonte, converter o texto em curvas antes do envio gráfico.)*
 
