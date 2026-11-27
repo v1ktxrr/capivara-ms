@@ -1,0 +1,322 @@
+[
+ {
+  "date": "2026-11-27",
+  "id": 210,
+  "titulo": "A invasão do sul e o Vanerão",
+  "categoria": "cultura",
+  "fonte": "Wild Expedition MS / Regional Cuisine",
+  "curiosidade": "A explosão do agronegócio trouxe uma onda gigante de agricultores do sul do Brasil para o estado. Além do culto ao churrasco, eles trouxeram o \"Vanerão\" na bagagem, um ritmo de acordeão acelerado que dominou as festas e bailes rurais do interior de MS."
+ },
+ {
+  "date": "2026-11-26",
+  "id": 209,
+  "titulo": "Os ninhos de meia tonelada",
+  "categoria": "fauna",
+  "fonte": "Biodiversidade e Conservação em MS",
+  "curiosidade": "O Tuiuiú não impressiona apenas pela envergadura do voo. Os ninhos destas aves, construídos no topo de árvores altas como a piúva, são ampliados pelo casal todos os anos com galhos e terra, podendo atingir diâmetros imensos e pesar centenas de quilos."
+ },
+ {
+  "date": "2026-11-25",
+  "id": 208,
+  "titulo": "O doce quilombola do Centro-Oeste",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS / Tourist Regions",
+  "curiosidade": "A apenas 45 km da capital, a comunidade quilombola de Furnas do Dionísio encontrou na cana-de-açúcar a sua salvação econômica e cultural. A produção de rapadura e melaço nos antigos engenhos de madeira atrai multidões e garante a sobrevivência da história afro-brasileira no estado."
+ },
+ {
+  "date": "2026-11-24",
+  "id": 207,
+  "titulo": "A avenida que divide dois países",
+  "categoria": "geografia",
+  "fonte": "Risk of resident wildlife as source of disease",
+  "curiosidade": "A fronteira entre Ponta Porã (MS) e Pedro Juan Caballero (Paraguai) é tão fluida que não há muros, rios ou cercas de arame. A linha internacional é literalmente uma avenida urbana movimentada onde se pode colocar um pé em cada país apenas atravessando a faixa de pedestres."
+ },
+ {
+  "date": "2026-11-23",
+  "id": 205,
+  "titulo": "O alerta do aquecimento global",
+  "categoria": "geografia",
+  "fonte": "Revista Fapesp",
+  "curiosidade": "O estado tem sentido na pele a força das mudanças climáticas. Dados científicos comprovaram que 2024 foi o primeiro ano em que o mundo quebrou a barreira global de 1,5°C de aquecimento, um limite crítico que agravou diretamente a intensidade das secas no Pantanal."
+ },
+ {
+  "date": "2026-11-22",
+  "id": 204,
+  "titulo": "As veias esquecidas do estado",
+  "categoria": "geografia",
+  "fonte": "Risk of resident wildlife as source of disease",
+  "curiosidade": "Todo mundo fala do rio Paraguai e do Paraná, mas o mapa hidrográfico do estado esconde outras forças. Rios menos midiáticos, como o Aporé, Sucuriú, Ivinhema e Iguatemi, são as verdadeiras veias que irrigam o agronegócio e dão de beber à fauna de ponta a ponta."
+ },
+ {
+  "date": "2026-11-21",
+  "id": 203,
+  "titulo": "O rapel para o centro da terra",
+  "categoria": "turismo",
+  "fonte": "Guia de Bonito MS (Acqua Viagens)",
+  "curiosidade": "Em Bonito, o Abismo Anhumas desafia os turistas convencionais. Trata-se de uma caverna profunda onde a única forma de acesso é descer 72 metros pendurado numa corda de rapel, chegando a um lago subterrâneo cristalino cercado por cones de calcário gigantes."
+ },
+ {
+  "date": "2026-11-20",
+  "id": 201,
+  "titulo": "Muito além do boi e da soja",
+  "categoria": "economia",
+  "fonte": "Sistema Famasul",
+  "curiosidade": "Para não ficar refém de apenas duas indústrias pesadas, o interior do estado começou a reagir. Cooperativas e instituições locais injetam fundos na tecnologia para a fruticultura, a apicultura e a piscicultura, criando novas fontes de renda para os pequenos produtores."
+ },
+ {
+  "date": "2026-11-19",
+  "id": 176,
+  "titulo": "O café da manhã dos campeões (Quebra-Torto)",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS",
+  "curiosidade": "Nas fazendas pantaneiras, a primeira refeição do dia não tem pão com manteiga. O famoso \"Quebra-Torto\" é um prato pesado, servido de madrugada, cheio de arroz carreteiro, ovos fritos e mandioca, feito exclusivamente para garantir que o peão aguente o trabalho bruto a cavalo até o meio-dia."
+ },
+ {
+  "date": "2026-11-18",
+  "id": 174,
+  "titulo": "A capital da dança urbana",
+  "categoria": "cultura",
+  "fonte": "MS Dance Fest 2025",
+  "curiosidade": "Engana-se quem pensa que só a música rural move a região. Eventos anuais massivos, como o MS Dance Fest, transformam Campo Grande num polo respeitado de hip hop, breaking e coreografia urbana, atraindo dançarinos de todas as partes do país."
+ },
+ {
+  "date": "2026-11-17",
+  "id": 173,
+  "titulo": "Cidades nascidas de acampamentos",
+  "categoria": "historia",
+  "fonte": "Livro História do Mato Grosso do Sul",
+  "curiosidade": "Vários municípios pujantes do sul do estado nasceram de forma improvisada. Cidades como Ponta Porã começaram apenas como \"rancharias\" temporárias para abrigar os trabalhadores sazonais focados na extração massiva e brutal de erva-mate no século passado."
+ },
+ {
+  "date": "2026-11-16",
+  "id": 171,
+  "titulo": "O portunhol como língua oficial",
+  "categoria": "cultura",
+  "fonte": "Taxonomia Cultural e Ecológica de MS",
+  "curiosidade": "A convivência diária nas cidades fronteiriças criou um dialeto fluido e espontâneo. É perfeitamente comum os moradores misturarem o português com palavras em espanhol e expressões idiomáticas em guarani na mesma frase, sem qualquer esforço."
+ },
+ {
+  "date": "2026-11-15",
+  "id": 168,
+  "titulo": "A elegância do Art Déco no faroeste",
+  "categoria": "historia",
+  "fonte": "Cultura Urbana e Lendas Urbanas de MS",
+  "curiosidade": "O centro histórico de Campo Grande esconde uma herança arquitetônica valiosa. Graças à riqueza trazida pela ferrovia nas décadas de 30 e 40, a cidade foi tomada por casarões e edifícios de linhas retas e elegantes, típicas do requinte do estilo Art Déco."
+ },
+ {
+  "date": "2026-11-14",
+  "id": 167,
+  "titulo": "O fóssil vivo do cerrado",
+  "categoria": "fauna",
+  "fonte": "Hidrovia Report / Mammals of Mato Grosso",
+  "curiosidade": "O estado é um dos principais abrigos do tatu-canastra. Este verdadeiro tanque de guerra da natureza pode ultrapassar os 50 kg e usa garras frontais gigantescas para escavar tocas tão grandes que acabam por servir de abrigo para dezenas de outras espécies."
+ },
+ {
+  "date": "2026-11-13",
+  "id": 166,
+  "titulo": "O \"pão de alho\" pantaneiro",
+  "categoria": "gastronomia",
+  "fonte": "Regional Cuisine of MS",
+  "curiosidade": "Num churrasco sul-mato-grossense raiz, o pão de alho é muitas vezes dispensado. O acompanhamento obrigatório para limpar o paladar entre as carnes é a mandioca amarela (macaxeira), servida cozida até desmanchar ou frita em blocos grossos."
+ },
+ {
+  "date": "2026-11-12",
+  "id": 165,
+  "titulo": "Uma rodovia feita de água",
+  "categoria": "geografia",
+  "fonte": "Blue Action Paper / Hidrovia Report",
+  "curiosidade": "Durante a época das cheias, o Rio Paraguai se transforma na única verdadeira estrada do Pantanal. É ele que garante o acesso e o escoamento de mantimentos para centenas de fazendas e comunidades ribeirinhas que ficam meses isoladas por terra."
+ },
+ {
+  "date": "2026-11-11",
+  "id": 164,
+  "titulo": "A arte dos índios cavaleiros",
+  "categoria": "cultura",
+  "fonte": "Wild Expedition MS / Cartilha Patrimônio Cultural",
+  "curiosidade": "A etnia Kadiwéu é famosa pela sua cerâmica e pintura corporal. As mulheres da tribo não usam tintas industriais: extraem pigmentos naturais de diferentes tipos de terra e seivas para traçar padrões geométricos incrivelmente complexos, que são marca registrada do estado."
+ },
+ {
+  "date": "2026-11-10",
+  "id": 163,
+  "titulo": "O buraco de 100 metros",
+  "categoria": "turismo",
+  "fonte": "Tourism Cares Maps / Guia de Bonito",
+  "curiosidade": "O famoso Buraco das Araras, no município de Jardim, não é uma simples cratera. Trata-se de uma dolina (o teto de uma caverna gigantesca que desabou no passado) com cerca de 100 metros de profundidade, que se transformou num santuário natural intocável."
+ },
+ {
+  "date": "2026-11-09",
+  "id": 139,
+  "titulo": "A espinha dorsal do agro",
+  "categoria": "economia",
+  "fonte": "Mato Grosso do Sul Facts For Kids",
+  "curiosidade": "A economia do estado tem uma artéria principal de asfalto: a BR-163. Esta rodovia vital cruza o MS e funciona como um corredor frenético, ligando as megaplantações de Dourados aos principais portos de exportação do país."
+ },
+ {
+  "date": "2026-11-08",
+  "id": 136,
+  "titulo": "O ritmo que cruzou fronteiras",
+  "categoria": "cultura",
+  "fonte": "Wild Expedition MS",
+  "curiosidade": "O isolamento das fazendas pantaneiras gerou uma trilha sonora própria. Batidas trazidas do Paraguai e da Argentina, como o chamamé e o vanerão, se entranharam nas raízes do estado e hoje são as melodias preferidas nos grandes bailes do interior."
+ },
+ {
+  "date": "2026-11-07",
+  "id": 135,
+  "titulo": "Refúgios de asfalto",
+  "categoria": "cultura",
+  "fonte": "Central do Skate MS / Cultura Urbana e Lendas",
+  "curiosidade": "Num estado onde a música sertaneja impera, as periferias criaram os seus próprios oásis. Pistas como o RDD Skate Park e a da Coophavilla II, em Campo Grande, são polos vitais de resistência da cultura de rua, do rap e dos esportes radicais."
+ },
+ {
+  "date": "2026-11-06",
+  "id": 134,
+  "titulo": "Uma capital a caminho do milhão",
+  "categoria": "geografia",
+  "fonte": "Campo Grande - Data Commons",
+  "curiosidade": "Esqueça a imagem de um interior apenas feito de mato e boi. Campo Grande é uma verdadeira metrópole regional que suga a densidade demográfica do estado, tendo batido a marca dos 942 mil habitantes no último censo de 2022."
+ },
+ {
+  "date": "2026-11-05",
+  "id": 133,
+  "titulo": "O monumento à linguiça",
+  "categoria": "cultura",
+  "fonte": "7 Linguica De Maracaju Royalty-Free Images",
+  "curiosidade": "O orgulho de Maracaju pelo seu embutido histórico ultrapassou as cozinhas. Na entrada da cidade, existe um monumento gigantesco: uma escultura de uma linguiça enorme cruzada num espeto, que dá as boas-vindas aos fãs de churrasco."
+ },
+ {
+  "date": "2026-11-04",
+  "id": 132,
+  "titulo": "O fuso horário esquecido",
+  "categoria": "geografia",
+  "fonte": "Mato Grosso do Sul (State) - Mapy.com",
+  "curiosidade": "Quem viaja para o Mato Grosso do Sul tem de acertar o relógio. O estado vive uma hora \"atrasado\" em relação a Brasília e São Paulo (fuso UTC-4), alinhando os ponteiros com os ritmos solares e a fronteira do interior do continente."
+ },
+ {
+  "date": "2026-11-03",
+  "id": 131,
+  "titulo": "O Aquário Gigante do Pantanal",
+  "categoria": "turismo",
+  "fonte": "Bioparque Pantanal / Guia de Bonito MS",
+  "curiosidade": "Campo Grande se orgulha de abrigar o Bioparque Pantanal, reconhecido simplesmente como o maior aquário de água doce do mundo. O complexo recria fielmente os rios da região e tem até tanques dedicados exclusivamente às imensas vitórias-régias."
+ },
+ {
+  "date": "2026-11-02",
+  "id": 130,
+  "titulo": "Sorvetes do cerrado",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS",
+  "curiosidade": "Frutas exóticas de que muita gente de fora nunca ouviu falar, como a bocaiúva, a mangaba, o cajamanga e o pequi, foram transformadas num negócio lucrativo no estado, através de sorvetes artesanais e picolés que engarrafam o sabor puro do cerrado."
+ },
+ {
+  "date": "2026-11-01",
+  "id": 129,
+  "titulo": "A música da colheita",
+  "categoria": "cultura",
+  "fonte": "Guavira: conheça a fruta símbolo do MS (Acqua Viagens)",
+  "curiosidade": "A tradição de ir ao mato \"catar guavira\" marcou tanto a cultura local que virou música. A cantora sul-mato-grossense Tetê Espíndola eternizou esta prática, lembrando que a época da colheita era a desculpa perfeita para o romance no campo."
+ },
+ {
+  "date": "2026-10-31",
+  "id": 388,
+  "titulo": "Inventário do Pantanal acha 104 peixes novos",
+  "categoria": "fauna",
+  "fonte": "Imasul (Instituto de Meio Ambiente de Mato Grosso do Sul)",
+  "curiosidade": "Em 2020, pesquisadores do Laboratório de Ictiologia do Imasul anunciaram 104 novas espécies de peixes catalogadas na Bacia do Alto Paraguai. A descoberta ampliou em 40% o número de espécies conhecidas até então na região do Pantanal."
+ },
+ {
+  "date": "2026-10-30",
+  "id": 387,
+  "titulo": "Tetra de cauda vermelha estreia no Bioparque",
+  "categoria": "fauna",
+  "fonte": "Campo Grande News",
+  "curiosidade": "Um tetra de cauda vermelha recém-descoberto num afluente do Rio Corrientes, na divisa entre Mato Grosso e Mato Grosso do Sul, foi a primeira espécie a se reproduzir dentro do Bioparque Pantanal. A reprodução aconteceu no tanque Veredas, o primeiro a receber peixes desde a abertura do aquário."
+ },
+ {
+  "date": "2026-10-29",
+  "id": 360,
+  "titulo": "O aeroporto que liga o coração do estado",
+  "categoria": "economia",
+  "fonte": "Mato Grosso do Sul Facts For Kids",
+  "curiosidade": "O Aeroporto Internacional de Campo Grande funciona como o principal portal de entrada e centro logístico para turistas que buscam desbravar tanto a capital quanto os encantos naturais do Pantanal."
+ },
+ {
+  "date": "2026-10-28",
+  "id": 356,
+  "titulo": "O rio que nasce limpo e some na rocha",
+  "categoria": "geografia",
+  "fonte": "Tourist Regions - Fundação de Turismo de MS",
+  "curiosidade": "Na Serra da Bodoquena, vários rios cristalinos desaparecem repentinamente em sumidouros de calcário e voltam a reaparecer quilômetros adiante, revelando a complexa rede de cavernas subterrâneas da região."
+ },
+ {
+  "date": "2026-10-27",
+  "id": 338,
+  "titulo": "O sabor agridoce da bocaiúva",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS",
+  "curiosidade": "Conhecida nas fazendas como o \"chiclete de boiadeiro\", a bocaiúva é um coco pequeno com uma polpa tão fibrosa e adocicada que a galera passa horas mastigando para aproveitar o gosto antes de cuspir o caroço."
+ },
+ {
+  "date": "2026-10-26",
+  "id": 324,
+  "titulo": "A chipa quentinha na beira da estrada",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS",
+  "curiosidade": "Parar na estrada pelo interior de MS e comer uma chipa recém-saída do forno, acompanhada de um café preto forte, é um dos rituais mais tradicionais para quem cruza as rodovias do estado."
+ },
+ {
+  "date": "2026-10-25",
+  "id": 318,
+  "titulo": "O refúgio das onças nas cheias",
+  "categoria": "fauna",
+  "fonte": "Pantanal Conservation Area (World Heritage Outlook)",
+  "curiosidade": "Quando as águas do Pantanal sobem demais na época das cheias, as onças-pintadas não têm escolha: elas abandonam as baixadas alagadas e correm para buscar abrigo seco nos morros rochosos da Serra do Amolar."
+ },
+ {
+  "date": "2026-10-24",
+  "id": 316,
+  "titulo": "A herança militar de Corumbá",
+  "categoria": "historia",
+  "fonte": "Cartilha Patrimônio Cultural de MS",
+  "curiosidade": "O Forte de Coimbra, à beira do rio Paraguai, não é só uma construção antiga. Ele foi palco de batalhas históricas cruciais durante a Guerra do Paraguai, resistindo a cercos violentos e garantindo a soberania brasileira na fronteira oeste."
+ },
+ {
+  "date": "2026-10-23",
+  "id": 314,
+  "titulo": "A feira que para a capital",
+  "categoria": "cultura",
+  "fonte": "Sobá - Patrimônio Histórico e Cultural de Campo Grande",
+  "curiosidade": "A Feira Central de Campo Grande é o ponto de encontro definitivo da cidade. Além de ser o lar sagrado do sobá, o espaço reúne milhares de pessoas todas as semanas para comer bem, curtir música e encontrar os amigos."
+ },
+ {
+  "date": "2026-10-22",
+  "id": 313,
+  "titulo": "O diamante bruto da Serra da Bodoquena",
+  "categoria": "geografia",
+  "fonte": "Tourist Regions - Fundação de Turismo de MS",
+  "curiosidade": "O Parque Nacional da Serra da Bodoquena protege uma das maiores reservas de floresta nativa do estado. É lá que nascem rios de águas absurdamente cristalinas que abastecem o ecoturismo de Bonito e região."
+ },
+ {
+  "date": "2026-10-21",
+  "id": 311,
+  "titulo": "O rio que some no meio do nada",
+  "categoria": "geografia",
+  "fonte": "Geografia, Climatologia e Geopolítica Econômica de MS",
+  "curiosidade": "O rio Apa, que desenha parte da fronteira norte do estado com o Paraguai, tem trechos onde o volume de água diminui drasticamente em épocas de estiagem, criando um visual impressionante de leitos de pedra expostos no meio do cerrado."
+ },
+ {
+  "date": "2026-10-20",
+  "id": 289,
+  "titulo": "O pastel boliviano de Corumbá",
+  "categoria": "gastronomia",
+  "fonte": "A Gastronomia do MS",
+  "curiosidade": "A culinária de fronteira tem estrelas improváveis. Em Corumbá, a Saltenha se tornou o salgado de rua mais cobiçado: uma massa assada ligeiramente adocicada que esconde um recheio picante e suculento de frango ou carne com sotaque andino."
+ },
+ {
+  "date": "2026-10-19",
+  "id": 236,
+  "titulo": "O acervo da artista rebelde",
+  "categoria": "cultura",
+  "fonte": "Cartilha Patrimônio Cultural de MS",
+  "curiosidade": "Lídia Baís é uma das figuras mais magnéticas das artes plásticas sul-mato-grossenses. Ela desafiou as normas conservadoras e o machismo da sua época e, hoje, o seu acervo visionário é um dos pilares do tombamento histórico e cultural do estado."
+ }
+]

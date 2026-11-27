@@ -30,3 +30,16 @@ AGENTS.md
 .wrangler/
 .dev.vars
 divulgacao/carrossel/png/
+
+# vídeo: só fonte, dados e final entram; capturas, rascunhos e checagens ficam no disco
+divulgacao/video/film/capture/
+divulgacao/video/film/brand/*
+!divulgacao/video/film/brand/fonts/
+divulgacao/video/film/runtime/hero3d/
+divulgacao/video/film/runtime/native-ui/
+divulgacao/video/film/runtime/fonts/
+divulgacao/video/film/stills*/
+divulgacao/video/film/look*/
+divulgacao/video/film/draft.mp4*
+divulgacao/video/film/audio/mix-raw.wav
+divulgacao/video/film/final.mp4
