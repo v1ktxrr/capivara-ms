@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>cAPIvara MS — capa do projeto (LinkedIn)</title>
+<!-- Arte 1200×627 da mídia do projeto no LinkedIn. Mesma direção do carrossel. Gerar com divulgacao/gerar-capa.sh -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Spline+Sans+Mono:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+:root { --night: #0b1510; --ink: #edeadf; --ink-2: #a9b5ab; --line-2: rgb(237 234 223 / 0.2); --ipe: #e8a93a; --s-key: #9fd3ad; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1200px; height: 627px; overflow: hidden; background: var(--night); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.art { position: relative; width: 1200px; height: 627px; display: grid; grid-template-columns: 1fr 430px; isolation: isolate; }
+.contours { position: absolute; inset: 0; z-index: -1;
+  background:
+    repeating-radial-gradient(ellipse 120% 80% at 70% 30%, transparent 0 34px, rgb(232 169 58 / 0.08) 35px 36px),
+    repeating-radial-gradient(ellipse 90% 120% at 4% 110%, transparent 0 46px, rgb(159 211 173 / 0.07) 47px 48px);
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 40% 40%, #000 30%, transparent 90%); }
+.text { padding: 64px 0 56px 72px; display: flex; flex-direction: column; }
+.req { display: inline-flex; align-items: center; gap: 12px; align-self: flex-start; padding: 7px 7px 7px 16px;
+  border: 1px solid var(--line-2); border-radius: 999px; background: rgb(17 29 22 / 0.8); font: 500 17px/1 "Spline Sans Mono", monospace; }
+.req b { color: var(--ipe); font-weight: 600; }
+.req .ok { padding: 7px 12px; border-radius: 999px; color: var(--s-key); background: rgb(79 174 116 / 0.14); }
+h1 { margin-top: 40px; display: grid; gap: 10px; }
+.old { font: italic 400 60px/1 "Newsreader", serif; letter-spacing: -0.025em; color: var(--ink-2); }
+.new { font: 800 72px/0.95 "Archivo", sans-serif; font-stretch: 112%; letter-spacing: -0.04em; }
+.foot { margin-top: auto; display: flex; align-items: center; gap: 20px; }
+.foot img { height: 44px; }
+.foot span { font: 500 18px/1 "Spline Sans Mono", monospace; color: var(--ink-2); }
+.photo { position: relative; background: url(../../public/images/capivara-miranda.jpg) 78% center / cover; }
+.photo::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--night) 0%, rgb(11 21 16 / 0) 35%); }
+</style>
+</head>
+<body>
+<div class="art">
+  <div class="contours"></div>
+  <div class="text">
+    <div class="req"><span><b>GET</b> /api/v1/today</span><span class="ok">200 OK</span></div>
+    <h1><span class="old">Mato Grosso do Sul<br>tem história.</span><span class="new">Agora ela tem endpoint.</span></h1>
+    <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt="cAPIvara MS"><span>capivara.meumsnews.com.br</span></div>
+  </div>
+  <div class="photo"></div>
+</div>
+</body>
+</html>
