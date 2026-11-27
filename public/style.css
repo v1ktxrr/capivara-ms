@@ -324,13 +324,18 @@ html { scrollbar-color: var(--night-3) var(--night); }
 
 .plates { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 24px); margin-bottom: clamp(72px, 8vw, 120px); }
 .plate {
-  display: grid; grid-template-columns: 1fr auto; gap: 10px 8px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer;
   transition: transform 160ms var(--ease-out);
 }
-.plate-img { grid-column: 1 / -1; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--r-md); background: var(--paper-2); }
+.plate-fig { margin: 0; display: grid; gap: 10px; align-content: start; }
+.credit { font-size: 12px; line-height: 1.4; color: var(--paper-ink-2); }
+.credit a { text-decoration-color: var(--paper-line); }
+.credit a:hover { color: var(--mata); text-decoration-color: currentColor; }
+.manifesto footer a { color: var(--mata); font-weight: 600; }
+.plate-img { margin-bottom: 8px; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--r-md); background: var(--paper-2); }
 .plate-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--ease-out), filter 400ms ease; filter: saturate(0.85); }
 .plate-name { font: 700 18px/1.2 var(--f-sans); letter-spacing: -0.01em; }
-.plate-coord { font: 400 11.5px/1.6 var(--f-mono); color: var(--paper-ink-2); align-self: end; }
+.plate-coord { font: 400 11.5px/1.6 var(--f-mono); color: var(--paper-ink-2); }
 @media (hover: hover) {
   .plate:hover img { transform: scale(1.04); filter: saturate(1.05); }
 }

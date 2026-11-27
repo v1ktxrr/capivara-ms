@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>cAPIvaraMS — A história de Mato Grosso do Sul em uma API aberta</title>
-  <meta name="description" content="Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul. 347 curiosidades em 8 categorias, Curiosidade do Dia, formato para bots e widget para sites.">
+  <meta name="description" content="Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul. Curiosidades em 8 categorias, um acervo aberto que cresce com a comunidade, Curiosidade do Dia, formato para bots e widget para sites.">
   <meta property="og:title" content="cAPIvaraMS — A história de Mato Grosso do Sul em uma API aberta">
-  <meta property="og:description" content="347 curiosidades curadas sobre o Pantanal, Bonito, tereré, chipa, história e cultura de Mato Grosso do Sul. Grátis, sem chave e open source.">
+  <meta property="og:description" content="Curiosidades curadas sobre o Pantanal, Bonito, tereré, chipa, história e cultura de Mato Grosso do Sul. Grátis, sem chave e open source.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0b1510">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Spline+Sans+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=6">
+  <link rel="stylesheet" href="/style.css?v=8">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -66,7 +66,7 @@
           </h1>
 
           <p class="hero-lead in" style="--d:260ms">
-            Pouca gente sabe o que aconteceu aqui, nem quem mora no estado. A cAPIvaraMS guarda 347 histórias de Mato Grosso do Sul e entrega uma por dia, de graça, para qualquer site, app ou bot.
+            Pouca gente sabe o que aconteceu aqui, nem quem mora no estado. A cAPIvaraMS reúne histórias de Mato Grosso do Sul num acervo que não para de crescer e entrega uma por dia, de graça, para qualquer site, app ou bot.
           </p>
 
           <div class="hero-actions in" style="--d:320ms">
@@ -78,8 +78,8 @@
           </div>
 
           <dl class="headers in" style="--d:380ms" aria-label="Resumo da API">
-            <div><dt>x-curiosidades</dt><dd id="stat-total">347</dd></div>
-            <div><dt>x-categorias</dt><dd id="stat-cats">8</dd></div>
+            <div><dt>x-curiosidades</dt><dd id="stat-total">…</dd></div>
+            <div><dt>x-categorias</dt><dd id="stat-cats">…</dd></div>
             <div><dt>access-control-allow-origin</dt><dd>*</dd></div>
             <div><dt>timezone</dt><dd>America/Campo_Grande</dd></div>
           </dl>
@@ -157,31 +157,43 @@
     <section class="paper" id="acervo" aria-labelledby="acervo-title">
       <div class="wrap">
         <blockquote class="manifesto">
-          <p>Mato Grosso do Sul é um estado discreto. Tem sul-mato-grossense que conhece mais o Sudeste do que a própria história.</p>
-          <footer>Por isso este acervo é aberto, gratuito e feito para ser copiado.</footer>
+          <p>Muito aconteceu por aqui antes de 1977, e muito continua acontecendo. Quase nada disso chega nos livros.</p>
+          <footer>Este acervo existe para contar, é aberto e gratuito, e cresce com quem conhece uma boa história. <a href="https://github.com/v1ktxrr/capivara-ms#como-contribuir" target="_blank" rel="noopener noreferrer">Sugira a sua</a>.</footer>
         </blockquote>
 
         <div class="plates">
-          <button type="button" class="plate" data-cat="fauna">
-            <span class="plate-img"><img src="/images/pantanal.jpg" alt="Pantanal sul-mato-grossense ao amanhecer" width="1400" height="1050" loading="lazy"></span>
-            <span class="plate-name">Pantanal</span>
-            <span class="plate-coord">19°00′S 57°39′W</span>
-          </button>
-          <button type="button" class="plate" data-cat="turismo">
-            <span class="plate-img"><img src="/images/bonito.jpg" alt="Rio de águas cristalinas em Bonito" width="1400" height="1050" loading="lazy"></span>
-            <span class="plate-name">Bonito</span>
-            <span class="plate-coord">21°07′S 56°29′W</span>
-          </button>
-          <button type="button" class="plate" data-cat="cultura">
-            <span class="plate-img"><img src="/images/terere.jpg" alt="Tereré em guampa com bomba de metal" width="1400" height="1050" loading="lazy"></span>
-            <span class="plate-name">Tereré</span>
-            <span class="plate-coord">22°13′S 54°48′W</span>
-          </button>
-          <button type="button" class="plate" data-cat="gastronomia">
-            <span class="plate-img"><img src="/images/gastronomia-ms.jpg" alt="Chipa e sobá campo-grandense" width="1400" height="1050" loading="lazy"></span>
-            <span class="plate-name">Chipa e sobá</span>
-            <span class="plate-coord">20°26′S 54°38′W</span>
-          </button>
+          <figure class="plate-fig">
+            <button type="button" class="plate" data-cat="fauna">
+              <span class="plate-img"><img src="/images/capivara-miranda.jpg" alt="Capivara sentada na margem de um rio em Miranda, no Pantanal sul-mato-grossense" width="1400" height="933" loading="lazy" style="object-position:58% 50%"></span>
+              <span class="plate-name">Pantanal</span>
+              <span class="plate-coord">Miranda, MS</span>
+            </button>
+            <figcaption class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Wasserschwein-Capybara.JPG" target="_blank" rel="noopener noreferrer">Martin Thurnherr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></figcaption>
+          </figure>
+          <figure class="plate-fig">
+            <button type="button" class="plate" data-cat="turismo">
+              <span class="plate-img"><img src="/images/rio-sucuri-bonito.jpg" alt="Nascente de água azul e cristalina do Rio Sucuri, em Bonito" width="1400" height="933" loading="lazy" style="object-position:45% 50%"></span>
+              <span class="plate-name">Bonito</span>
+              <span class="plate-coord">Rio Sucuri</span>
+            </button>
+            <figcaption class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:FlavioAndre_RioSucuri_Bonito_MS_(40367785564).jpg" target="_blank" rel="noopener noreferrer">Flávio André/MTur</a>, domínio público</figcaption>
+          </figure>
+          <figure class="plate-fig">
+            <button type="button" class="plate" data-cat="cultura">
+              <span class="plate-img"><img src="/images/bombas-terere-mercadao.jpg" alt="Bombas de tereré de metal à venda no Mercadão de Campo Grande" width="1400" height="933" loading="lazy" style="object-position:55% 50%"></span>
+              <span class="plate-name">Tereré</span>
+              <span class="plate-coord">Mercadão, Campo Grande</span>
+            </button>
+            <figcaption class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Mercad%C3%A3o_de_Campo_Grande_Bombas_de_terer%C3%A9.jpg" target="_blank" rel="noopener noreferrer">Flávio André/MTur</a>, domínio público</figcaption>
+          </figure>
+          <figure class="plate-fig">
+            <button type="button" class="plate" data-cat="gastronomia">
+              <span class="plate-img"><img src="/images/soba-feira-central.jpg" alt="Três tigelas de sobá com carne, omelete e cebolinha na Feira Central de Campo Grande" width="1400" height="933" loading="lazy" style="object-position:40% 50%"></span>
+              <span class="plate-name">Sobá</span>
+              <span class="plate-coord">Feira Central, Campo Grande</span>
+            </button>
+            <figcaption class="credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Sob%C3%A1.jpg" target="_blank" rel="noopener noreferrer">Flávio André/MTur</a>, uso com atribuição</figcaption>
+          </figure>
         </div>
 
         <div class="archive">
@@ -315,6 +327,6 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=6" defer></script>
+  <script src="/app.js?v=8" defer></script>
 </body>
 </html>
