@@ -38,17 +38,30 @@ export function createApp(CURIOSIDADES) {
     // HEAD: mesma resposta do GET, sem corpo (usado por monitores de uptime e CDNs)
     const head = request.method === 'HEAD';
 
-    const json = (status, data, cacheControl = 'no-store') => new Response(
-      head ? null : JSON.stringify(data, null, 2),
-      {
-        status,
-        headers: {
-          ...CORS,
-          'Content-Type': 'application/json; charset=utf-8',
-          'Cache-Control': status < 400 ? cacheControl : 'no-store'
-        }
+    const send = (status, body, type, cacheControl) => new Response(head ? null : body, {
+      status,
+      headers: {
+        ...CORS,
+        'Content-Type': `${type}; charset=utf-8`,
+        'Cache-Control': status < 400 ? cacheControl : 'no-store'
       }
-    );
+    });
+    const json = (status, data, cacheControl = 'no-store') =>
+      send(status, JSON.stringify(data, null, 2), 'application/json', cacheControl);
+
+    // Texto pronto para colar em chat (WhatsApp/Telegram); o *título* vira negrito
+    const texto = (c, cacheControl) => send(200, [
+      `*${c.titulo}*`, '', c.curiosidade, '',
+      `📍 Fonte: ${c.fonte}`,
+      ...(c.fonte_url ? [`🔗 ${c.fonte_url}`] : [])
+    ].join('\n'), 'text/plain', cacheControl);
+    const formatoInvalido = () => {
+      const f = searchParams.get('format');
+      return f !== null && f !== 'json' && f !== 'text'
+        ? json(400, { success: false, error: 'Parâmetro "format" deve ser "json" ou "text".' })
+        : null;
+    };
+    const comoTexto = searchParams.get('format') === 'text';
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
     if (request.method !== 'GET' && !head) return json(405, { success: false, error: 'Método não permitido' });
@@ -59,19 +72,26 @@ export function createApp(CURIOSIDADES) {
       if (dateOverride !== null && !isValidDate(dateOverride)) {
         return json(400, { success: false, error: 'Parâmetro "date" deve estar no formato AAAA-MM-DD.' });
       }
+      const erroFormato = formatoInvalido();
+      if (erroFormato) return erroFormato;
       const result = getCuriosityOfDay(CURIOSIDADES, dateOverride);
+      const cache = dateOverride
+        ? 'public, max-age=86400' // data fixa: a resposta não muda
+        : `public, max-age=${secondsUntilMidnightMS()}`; // troca à meia-noite em MS
+      if (comoTexto) return texto(result.curiosity, cache);
       return json(200, {
         success: true,
         meta: { date: result.date, total_items: CURIOSIDADES.length, timezone: 'America/Campo_Grande' },
         data: result.curiosity
-      }, dateOverride
-        ? 'public, max-age=86400' // data fixa: a resposta não muda
-        : `public, max-age=${secondsUntilMidnightMS()}`); // troca à meia-noite em MS
+      }, cache);
     }
 
     // GET /api/v1/random
     if (pathname === '/api/v1/random' || pathname === '/api/random') {
-      return json(200, { success: true, data: CURIOSIDADES[Math.floor(Math.random() * CURIOSIDADES.length)] });
+      const erroFormato = formatoInvalido();
+      if (erroFormato) return erroFormato;
+      const item = CURIOSIDADES[Math.floor(Math.random() * CURIOSIDADES.length)];
+      return comoTexto ? texto(item, 'no-store') : json(200, { success: true, data: item });
     }
 
     // GET /api/v1/stats
