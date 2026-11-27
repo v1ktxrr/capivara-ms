@@ -16,7 +16,7 @@ assert.strictEqual(fs.existsSync(dataPath), true, 'O arquivo curiosidades.json d
 const curiosidades = JSON.parse(fs.readFileSync(dataPath, 'utf-8'));
 assert.strictEqual(Array.isArray(curiosidades), true, 'Dados devem ser um array');
 // Piso, não total exato: assim quem só adiciona itens não precisa mexer no teste
-assert.ok(curiosidades.length >= 347, `A base encolheu: ${curiosidades.length} itens (mínimo 347)`);
+assert.ok(curiosidades.length >= 366, `A base encolheu: ${curiosidades.length} itens (mínimo 366)`);
 
 console.log(`✓ 1. Validação de dados (${curiosidades.length} curiosidades válidas): PASSOU`);
 

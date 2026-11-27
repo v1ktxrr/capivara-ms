@@ -2528,5 +2528,157 @@
     "fonte": "Cidade Turismo",
     "fonte_url": "https://cidadeturismo.com.br/centro-oeste/mato-grosso-do-sul/aquidauana/atrativo/ponte-velha-roldao-carlos-de-oliveira",
     "categoria": "historia"
+  },
+  {
+    "id": 487,
+    "titulo": "Miranda nasceu como forte contra invasões espanholas",
+    "curiosidade": "Fundada em 1778 por João Leme do Prado, Miranda é uma das cidades mais antigas de MS. O povoado e o presídio erguidos ali serviram para conter o avanço de espanhóis e castelhanos sobre terras portuguesas.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/ha-242-anos-nascia-miranda-guardia-contra-os-avancos-dos-espanhois",
+    "categoria": "historia"
+  },
+  {
+    "id": 488,
+    "titulo": "Naviraí começou com acesso quase só pelo Rio Amambai",
+    "curiosidade": "A história de Naviraí começou em 1952, com a Colonizadora Vera Cruz, liderada por Ariosto Riva. O acesso era feito principalmente pelo Rio Amambai, e só em 1955 foi aberta a estrada de ligação com Dourados.",
+    "fonte": "Diário do Interior MS",
+    "fonte_url": "http://diariodointeriorms.com.br/ler.php?id=48014",
+    "categoria": "historia"
+  },
+  {
+    "id": 489,
+    "titulo": "Por que Nova Andradina ganhou o 'Nova' no nome",
+    "curiosidade": "Fundada em 1958 pelo pecuarista paulista Antônio Joaquim de Moura Andrade, Nova Andradina homenageia o mesmo colonizador de Andradina, em São Paulo. O prefixo 'Nova' foi adicionado justamente para evitar confusão entre as duas cidades.",
+    "fonte": "Vale das Águas MS",
+    "fonte_url": "https://valedasaguasms.com.br/municipios/nova-andradina",
+    "categoria": "historia"
+  },
+  {
+    "id": 490,
+    "titulo": "Paraíso das Águas travou batalha no STF para existir",
+    "curiosidade": "Paraíso das Águas foi emancipada em 2003, com 96,34% de aprovação dos eleitores segundo o TRE-MS. A prefeitura de Água Clara contestou a criação na Justiça, e o impasse só acabou em dezembro de 2009, quando o STF considerou válido o decreto.",
+    "fonte": "Prefeitura de Paraíso das Águas",
+    "fonte_url": "https://paraisodasaguas.ms.gov.br/pagina/1_historia.html",
+    "categoria": "historia"
+  },
+  {
+    "id": 491,
+    "titulo": "O rodeio de Barretos nasceu das comitivas de Paranaíba",
+    "curiosidade": "A maior festa de peão da América Latina, em Barretos (SP), tem raízes em MS. Antes de o evento existir, peões de Paranaíba conduziam até 1.500 cabeças de gado por corredores boiadeiros até o frigorífico paulista, mostrando suas habilidades no manejo com o gado.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/comportamento-23-08-2011-08/festa-do-peao-de-barretos-nasceu-das-comitivas-que-saiam-de-ms",
+    "categoria": "cultura"
+  },
+  {
+    "id": 492,
+    "titulo": "O raio que partiu o cruzeiro de Santa Rita do Pardo",
+    "curiosidade": "Depois de romper com o prefeito de Três Lagoas, o Major Cecílio mudou o nome do distrito de Santa Rita do Rio Pardo para Xavantina. À tarde, uma tempestade lançou um raio que despedaçou o cruzeiro, e o povo acreditou que foi por terem tirado o nome da Santa.",
+    "fonte": "Prefeitura de Santa Rita do Pardo",
+    "fonte_url": "https://www.santaritadopardo.ms.gov.br/paginas/a-cidade/historia",
+    "categoria": "cultura"
+  },
+  {
+    "id": 493,
+    "titulo": "Festa do Leitão no Rolete nasceu dentro de cooperativa",
+    "curiosidade": "Uma das mais tradicionais festas gastronômicas de MS, o Leitão no Rolete de São Gabriel do Oeste nasceu na cooperativa Cooasgo, num evento de 1º de maio, Dia do Trabalhador. Os sócios-fundadores foram a Toledo (PR) aprender o prato e trouxeram a ideia para a cidade.",
+    "fonte": "COOASGO",
+    "fonte_url": "https://cooasgo.com.br/noticia/60/leitao-no-rolete",
+    "categoria": "cultura"
+  },
+  {
+    "id": 494,
+    "titulo": "Lago de Ilha Solteira em Selvíria vale 6 Baías de Guanabara",
+    "curiosidade": "A Usina Hidrelétrica de Ilha Solteira, erguida no Rio Paraná entre Selvíria (MS) e São Paulo, forma um reservatório monumental de cerca de 21 bilhões de metros cúbicos de água. O volume equivale a seis vezes o tamanho da Baía de Guanabara.",
+    "fonte": "CTG Brasil",
+    "fonte_url": "https://www.ctgbr.com.br/en/unidade/ilha-solteira-hpp/",
+    "categoria": "geografia"
+  },
+  {
+    "id": 495,
+    "titulo": "Sete Quedas nasceu de projeto federal de colonização",
+    "curiosidade": "Sete Quedas surgiu de um projeto integrado de colonização criado por portaria do INCRA, de 4 de outubro de 1973. O núcleo urbano distribuiu lotes aos interessados, virou distrito em 1976 e município em 12 de maio de 1980, desmembrado de Amambai.",
+    "fonte": "IBGE",
+    "fonte_url": "https://biblioteca.ibge.gov.br/visualizacao/dtb/matogrossodosul/setequedas.pdf",
+    "categoria": "historia"
+  },
+  {
+    "id": 496,
+    "titulo": "Tacuru começou com ervateiros paraguaios e índios Caiuás",
+    "curiosidade": "Antes de ganhar sua primeira casa comercial em 1955, o pequeno núcleo que deu origem a Tacuru era habitado por ervateiros paraguaios e indígenas Caiuás. O primeiro professor da vila, Cleto de Moraes Costa, acabou dando nome à escola estadual local.",
+    "fonte": "Prefeitura de Tacuru",
+    "fonte_url": "http://tacuru.ms.gov.br/pagina/11_Historia.html",
+    "categoria": "historia"
+  },
+  {
+    "id": 497,
+    "titulo": "Bioenergia de MS paga R$ 1,23 bilhão em salários ao ano",
+    "curiosidade": "Com 22 usinas em operação processando cana e milho, a indústria da bioenergia de Mato Grosso do Sul tem mais de 22,3 mil trabalhadores. O salário médio é de R$ 4.239 e a participação estimada no PIB industrial do estado é de 18,9%.",
+    "fonte": "FIEMS",
+    "fonte_url": "https://ms49anos.fiems.com.br/2026/10/13/industria-da-bioenergia/",
+    "categoria": "economia"
+  },
+  {
+    "id": 498,
+    "titulo": "PIB de MS cresceu quatro vezes mais que o Brasil em 2023",
+    "curiosidade": "Em 2023, o PIB de Mato Grosso do Sul atingiu R$ 184 bilhões, alta de 13,4%, o segundo maior avanço percentual do país, atrás só do Acre, e quatro vezes acima da média nacional de 3,2%. Nenhum município do estado teve queda no valor nominal do PIB.",
+    "fonte": "SEMADESC - Governo de MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/pib-de-mato-grosso-do-sul-cresceu-em-todas-as-regioes-em-2023-com-destaque-para-as-areas-agroindustriais/",
+    "categoria": "economia"
+  },
+  {
+    "id": 499,
+    "titulo": "Riqueza de MS está menos concentrada nas grandes cidades",
+    "curiosidade": "A economia sul-mato-grossense desconcentrou: em 2010, as dez maiores cidades do estado concentravam 65,54% de todo o PIB estadual. Em 2023, essa fatia caiu para 60,74%, puxada pelo avanço de outras cidades do estado.",
+    "fonte": "SEMADESC - Governo de MS",
+    "fonte_url": "https://www.semadesc.ms.gov.br/pib-de-mato-grosso-do-sul-cresceu-em-todas-as-regioes-em-2023-com-destaque-para-as-areas-agroindustriais/",
+    "categoria": "economia"
+  },
+  {
+    "id": 500,
+    "titulo": "Atletas de MS levaram 5 medalhas em Paris 2024",
+    "curiosidade": "Nas Paralimpíadas de Paris 2024, atletas de Mato Grosso do Sul conquistaram cinco medalhas: dois ouros, uma prata e dois bronzes. O eldoradense Fernando Rufino, o 'Cowboy de Aço', venceu os 200 m da paracanoagem batendo o recorde dos Jogos.",
+    "fonte": "Correio do Estado",
+    "fonte_url": "https://correiodoestado.com.br/esportes/2024/09/08/atletas-de-ms-conquistaram-5-medalhas-para-o-brasil-nas-paralimpiadas.html",
+    "categoria": "cultura"
+  },
+  {
+    "id": 501,
+    "titulo": "Campo-grandense bateu o próprio recorde de Tóquio em Paris",
+    "curiosidade": "O corredor campo-grandense Yeltsin Jacques, da classe T11 para cegos, foi bicampeão paralímpico dos 1.500 metros em Paris 2024, ao lado do guia Guilherme Ademilson. Ele fez 3m55s82 e superou o próprio recorde de Tóquio (3m57s60).",
+    "fonte": "Correio do Estado",
+    "fonte_url": "https://correiodoestado.com.br/esportes/2024/09/08/atletas-de-ms-conquistaram-5-medalhas-para-o-brasil-nas-paralimpiadas.html",
+    "categoria": "cultura"
+  },
+  {
+    "id": 502,
+    "titulo": "Modernização de R$ 3 bilhões nas usinas da divisa de MS",
+    "curiosidade": "As hidrelétricas de Ilha Solteira e Jupiá, na divisa entre Mato Grosso do Sul e São Paulo, passam desde 2019 pelo que a CTG Brasil chama de maior projeto de modernização de usinas em andamento no país, com investimento de R$ 3 bilhões.",
+    "fonte": "CTG Brasil",
+    "fonte_url": "https://www.ctgbr.com.br/en/unidade/ilha-solteira-hpp/",
+    "categoria": "economia"
+  },
+  {
+    "id": 503,
+    "titulo": "Rafael Baby foi o único de MS no pódio olímpico em 2016",
+    "curiosidade": "Nos Jogos Olímpicos do Rio em 2016, o judoca campo-grandense Rafael Silva, conhecido como Baby, derrotou o uzbeque Abdullo Tangriev na disputa pelo bronze peso-pesado. Ele foi o único representante de MS a subir ao pódio olímpico naquela edição.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/esportes/atletas-de-ms-foram-destaque-em-ano-de-jogos-olimpicos-no-brasil",
+    "categoria": "cultura"
+  },
+  {
+    "id": 504,
+    "titulo": "Oito campo-grandenses levaram bronze no futebol de 7",
+    "curiosidade": "Quase metade da seleção brasileira de futebol de 7 medalhista de bronze na Rio 2016 era de Campo Grande. Dos 18 convocados do elenco nacional, oito atletas — incluindo o capitão Marcos Ferreira — eram da capital sul-mato-grossense.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/esportes/atletas-de-ms-foram-destaque-em-ano-de-jogos-olimpicos-no-brasil",
+    "categoria": "cultura"
+  },
+  {
+    "id": 505,
+    "titulo": "Douradense estreou em Paralimpíadas já subindo ao pódio",
+    "curiosidade": "Competindo pela primeira vez nos Jogos Paralímpicos em Paris 2024, o saltador douradense Paulo Henrique dos Reis garantiu medalha logo na estreia. Ele ampliou a força de MS no atletismo paralímpico ao lado de Yeltsin Jacques.",
+    "fonte": "Correio do Estado",
+    "fonte_url": "https://correiodoestado.com.br/esportes/2024/09/08/atletas-de-ms-conquistaram-5-medalhas-para-o-brasil-nas-paralimpiadas.html",
+    "categoria": "cultura"
   }
 ]
