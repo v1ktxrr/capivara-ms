@@ -3,109 +3,243 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Curiosidade do Dia - Mato Grosso do Sul</title>
+  <title>Curiosidade do Dia — cAPIvara MS</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: transparent;
-      padding: 12px;
-      color: #e6f4ea;
+    :root {
+      --bg: #111914;
+      --bar: #17221b;
+      --border: rgba(237, 234, 224, 0.12);
+      --border-strong: rgba(237, 234, 224, 0.25);
+      --ink: #f1eee4;
+      --ink-muted: #b7c6bc;
+      --ink-subtle: #829589;
+      --accent: #8cc99e;
+      --ochre: #e7c27d;
+      --ochre-soft: rgba(231, 194, 125, 0.12);
+      --btn-hover: rgba(237, 234, 224, 0.09);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.2), 0 14px 32px -10px rgba(0, 0, 0, 0.45);
     }
+
+    html[data-theme="light"] {
+      --bg: #ffffff;
+      --bar: #f6f4ee;
+      --border: rgba(16, 27, 20, 0.12);
+      --border-strong: rgba(16, 27, 20, 0.24);
+      --ink: #101b14;
+      --ink-muted: #46584c;
+      --ink-subtle: #64756a;
+      --accent: #1c5331;
+      --ochre: #a86f14;
+      --ochre-soft: rgba(168, 111, 20, 0.11);
+      --btn-hover: #eeeae0;
+      --shadow: 0 1px 2px rgba(16, 27, 20, 0.04), 0 12px 28px -8px rgba(16, 27, 20, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: transparent;
+      padding: 8px;
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
     .card {
-      background: #141e17;
-      border: 1px solid rgba(74, 155, 96, 0.3);
+      background: var(--bg);
+      border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 18px 20px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
-      position: relative;
+      box-shadow: var(--shadow);
       overflow: hidden;
     }
-    .card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #2e7d32, #66bb6a, #fbc02d);
+
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 18px;
+      background: var(--bar);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
     }
-    .tag {
-      display: inline-block;
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .cat {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      color: #66bb6a;
-      background: rgba(102, 187, 106, 0.12);
-      padding: 3px 8px;
-      border-radius: 12px;
-      margin-bottom: 10px;
+      color: var(--ochre);
+      background: var(--ochre-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
     }
+
+    .body {
+      padding: 18px;
+      transition: opacity 180ms cubic-bezier(0.23, 1, 0.32, 1), filter 180ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .body.swapping {
+      opacity: 0.35;
+      filter: blur(2px);
+    }
+
     .title {
-      font-size: 17px;
-      font-weight: 700;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.25;
       margin-bottom: 8px;
-      color: #ffffff;
-      line-height: 1.3;
+      color: var(--ink);
     }
+
     .text {
       font-size: 13.5px;
-      line-height: 1.55;
-      opacity: 0.9;
-      margin-bottom: 14px;
+      line-height: 1.65;
+      color: var(--ink-muted);
     }
+
     .footer {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 11px;
-      opacity: 0.7;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      padding-top: 10px;
+      gap: 12px;
+      padding: 11px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-subtle);
     }
+
+    .source {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      min-width: 0;
+    }
+
+    .source a {
+      color: var(--accent);
+      text-underline-offset: 2px;
+    }
+
     .btn-rand {
-      background: none;
-      border: 1px solid #388e3c;
-      color: #66bb6a;
-      border-radius: 6px;
-      padding: 3px 8px;
-      font-size: 11px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
       cursor: pointer;
+      flex-shrink: 0;
+      transition:
+        transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
+        background-color 180ms ease,
+        border-color 180ms ease;
     }
-    .btn-rand:hover { background: #2e7d32; color: #fff; }
+
+    .btn-rand:active { transform: scale(0.97); }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-rand:hover {
+        background: var(--btn-hover);
+        border-color: var(--border-strong);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .body.swapping { filter: none; }
+      .btn-rand:active { transform: none; }
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <span class="tag">🌿 MS do Dia</span>
-    <h3 class="title" id="title">Carregando...</h3>
-    <p class="text" id="text">Carregando curiosidade sobre Mato Grosso do Sul...</p>
-    <div class="footer">
-      <span id="source">Fonte: cAPIvara MS</span>
-      <button class="btn-rand" onclick="loadRandom()">Outra 🎲</button>
+  <article class="card" aria-live="polite">
+    <div class="bar">
+      <span class="status"><span class="dot" aria-hidden="true"></span><span id="mode">Curiosidade do dia</span></span>
+      <span class="cat" id="cat">...</span>
     </div>
-  </div>
+    <div class="body" id="body">
+      <h3 class="title" id="title">Carregando curiosidade...</h3>
+      <p class="text" id="text">Consultando a cAPIvara MS no horário de Campo Grande.</p>
+    </div>
+    <div class="footer">
+      <span class="source" id="source">cAPIvara MS</span>
+      <button type="button" class="btn-rand" id="btn-rand">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/>
+          <path d="m18 2 4 4-4 4"/>
+          <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/>
+          <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/>
+          <path d="m18 14 4 4-4 4"/>
+        </svg>
+        Outra
+      </button>
+    </div>
+  </article>
 
   <script>
-    function loadToday() {
-      fetch('/api/v1/today')
-        .then(r => r.json())
-        .then(d => {
-          if (d.success) render(d.data);
-        });
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('theme') === 'light') {
+      document.documentElement.dataset.theme = 'light';
     }
-    function loadRandom() {
-      fetch('/api/v1/random')
-        .then(r => r.json())
-        .then(d => {
-          if (d.success) render(d.data);
-        });
+
+    const bodyEl = document.getElementById('body');
+    const modeEl = document.getElementById('mode');
+    const catEl = document.getElementById('cat');
+    const titleEl = document.getElementById('title');
+    const textEl = document.getElementById('text');
+    const sourceEl = document.getElementById('source');
+
+    function render(item, label) {
+      bodyEl.classList.add('swapping');
+      setTimeout(() => {
+        modeEl.textContent = label;
+        catEl.textContent = item.categoria || 'ms';
+        titleEl.textContent = item.titulo;
+        textEl.textContent = item.curiosidade;
+        sourceEl.innerHTML = '';
+        if (item.fonte_url) {
+          const a = document.createElement('a');
+          a.href = item.fonte_url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = item.fonte || 'Fonte oficial';
+          sourceEl.appendChild(document.createTextNode('Fonte: '));
+          sourceEl.appendChild(a);
+        } else {
+          sourceEl.textContent = item.fonte ? `Fonte: ${item.fonte}` : 'cAPIvara MS';
+        }
+        requestAnimationFrame(() => bodyEl.classList.remove('swapping'));
+      }, 110);
     }
-    function render(item) {
-      document.getElementById('title').textContent = item.titulo;
-      document.getElementById('text').textContent = item.curiosidade;
-      document.getElementById('source').textContent = item.fonte ? `Fonte: ${item.fonte}` : 'Tradição MS';
+
+    function load(url, label) {
+      fetch(url)
+        .then((r) => r.json())
+        .then((d) => { if (d.success && d.data) render(d.data, label); })
+        .catch(() => {});
     }
-    loadToday();
+
+    document.getElementById('btn-rand').addEventListener('click', () => load('/api/v1/random', 'Curiosidade aleatória'));
+    load('/api/v1/today', 'Curiosidade do dia');
   </script>
 </body>
 </html>

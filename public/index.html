@@ -3,178 +3,348 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>cAPIvara MS — Curiosidades de Mato Grosso do Sul</title>
-  <meta name="description" content="API REST pública e gratuita com 347 curiosidades sobre Mato Grosso do Sul. Inclui suporte à Curiosidade do Dia e Widget para incorporar em qualquer site.">
+  <title>cAPIvara MS — API aberta de curiosidades de Mato Grosso do Sul</title>
+  <meta name="description" content="API REST pública, gratuita e sem chave com 347 curiosidades sobre Mato Grosso do Sul, Curiosidade do Dia determinística, formato para bots e widget embeddable.">
+  <meta property="og:title" content="cAPIvara MS — API aberta de curiosidades de Mato Grosso do Sul">
+  <meta property="og:description" content="347 curiosidades curadas em 8 categorias sobre o Pantanal, história, fauna, flora, cultura e gastronomia de MS. Grátis, open source e com CORS liberado.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f4ee">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
   <!-- Header -->
-  <header>
-    <div class="container nav-content">
-      <a href="/" class="logo">
-        🌿 cAPIvara MS
-        <span class="logo-badge">API v1.0</span>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand" aria-label="cAPIvara MS — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17c0-4.5 3-8 8-8h3.5a3.5 3.5 0 0 1 3.5 3.5V15a2 2 0 0 1-2 2H5Z"/>
+            <path d="M16 9V7.2a1.2 1.2 0 0 1 2.2-.6L19 8"/>
+            <circle cx="17.5" cy="12.5" r=".6" fill="currentColor"/>
+            <path d="M8 17v2.5M15 17v2.5"/>
+          </svg>
+        </span>
+        <span>cAPIvara MS</span>
+        <span class="brand-version">v1</span>
       </a>
-      <nav class="nav-links">
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#categorias">Categorias</a>
         <a href="#playground">Playground</a>
-        <a href="#widget">Widget para Sites</a>
-        <a href="#docs">Documentação</a>
+        <a href="#widget">Widget</a>
+        <a href="#docs">Integração</a>
       </nav>
+
+      <div class="nav-actions">
+        <a class="github-link" href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
     </div>
   </header>
 
-  <main class="container">
+  <main>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
-      <div class="hero-tag">✨ 347 Curiosidades Cadastradas • Gratuito & Open CORS</div>
-      <h1 class="hero-title">API de Curiosidades sobre<br>Mato Grosso do Sul</h1>
-      <p class="hero-subtitle">
-        Alimente portais, blogs, aplicativos e widgets com fatos fascinantes sobre o Pantanal, história, cultura, fauna e gastronomia sul-mato-grossense.
-      </p>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title enter-lead">
+            Curiosidades de <em>Mato Grosso do Sul</em>, servidas em JSON.
+          </h1>
+          <p class="hero-lead enter-support-1">
+            API REST aberta e sem chave para portais, aplicativos e bots. Traz a Curiosidade do Dia determinística no fuso de Campo Grande, busca sem acento, filtro por categoria e widget em uma linha.
+          </p>
 
-      <!-- Live Curiosity Card -->
-      <div class="live-demo-container">
-        <div class="demo-card" id="demo-card">
-          <div class="demo-header">
-            <span class="demo-badge" id="demo-badge">🌿 Curiosidade do Dia</span>
-            <span class="demo-id" id="demo-id">ID: #--</span>
+          <div class="hero-actions enter-support-1">
+            <a href="#playground" class="btn btn-primary">
+              Explorar no Playground
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <button type="button" class="url-copy-pill" id="btn-copy-base" aria-label="Copiar endpoint da Curiosidade do Dia">
+              <span class="pill-method">GET</span>
+              <span id="base-endpoint-text">/api/v1/today</span>
+              <span class="pill-state" aria-hidden="true">
+                <svg class="icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+              </span>
+            </button>
           </div>
-          <h2 class="demo-title" id="demo-title">Carregando curiosidade...</h2>
-          <p class="demo-text" id="demo-text">Aguarde enquanto buscamos a curiosidade de Mato Grosso do Sul no servidor...</p>
-          <div class="demo-footer">
-            <span class="demo-source" id="demo-source">Fonte: Carregando...</span>
-            <div class="demo-controls">
-              <button class="btn btn-secondary" id="btn-today">📅 Do Dia</button>
-              <button class="btn" id="btn-random">🎲 Outra Aleatória</button>
+
+          <dl class="spec-strip enter-support-2">
+            <div class="spec-item">
+              <dt class="spec-label">Curiosidades</dt>
+              <dd class="spec-value" id="stat-total">347</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-label">Categorias</dt>
+              <dd class="spec-value" id="stat-cats">8</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-label">Acesso</dt>
+              <dd class="spec-value">CORS * · Sem chave</dd>
+            </div>
+            <div class="spec-item">
+              <dt class="spec-label">Runtime</dt>
+              <dd class="spec-value">Edge · Zero deps</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Live Curiosity Specimen -->
+        <article class="specimen enter-support-2" aria-live="polite" aria-label="Curiosidade ao vivo da API">
+          <div class="specimen-bar">
+            <span class="specimen-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="specimen-mode">Curiosidade do dia</span>
+            </span>
+            <div class="specimen-meta">
+              <span id="specimen-date">--</span>
+              <span aria-hidden="true">·</span>
+              <span id="specimen-id">#--</span>
             </div>
           </div>
-        </div>
+
+          <div class="specimen-body" id="specimen-body">
+            <div>
+              <span class="specimen-cat" id="specimen-cat">carregando</span>
+              <h2 class="specimen-title" id="specimen-title">Buscando a curiosidade de hoje...</h2>
+              <p class="specimen-text" id="specimen-text">
+                Consultando o servidor em tempo real no fuso de Campo Grande (America/Campo_Grande).
+              </p>
+            </div>
+            <div class="specimen-source" id="specimen-source">
+              <span>Fonte: aguardando resposta</span>
+            </div>
+          </div>
+
+          <div class="specimen-controls">
+            <div class="specimen-btn-group">
+              <button type="button" class="btn btn-ghost" id="btn-today">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/>
+                  <path d="M16 2v4M8 2v4M3 10h18"/>
+                </svg>
+                Do dia
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-random">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/>
+                  <path d="m18 2 4 4-4 4"/>
+                  <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/>
+                  <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/>
+                  <path d="m18 14 4 4-4 4"/>
+                </svg>
+                Aleatória
+              </button>
+            </div>
+
+            <label class="date-control">
+              <span>Data</span>
+              <input type="date" class="date-input" id="specimen-date-picker" aria-label="Escolher data para a Curiosidade do Dia">
+            </label>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- Stats Grid -->
-    <section class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-num">347</div>
-        <div class="stat-label">Curiosidades Únicas</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">&lt; 15ms</div>
-        <div class="stat-label">Tempo de Resposta Médio</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">100%</div>
-        <div class="stat-label">CORS Liberado (Qualquer Domínio)</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">1 Linha</div>
-        <div class="stat-label">Código para Inserir no seu Site</div>
-      </div>
-    </section>
-
-    <!-- Widget Section -->
-    <section class="section" id="widget">
-      <h2 class="section-title">📦 Incorporar no seu Site (Widget)</h2>
-      <p class="section-subtitle">Exiba a Curiosidade do Dia automaticamente no seu portal ou blog com apenas uma linha de código script ou iframe.</p>
-      
-      <div class="playground-grid">
-        <div class="panel">
-          <h3 class="panel-title">Como usar no seu HTML</h3>
-          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">
-            Cole a tag abaixo em qualquer lugar da sua página para renderizar o card estilizado da curiosidade do dia:
-          </p>
-          
-          <div class="code-box">
-            <button class="copy-btn" onclick="copySnippet('widget-code')">Copiar</button>
-            <pre id="widget-code">&lt;script src="http://localhost:3000/widget.js" data-theme="dark"&gt;&lt;/script&gt;</pre>
-          </div>
-
-          <h4 style="margin-top: 20px; font-size: 14px; color: #fff;">Ou via iFrame:</h4>
-          <div class="code-box" style="margin-top: 10px;">
-            <button class="copy-btn" onclick="copySnippet('iframe-code')">Copiar</button>
-            <pre id="iframe-code">&lt;iframe src="http://localhost:3000/embed" width="100%" height="220" frameborder="0"&gt;&lt;/iframe&gt;</pre>
-          </div>
+    <!-- Category Atlas Strip -->
+    <section class="atlas-band" id="categorias" aria-label="Categorias da API">
+      <div class="container">
+        <div class="atlas-header">
+          <h2 class="atlas-title">Acervo por categoria</h2>
+          <span class="atlas-hint">Clique para puxar um fato daquela área</span>
         </div>
-
-        <div class="panel">
-          <h3 class="panel-title">Prévia ao Vivo do Widget Embed</h3>
-          <div id="widget-preview-area" style="padding-top: 10px;">
-            <script src="/widget.js" data-container="#widget-preview-area" data-theme="dark"></script>
-          </div>
+        <div class="category-list" id="category-list" role="group" aria-label="Filtrar curiosidade por categoria">
+          <!-- Populated dynamically via /api/v1/categorias -->
         </div>
       </div>
     </section>
 
     <!-- Interactive Playground -->
     <section class="section" id="playground">
-      <h2 class="section-title">🧪 API Playground & Testador ao Vivo</h2>
-      <p class="section-subtitle">Escolha um endpoint e faça requisições em tempo real para visualizar a resposta JSON da API.</p>
-
-      <div class="playground-grid">
-        <div class="panel">
-          <h3 class="panel-title">Endpoints Disponíveis</h3>
-
-          <div class="endpoint-selector">
-            <div class="endpoint-option active" data-url="/api/v1/today">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/today</span>
-            </div>
-            <div class="endpoint-option" data-url="/api/v1/random">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/random</span>
-            </div>
-            <div class="endpoint-option" data-url="/api/v1/curiosities?limit=5">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/curiosities?limit=5</span>
-            </div>
-            <div class="endpoint-option" data-url="/api/v1/curiosities?q=pantanal">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/curiosities?q=pantanal</span>
-            </div>
-            <div class="endpoint-option" data-url="/api/v1/curiosities/1">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/curiosities/1</span>
-            </div>
-            <div class="endpoint-option" data-url="/api/v1/stats">
-              <span class="method">GET</span>
-              <span class="path">/api/v1/stats</span>
-            </div>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Playground ao vivo</h2>
+            <p class="section-desc">
+              Teste qualquer rota diretamente contra a API, edite parâmetros como <code style="font-family: var(--font-mono); font-size: 0.9em;">?q=soba</code> ou experimente <code style="font-family: var(--font-mono); font-size: 0.9em;">?format=text</code> pronto para WhatsApp e Telegram.
+            </p>
           </div>
-
-          <button class="btn" style="width: 100%; justify-content: center;" id="btn-execute">🚀 Executar Requisição</button>
         </div>
 
-        <div class="panel">
-          <h3 class="panel-title">
-            Resposta da API (HTTP 200 OK)
-            <span id="response-time" style="font-size: 12px; color: var(--primary); font-family: var(--font-mono);">0 ms</span>
-          </h3>
-          <div class="code-box">
-            <button class="copy-btn" onclick="copySnippet('json-output')">Copiar JSON</button>
-            <pre id="json-output">// Clique em "Executar Requisição" para ver os dados...</pre>
+        <div class="playground-layout">
+          <div class="endpoint-panel">
+            <div class="endpoint-list" id="endpoint-list" role="listbox" aria-label="Rotas disponíveis">
+              <button type="button" class="endpoint-btn active" data-url="/api/v1/today" role="option" aria-selected="true">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/today</span>
+                <span class="endpoint-tag">do dia</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/today?format=text" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/today?format=text</span>
+                <span class="endpoint-tag">bots</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/random" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/random</span>
+                <span class="endpoint-tag">aleatória</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities?q=pantanal&amp;limit=3" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/curiosities?q=pantanal&amp;limit=3</span>
+                <span class="endpoint-tag">busca</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities?categoria=fauna&amp;limit=3" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/curiosities?categoria=fauna&amp;limit=3</span>
+                <span class="endpoint-tag">filtro</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities/1" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/curiosities/1</span>
+                <span class="endpoint-tag">por id</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/categorias" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/categorias</span>
+                <span class="endpoint-tag">índice</span>
+              </button>
+              <button type="button" class="endpoint-btn" data-url="/api/v1/stats" role="option" aria-selected="false">
+                <span class="method-badge">GET</span>
+                <span class="endpoint-path">/api/v1/stats</span>
+                <span class="endpoint-tag">resumo</span>
+              </button>
+            </div>
+
+            <form class="custom-request" id="custom-request-form">
+              <label for="custom-path-input" class="sr-only">Caminho da requisição</label>
+              <input
+                type="text"
+                id="custom-path-input"
+                class="path-input"
+                value="/api/v1/today"
+                spellcheck="false"
+                autocomplete="off"
+              >
+              <button type="submit" class="btn btn-primary" id="btn-execute">Executar</button>
+            </form>
+          </div>
+
+          <div class="console" aria-live="polite">
+            <div class="console-bar">
+              <div class="console-meta">
+                <span class="http-status" id="http-status">200 OK</span>
+                <span class="latency" id="response-time">-- ms</span>
+                <span class="content-type" id="response-type">application/json</span>
+              </div>
+              <button type="button" class="copy-btn" id="btn-copy-response" data-copy-target="raw-response">
+                <span class="copy-icon" aria-hidden="true"></span>
+                <span class="copy-label">Copiar</span>
+              </button>
+            </div>
+            <div id="console-output" class="console-body">// Carregando resposta...</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Code Snippet Generator -->
-    <section class="section" id="docs">
-      <h2 class="section-title">💻 Gerador de Código de Integração</h2>
-      <p class="section-subtitle">Exemplos prontos para consumo na sua linguagem ou framework favorito.</p>
-
-      <div class="panel">
-        <div class="tabs">
-          <button class="tab-btn active" onclick="switchTab('js', this)">JavaScript (Fetch)</button>
-          <button class="tab-btn" onclick="switchTab('react', this)">React / Next.js</button>
-          <button class="tab-btn" onclick="switchTab('python', this)">Python</button>
-          <button class="tab-btn" onclick="switchTab('curl', this)">cURL</button>
+    <!-- Widget Studio -->
+    <section class="section" id="widget">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Widget em uma linha</h2>
+            <p class="section-desc">
+              Incorpore a Curiosidade do Dia em qualquer portal, blog ou newsletter com Shadow DOM isolado — sem conflito de CSS com a sua página.
+            </p>
+          </div>
+          <div class="segmented" id="widget-theme-toggle" role="tablist" aria-label="Tema do widget">
+            <div class="segmented-pill" id="widget-theme-pill" aria-hidden="true"></div>
+            <button type="button" class="seg-btn" role="tab" data-theme="light" aria-selected="true">Tema claro</button>
+            <button type="button" class="seg-btn" role="tab" data-theme="dark" aria-selected="false">Tema escuro</button>
+          </div>
         </div>
 
-        <div class="code-box">
-          <button class="copy-btn" onclick="copySnippet('code-snippet')">Copiar Código</button>
-          <pre id="code-snippet">// Selecione uma aba acima para ver o código de integração...</pre>
+        <div class="widget-layout">
+          <div class="widget-controls-panel">
+            <div class="snippet-group">
+              <span class="snippet-label">Via script (recomendado)</span>
+              <div class="code-block">
+                <div class="code-block-bar">
+                  <span>HTML · Shadow DOM</span>
+                  <button type="button" class="copy-btn" data-copy-id="widget-code">
+                    <span class="copy-icon" aria-hidden="true"></span>
+                    <span class="copy-label">Copiar</span>
+                  </button>
+                </div>
+                <pre id="widget-code">&lt;script src="https://capivara.meumsnews.com.br/widget.js" data-theme="light"&gt;&lt;/script&gt;</pre>
+              </div>
+            </div>
+
+            <div class="snippet-group">
+              <span class="snippet-label">Via iframe</span>
+              <div class="code-block">
+                <div class="code-block-bar">
+                  <span>HTML · Embed isolado</span>
+                  <button type="button" class="copy-btn" data-copy-id="iframe-code">
+                    <span class="copy-icon" aria-hidden="true"></span>
+                    <span class="copy-label">Copiar</span>
+                  </button>
+                </div>
+                <pre id="iframe-code">&lt;iframe src="https://capivara.meumsnews.com.br/embed?theme=light" width="100%" height="250" frameborder="0"&gt;&lt;/iframe&gt;</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="widget-stage" id="widget-stage" data-stage-theme="light">
+            <div id="widget-preview-area"></div>
+            <span class="widget-stage-caption" id="widget-stage-caption">Prévia ao vivo · data-theme="light"</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code Integration -->
+    <section class="section" id="docs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Pronta para integrar</h2>
+            <p class="section-desc">
+              Sem SDK, sem autenticação e com cache inteligente até a meia-noite no horário de Campo Grande.
+            </p>
+          </div>
+        </div>
+
+        <div class="docs-shell">
+          <div class="docs-toolbar">
+            <div class="tab-track" id="code-tabs" role="tablist" aria-label="Linguagem do exemplo">
+              <div class="tab-indicator" id="code-tab-indicator" aria-hidden="true"></div>
+              <button type="button" class="tab-btn" role="tab" data-lang="js" aria-selected="true">JavaScript</button>
+              <button type="button" class="tab-btn" role="tab" data-lang="react" aria-selected="false">React</button>
+              <button type="button" class="tab-btn" role="tab" data-lang="python" aria-selected="false">Python</button>
+              <button type="button" class="tab-btn" role="tab" data-lang="curl" aria-selected="false">cURL &amp; Bots</button>
+            </div>
+            <button type="button" class="copy-btn" id="btn-copy-snippet" data-copy-id="code-snippet">
+              <span class="copy-icon" aria-hidden="true"></span>
+              <span class="copy-label">Copiar</span>
+            </button>
+          </div>
+          <pre class="docs-code" id="code-snippet"></pre>
         </div>
       </div>
     </section>
@@ -182,140 +352,521 @@
   </main>
 
   <!-- Footer -->
-  <footer>
-    <div class="container">
-      cAPIvara MS • API aberta de curiosidades de Mato Grosso do Sul, com 347 fatos históricos e culturais.
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="footer-title">cAPIvara MS</span>
+        <p class="footer-note">
+          Projeto Open Source criado por <strong>Victor</strong> para disponibilizar a cultura, a fauna e a história de Mato Grosso do Sul em formato aberto.
+        </p>
+        <span class="footer-coords">20°26'S 54°38'W · Campo Grande, MS · Licença MIT</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">Repositório GitHub</a>
+        <a href="https://github.com/v1ktxrr/capivara-ms#como-contribuir" target="_blank" rel="noopener noreferrer">Contribuir</a>
+        <a href="/api/v1/today" target="_blank" rel="noopener noreferrer">/api/v1/today</a>
+        <a href="https://github.com/v1ktxrr/capivara-ms/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    // Live Demo Card Script
-    const demoCard = document.getElementById('demo-card');
-    const demoTitle = document.getElementById('demo-title');
-    const demoText = document.getElementById('demo-text');
-    const demoSource = document.getElementById('demo-source');
-    const demoId = document.getElementById('demo-id');
-    const demoBadge = document.getElementById('demo-badge');
+    (function () {
+      const ORIGIN = window.location.origin;
 
-    function loadDemo(url, isDaily = false) {
-      fetch(url)
-        .then(res => res.json())
-        .then(data => {
-          if (data.success && data.data) {
-            const item = data.data;
-            demoTitle.textContent = item.titulo;
-            demoText.textContent = item.curiosidade;
-            demoSource.textContent = item.fonte ? `Fonte: ${item.fonte}` : 'Tradição Popular';
-            demoId.textContent = `ID: #${item.id}`;
-            demoBadge.textContent = isDaily ? '🌿 Curiosidade do Dia' : '🎲 Curiosidade Aleatória';
+      // Minimal SVG icons (1.7px stroke, consistent geometry)
+      const ICON_COPY = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+      const ICON_CHECK = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+      const ICON_EXTERNAL = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>';
+
+      // Initialize copy icons
+      document.querySelectorAll('.copy-btn .copy-icon').forEach((el) => {
+        el.innerHTML = ICON_COPY;
+      });
+
+      // Base endpoint pill display
+      const baseEndpointText = document.getElementById('base-endpoint-text');
+      const displayHost = ORIGIN.replace(/^https?:\/\//, '');
+      baseEndpointText.textContent = `${displayHost}/api/v1/today`;
+
+      const copyBaseBtn = document.getElementById('btn-copy-base');
+      copyBaseBtn.addEventListener('click', () => {
+        copyToClipboard(`${ORIGIN}/api/v1/today`, () => {
+          const state = copyBaseBtn.querySelector('.pill-state');
+          copyBaseBtn.dataset.copied = 'true';
+          state.innerHTML = ICON_CHECK;
+          clearTimeout(copyBaseBtn._t);
+          copyBaseBtn._t = setTimeout(() => {
+            delete copyBaseBtn.dataset.copied;
+            state.innerHTML = ICON_COPY;
+          }, 1800);
+        });
+      });
+
+      function copyToClipboard(text, onSuccess) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
+        } else {
+          fallbackCopy(text, onSuccess);
+        }
+      }
+
+      function fallbackCopy(text, onSuccess) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); onSuccess(); } catch (_) {}
+        document.body.removeChild(ta);
+      }
+
+      function triggerCopyFeedback(btn) {
+        const icon = btn.querySelector('.copy-icon');
+        const label = btn.querySelector('.copy-label');
+        btn.dataset.copied = 'true';
+        if (icon) icon.innerHTML = ICON_CHECK;
+        if (label) label.textContent = 'Copiado';
+        clearTimeout(btn._t);
+        btn._t = setTimeout(() => {
+          delete btn.dataset.copied;
+          if (icon) icon.innerHTML = ICON_COPY;
+          if (label) label.textContent = 'Copiar';
+        }, 1800);
+      }
+
+      // =====================================================================
+      // 1. Live Curiosity Specimen (Hero)
+      // =====================================================================
+      const specimenBody = document.getElementById('specimen-body');
+      const specimenMode = document.getElementById('specimen-mode');
+      const specimenDate = document.getElementById('specimen-date');
+      const specimenId = document.getElementById('specimen-id');
+      const specimenCat = document.getElementById('specimen-cat');
+      const specimenTitle = document.getElementById('specimen-title');
+      const specimenText = document.getElementById('specimen-text');
+      const specimenSource = document.getElementById('specimen-source');
+      const datePicker = document.getElementById('specimen-date-picker');
+
+      let activeCategory = null;
+
+      function formatBrDate(isoDate) {
+        if (!isoDate) return 'Campo Grande, MS';
+        const parts = isoDate.split('-');
+        return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
+      }
+
+      function renderSpecimen(item, meta = {}, modeLabel = 'Curiosidade do dia') {
+        specimenBody.classList.add('is-swapping');
+
+        setTimeout(() => {
+          specimenMode.textContent = modeLabel;
+          specimenDate.textContent = meta.date ? formatBrDate(meta.date) : 'Acervo MS';
+          specimenId.textContent = `#${item.id}`;
+          specimenCat.textContent = item.categoria || 'geral';
+          specimenTitle.textContent = item.titulo;
+          specimenText.textContent = item.curiosidade;
+
+          specimenSource.innerHTML = '';
+          const prefix = document.createElement('span');
+          prefix.textContent = 'Fonte: ';
+          specimenSource.appendChild(prefix);
+
+          if (item.fonte_url) {
+            const link = document.createElement('a');
+            link.href = item.fonte_url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = item.fonte || 'Referência oficial';
+            link.insertAdjacentHTML('beforeend', ` ${ICON_EXTERNAL}`);
+            specimenSource.appendChild(link);
+          } else {
+            const txt = document.createElement('span');
+            txt.textContent = item.fonte || 'Tradição Popular de MS';
+            specimenSource.appendChild(txt);
+          }
+
+          if (meta.date && !datePicker.value) {
+            datePicker.value = meta.date;
+          }
+
+          requestAnimationFrame(() => {
+            specimenBody.classList.remove('is-swapping');
+          });
+        }, 120);
+      }
+
+      function fetchSpecimen(url, modeLabel) {
+        fetch(url)
+          .then((res) => res.json())
+          .then((payload) => {
+            if (payload.success && payload.data) {
+              const item = Array.isArray(payload.data)
+                ? payload.data[Math.floor(Math.random() * payload.data.length)]
+                : payload.data;
+              if (item) renderSpecimen(item, payload.meta || {}, modeLabel);
+            }
+          })
+          .catch(() => {
+            specimenTitle.textContent = 'Não foi possível consultar a API';
+            specimenText.textContent = 'Verifique se o servidor local está ativo e tente novamente.';
+          });
+      }
+
+      function clearCategorySelection() {
+        activeCategory = null;
+        document.querySelectorAll('.cat-chip').forEach((c) => c.classList.remove('active'));
+      }
+
+      document.getElementById('btn-today').addEventListener('click', () => {
+        clearCategorySelection();
+        fetchSpecimen('/api/v1/today', 'Curiosidade do dia');
+      });
+
+      document.getElementById('btn-random').addEventListener('click', () => {
+        if (activeCategory) {
+          fetchSpecimen(`/api/v1/curiosities?categoria=${encodeURIComponent(activeCategory)}&limit=100`, `Aleatória · ${activeCategory}`);
+        } else {
+          fetchSpecimen('/api/v1/random', 'Curiosidade aleatória');
+        }
+      });
+
+      datePicker.addEventListener('change', () => {
+        if (!datePicker.value) return;
+        clearCategorySelection();
+        fetchSpecimen(`/api/v1/today?date=${datePicker.value}`, `Curiosidade de ${formatBrDate(datePicker.value)}`);
+      });
+
+      fetchSpecimen('/api/v1/today', 'Curiosidade do dia');
+
+      // =====================================================================
+      // 2. Stats & Categories Atlas
+      // =====================================================================
+      fetch('/api/v1/stats')
+        .then((r) => r.json())
+        .then((d) => {
+          if (d.success && d.data && typeof d.data.total === 'number') {
+            document.getElementById('stat-total').textContent = d.data.total;
+          }
+        })
+        .catch(() => {});
+
+      const categoryListEl = document.getElementById('category-list');
+      fetch('/api/v1/categorias')
+        .then((r) => r.json())
+        .then((d) => {
+          if (!d.success || !Array.isArray(d.data)) return;
+          document.getElementById('stat-cats').textContent = d.data.length;
+          categoryListEl.innerHTML = '';
+
+          d.data.forEach((cat) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'cat-chip';
+            btn.dataset.slug = cat.slug;
+            btn.innerHTML = `<span>${cat.slug}</span><span class="cat-count">${cat.total}</span>`;
+            btn.addEventListener('click', () => {
+              const wasActive = btn.classList.contains('active');
+              clearCategorySelection();
+              if (wasActive) {
+                fetchSpecimen('/api/v1/today', 'Curiosidade do dia');
+              } else {
+                activeCategory = cat.slug;
+                btn.classList.add('active');
+                fetchSpecimen(`/api/v1/curiosities?categoria=${encodeURIComponent(cat.slug)}&limit=100`, `Categoria · ${cat.slug}`);
+              }
+            });
+            categoryListEl.appendChild(btn);
+          });
+        })
+        .catch(() => {});
+
+      // =====================================================================
+      // 3. Interactive Playground with Syntax Highlight & Bot Preview
+      // =====================================================================
+      const endpointBtns = document.querySelectorAll('.endpoint-btn');
+      const customPathInput = document.getElementById('custom-path-input');
+      const customForm = document.getElementById('custom-request-form');
+      const consoleOutput = document.getElementById('console-output');
+      const httpStatusEl = document.getElementById('http-status');
+      const responseTimeEl = document.getElementById('response-time');
+      const responseTypeEl = document.getElementById('response-type');
+      const copyResponseBtn = document.getElementById('btn-copy-response');
+
+      let lastRawResponse = '';
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+      }
+
+      function highlightJson(obj) {
+        const raw = JSON.stringify(obj, null, 2);
+        return escapeHtml(raw).replace(
+          /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,
+          (match) => {
+            if (/^"/.test(match)) {
+              if (/:$/.test(match)) {
+                return `<span class="syn-key">${match.slice(0, -1)}</span><span class="syn-punct">:</span>`;
+              }
+              return `<span class="syn-string">${match}</span>`;
+            }
+            if (/true|false|null/.test(match)) {
+              return `<span class="syn-bool">${match}</span>`;
+            }
+            return `<span class="syn-number">${match}</span>`;
+          }
+        );
+      }
+
+      function renderChatPreview(plainText) {
+        const lines = plainText.split('\n');
+        const titleLine = (lines[0] || '').replace(/^\*|\*$/g, '');
+        const bodyLines = [];
+        const metaLines = [];
+        lines.slice(1).forEach((line) => {
+          const trimmed = line.trim();
+          if (!trimmed) return;
+          if (trimmed.startsWith('📍') || trimmed.startsWith('🔗')) {
+            metaLines.push(trimmed);
+          } else {
+            bodyLines.push(trimmed);
           }
         });
-    }
 
-    document.getElementById('btn-today').addEventListener('click', () => loadDemo('/api/v1/today', true));
-    document.getElementById('btn-random').addEventListener('click', () => loadDemo('/api/v1/random', false));
+        consoleOutput.className = 'chat-preview-wrap';
+        consoleOutput.innerHTML = `
+          <span class="chat-preview-label">text/plain · prévia de mensagem (WhatsApp / Telegram)</span>
+          <div class="chat-bubble">
+            <strong>${escapeHtml(titleLine)}</strong>
+            ${bodyLines.map((l) => `<p>${escapeHtml(l)}</p>`).join('')}
+            ${metaLines.length ? `<span class="chat-meta">${metaLines.map(escapeHtml).join('<br>')}</span>` : ''}
+          </div>
+          <pre style="margin-top:8px; padding-top:12px; border-top:1px solid rgba(237,234,224,0.1); font-family:var(--font-mono); font-size:12px; color:var(--ink-on-dark-muted); white-space:pre-wrap;">${escapeHtml(plainText)}</pre>
+        `;
+      }
 
-    // Initial load
-    loadDemo('/api/v1/today', true);
+      function executePlayground(rawPath) {
+        const path = rawPath.startsWith('/') ? rawPath : `/${rawPath}`;
+        customPathInput.value = path;
+        const start = performance.now();
 
-    // Endpoint Selector & Playground
-    let selectedUrl = '/api/v1/today';
-    const endpointOptions = document.querySelectorAll('.endpoint-option');
+        fetch(path)
+          .then(async (res) => {
+            const elapsed = Math.max(1, Math.round(performance.now() - start));
+            const ct = (res.headers.get('content-type') || 'application/json').split(';')[0];
+            httpStatusEl.textContent = `${res.status} ${res.statusText || (res.ok ? 'OK' : 'ERR')}`;
+            httpStatusEl.dataset.error = res.ok ? 'false' : 'true';
+            responseTimeEl.textContent = `${elapsed} ms`;
+            responseTypeEl.textContent = ct;
 
-    endpointOptions.forEach(opt => {
-      opt.addEventListener('click', () => {
-        endpointOptions.forEach(o => o.classList.remove('active'));
-        opt.classList.add('active');
-        selectedUrl = opt.getAttribute('data-url');
-        executeApiCall();
-      });
-    });
+            const text = await res.text();
+            lastRawResponse = text;
 
-    function executeApiCall() {
-      const startTime = performance.now();
-      fetch(selectedUrl)
-        .then(res => res.json())
-        .then(data => {
-          const endTime = performance.now();
-          document.getElementById('response-time').textContent = `${Math.round(endTime - startTime)} ms`;
-          document.getElementById('json-output').textContent = JSON.stringify(data, null, 2);
+            if (ct.includes('text/plain')) {
+              renderChatPreview(text);
+            } else {
+              consoleOutput.className = 'console-body';
+              try {
+                consoleOutput.innerHTML = highlightJson(JSON.parse(text));
+              } catch (_) {
+                consoleOutput.textContent = text;
+              }
+            }
+          })
+          .catch((err) => {
+            httpStatusEl.textContent = 'ERR';
+            httpStatusEl.dataset.error = 'true';
+            responseTimeEl.textContent = '-- ms';
+            consoleOutput.className = 'console-body';
+            consoleOutput.textContent = `// Erro ao conectar: ${err.message}`;
+          });
+      }
+
+      endpointBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          endpointBtns.forEach((b) => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          executePlayground(btn.dataset.url);
         });
-    }
+      });
 
-    document.getElementById('btn-execute').addEventListener('click', executeApiCall);
-    executeApiCall();
+      customForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        executePlayground(customPathInput.value.trim() || '/api/v1/today');
+      });
 
-    // Code Generator Snippets
-    const snippets = {
-      js: `// Buscar a Curiosidade do Dia em JavaScript
-fetch('http://localhost:3000/api/v1/today')
-  .then(response => response.json())
-  .then(result => {
-    console.log("Título:", result.data.titulo);
-    console.log("Curiosidade:", result.data.curiosidade);
-    console.log("Fonte:", result.data.fonte);
-  });`,
-      react: `import { useEffect, useState } from 'react';
+      copyResponseBtn.addEventListener('click', () => {
+        if (!lastRawResponse) return;
+        copyToClipboard(lastRawResponse, () => triggerCopyFeedback(copyResponseBtn));
+      });
+
+      executePlayground('/api/v1/today');
+
+      // =====================================================================
+      // 4. Widget Studio (Live Light/Dark Theme Switcher)
+      // =====================================================================
+      const widgetToggle = document.getElementById('widget-theme-toggle');
+      const widgetPill = document.getElementById('widget-theme-pill');
+      const widgetBtns = widgetToggle.querySelectorAll('.seg-btn');
+      const widgetStage = document.getElementById('widget-stage');
+      const widgetCaption = document.getElementById('widget-stage-caption');
+      const widgetPreviewArea = document.getElementById('widget-preview-area');
+      const widgetCodeEl = document.getElementById('widget-code');
+      const iframeCodeEl = document.getElementById('iframe-code');
+
+      function positionPill(container, pill, activeBtn) {
+        if (!activeBtn) return;
+        const offset = activeBtn.offsetLeft - 3;
+        pill.style.width = `${activeBtn.offsetWidth}px`;
+        pill.style.transform = `translateX(${offset}px)`;
+      }
+
+      function mountWidgetPreview(theme) {
+        widgetStage.dataset.stageTheme = theme;
+        widgetCaption.textContent = `Prévia ao vivo · data-theme="${theme}"`;
+        widgetCodeEl.textContent = `<script src="${ORIGIN}/widget.js" data-theme="${theme}"><\/script>`;
+        iframeCodeEl.textContent = `<iframe src="${ORIGIN}/embed?theme=${theme}" width="100%" height="250" frameborder="0"></iframe>`;
+
+        // Recreate mount host cleanly so Shadow DOM re-renders with new theme
+        widgetPreviewArea.innerHTML = '';
+        const mount = document.createElement('div');
+        mount.id = 'widget-live-mount';
+        mount.style.width = '100%';
+        mount.style.maxWidth = '480px';
+        widgetPreviewArea.appendChild(mount);
+
+        const s = document.createElement('script');
+        s.src = `/widget.js?t=${Date.now()}`;
+        s.setAttribute('data-container', '#widget-live-mount');
+        s.setAttribute('data-theme', theme);
+        widgetPreviewArea.appendChild(s);
+      }
+
+      widgetBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          widgetBtns.forEach((b) => b.setAttribute('aria-selected', 'false'));
+          btn.setAttribute('aria-selected', 'true');
+          positionPill(widgetToggle, widgetPill, btn);
+          mountWidgetPreview(btn.dataset.theme);
+        });
+      });
+
+      // =====================================================================
+      // 5. Integration Code Snippets with Sliding Indicator
+      // =====================================================================
+      const snippets = {
+        js: `// Buscar a Curiosidade do Dia (sem chave, CORS liberado)
+const res = await fetch('${ORIGIN}/api/v1/today');
+const { data, meta } = await res.json();
+
+console.log(meta.date, data.categoria);
+console.log(data.titulo);
+console.log(data.curiosidade);`,
+
+        react: `import { useEffect, useState } from 'react';
 
 export function CuriosidadeMS() {
-  const [curiosidade, setCuriosidade] = useState(null);
+  const [item, setItem] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:3000/api/v1/today')
-      .then(res => res.json())
-      .then(data => setCuriosidade(data.data));
+    fetch('${ORIGIN}/api/v1/today')
+      .then((res) => res.json())
+      .then((payload) => setItem(payload.data));
   }, []);
 
-  if (!curiosidade) return <div>Carregando...</div>;
+  if (!item) return null;
 
   return (
-    <div className="card-curiosidade">
-      <h3>🌿 {curiosidade.titulo}</h3>
-      <p>{curiosidade.curiosidade}</p>
-      <small>Fonte: {curiosidade.fonte}</small>
-    </div>
+    <article>
+      <span>{item.categoria}</span>
+      <h3>{item.titulo}</h3>
+      <p>{item.curiosidade}</p>
+      <small>Fonte: {item.fonte}</small>
+    </article>
   );
 }`,
-      python: `import requests
 
-# Obter a curiosidade do dia em Mato Grosso do Sul
-response = requests.get('http://localhost:3000/api/v1/today')
-data = response.json()
+        python: `import requests
 
-if data['success']:
-    item = data['data']
-    print(f"Título: {item['titulo']}")
-    print(f"Fato: {item['curiosidade']}")
-    print(f"Fonte: {item['fonte']}")`,
-      curl: `# Curiosidade do Dia
-curl -X GET "http://localhost:3000/api/v1/today"
+res = requests.get('${ORIGIN}/api/v1/today', timeout=10)
+res.raise_for_status()
+item = res.json()['data']
 
-# Curiosidade Aleatória
-curl -X GET "http://localhost:3000/api/v1/random"
+print(f"[{item['categoria']}] {item['titulo']}")
+print(item['curiosidade'])
+print(f"Fonte: {item['fonte']}")`,
 
-# Buscar curiosidades contendo "Pantanal"
-curl -X GET "http://localhost:3000/api/v1/curiosities?q=pantanal"`
-    };
+        curl: `# Curiosidade do dia (JSON)
+curl "${ORIGIN}/api/v1/today"
 
-    // Os exemplos apontam para onde a página está publicada (localhost no desenvolvimento)
-    const comOrigem = (texto) => texto.replaceAll('http://localhost:3000', location.origin);
-    ['widget-code', 'iframe-code'].forEach(id => {
-      const el = document.getElementById(id);
-      el.textContent = comOrigem(el.textContent);
-    });
+# Mensagem pronta para WhatsApp / Telegram (text/plain)
+curl "${ORIGIN}/api/v1/today?format=text"
 
-    function switchTab(lang, botao) {
-      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-      (botao || document.querySelector('.tab-btn'))?.classList.add('active');
-      document.getElementById('code-snippet').textContent = comOrigem(snippets[lang]);
-    }
-    switchTab('js');
+# Filtrar por categoria e termo sem acento
+curl "${ORIGIN}/api/v1/curiosities?categoria=gastronomia&q=soba"`
+      };
 
-    function copySnippet(id) {
-      const text = document.getElementById(id).textContent;
-      navigator.clipboard.writeText(text);
-      alert('Código copiado para a área de transferência!');
-    }
+      const tabTrack = document.getElementById('code-tabs');
+      const tabIndicator = document.getElementById('code-tab-indicator');
+      const tabBtns = tabTrack.querySelectorAll('.tab-btn');
+      const codeSnippetEl = document.getElementById('code-snippet');
+
+      function positionTabIndicator(activeBtn) {
+        if (!activeBtn) return;
+        tabIndicator.style.width = `${activeBtn.offsetWidth}px`;
+        tabIndicator.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
+      }
+
+      function selectSnippetTab(btn) {
+        tabBtns.forEach((b) => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        positionTabIndicator(btn);
+        codeSnippetEl.textContent = snippets[btn.dataset.lang] || '';
+      }
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => selectSnippetTab(btn));
+      });
+
+      // Generic copy buttons (data-copy-id)
+      document.querySelectorAll('.copy-btn[data-copy-id]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.copyId);
+          if (!target) return;
+          copyToClipboard(target.textContent, () => triggerCopyFeedback(btn));
+        });
+      });
+
+      // Initialize layout-dependent indicators after fonts/layout settle
+      function initIndicators() {
+        const activeWidgetBtn = widgetToggle.querySelector('.seg-btn[aria-selected="true"]');
+        const activeTabBtn = tabTrack.querySelector('.tab-btn[aria-selected="true"]');
+        positionPill(widgetToggle, widgetPill, activeWidgetBtn);
+        selectSnippetTab(activeTabBtn);
+      }
+
+      initIndicators();
+      mountWidgetPreview('light');
+      window.addEventListener('resize', () => {
+        positionPill(widgetToggle, widgetPill, widgetToggle.querySelector('.seg-btn[aria-selected="true"]'));
+        positionTabIndicator(tabTrack.querySelector('.tab-btn[aria-selected="true"]'));
+      });
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => {
+          positionPill(widgetToggle, widgetPill, widgetToggle.querySelector('.seg-btn[aria-selected="true"]'));
+          positionTabIndicator(tabTrack.querySelector('.tab-btn[aria-selected="true"]'));
+        });
+      }
+    })();
   </script>
 </body>
 </html>
