@@ -3336,5 +3336,85 @@
     "fonte": "SEMADESC - Governo de MS",
     "fonte_url": "https://www.semadesc.ms.gov.br/com-investimentos-estruturantes-e-rota-bioceanica-ms-avanca-como-hub-logistico-global/",
     "categoria": "economia"
+  },
+  {
+    "id": 588,
+    "titulo": "Rio Brilhante já se chamou Entre Rios e Caiuás",
+    "curiosidade": "Antes de adotar o nome inspirado no rio local em 1948, Rio Brilhante passou por duas denominações oficiais. Fundada na região entre os rios Vacaria e Brilhante, chamou-se Entre Rios e, em 1943, foi rebatizada para Caiuás.",
+    "fonte": "Prefeitura de Rio Brilhante",
+    "fonte_url": "https://riobrilhante.ms.gov.br/historico-do-municipio/",
+    "categoria": "historia"
+  },
+  {
+    "id": 589,
+    "titulo": "Naviraí virou o eixo do 'Corredor do Mercosul' em MS",
+    "curiosidade": "Cortada pela BR-163 e ligada às rodovias BR-487 e MS-141, Naviraí é reconhecida como o 'Corredor do Mercosul', interligando o Norte ao Sul do Brasil e aos países vizinhos. As rodovias a posicionam como porta de entrada para São Paulo e Paraná, perto da fronteira paraguaia.",
+    "fonte": "Prefeitura de Naviraí",
+    "fonte_url": "https://navirai.ms.gov.br/municipio/economia/",
+    "categoria": "economia"
+  },
+  {
+    "id": 590,
+    "titulo": "Frigoríficos de MS cresceram 1.157% nas exportações",
+    "curiosidade": "A indústria frigorífica sul-mato-grossense reúne 136 empresas, emprega mais de 40 mil pessoas e responde por 16% do PIB industrial do estado. Entre 2006 e 2025, suas exportações saltaram de US$ 196,1 milhões para US$ 2,47 bilhões.",
+    "fonte": "FIEMS",
+    "fonte_url": "https://ms49anos.fiems.com.br/2026/10/13/frigorificos-tradicional-e-eficiente/",
+    "categoria": "economia"
+  },
+  {
+    "id": 591,
+    "titulo": "Vale da Celulose em MS já emprega 20 mil trabalhadores",
+    "curiosidade": "Inspirado no Vale do Silício americano, o leste de Mato Grosso do Sul ganhou o apelido de Vale da Celulose. O setor já soma 30 empresas e 20 mil trabalhadores formais entre fábricas e florestas, respondendo por 13,9% do PIB industrial.",
+    "fonte": "FIEMS",
+    "fonte_url": "https://ms49anos.fiems.com.br/2026/10/13/industria-da-celulose/",
+    "categoria": "economia"
+  },
+  {
+    "id": 592,
+    "titulo": "Manganês do Maciço do Urucum é conhecido desde 1870",
+    "curiosidade": "Situado na zona rural de Corumbá, com 1.065 metros de altitude, o Maciço do Urucum tem depósitos de manganês conhecidos desde 1870, confirmados só em 1909 pelo geólogo Miguel Arrojado Ribeiro Lisboa. Hoje são explorados por mineradoras para exportação, sobretudo à China e à Argentina.",
+    "fonte": "Wikipédia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Maci%C3%A7o_do_Urucum",
+    "categoria": "economia"
+  },
+  {
+    "id": 593,
+    "titulo": "Minério de Corumbá ganhou escala industrial nos anos 1970",
+    "curiosidade": "As primeiras jazidas de Corumbá remontam ao final do século XIX, mas a extração de minério de ferro e manganês no Maciço do Urucum só ganhou escala a partir dos anos 1970. O minério, de alto teor de ferro e poucas impurezas, põe o estado na corrida mundial por aço de melhor qualidade.",
+    "fonte": "FIEMS",
+    "fonte_url": "https://ms49anos.fiems.com.br/2026/10/13/industria-mineracao/",
+    "categoria": "economia"
+  },
+  {
+    "id": 594,
+    "titulo": "Comboios de 290 metros testados no Rio Paraguai em MS",
+    "curiosidade": "Em agosto de 2026, a Capitania Fluvial do Pantanal autorizou em caráter experimental a navegação de comboios fluviais de até 290 metros de comprimento e 65 metros de largura entre Porto Esperança, em Corumbá, e Porto Murtinho.",
+    "fonte": "Diário Corumbaense",
+    "fonte_url": "https://www.diarionline.com.br/index.php?s=noticia&id=158644",
+    "categoria": "economia"
+  },
+  {
+    "id": 595,
+    "titulo": "Marinha inicia balizamento em trecho paraguaio da hidrovia",
+    "curiosidade": "Pela primeira vez, a Marinha do Brasil iniciou uma operação bilateral de balizamento em trecho exclusivamente paraguaio da Hidrovia Paraguai-Paraná. O acordo bilateral já resultou na entrega de 34 cartas náuticas.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/base-da-marinha-em-ladario-implanta-balizamento-em-trecho-paraguaio-da-hidrovia",
+    "categoria": "economia"
+  },
+  {
+    "id": 596,
+    "titulo": "Porto Murtinho atrai dois terminais e R$ 80 mi da Hidronave",
+    "curiosidade": "Com a Ponte Bioceânica avançando para a reta final, Porto Murtinho passou a atrair dois novos terminais portuários no Rio Paraguai. A Hidronave investiu cerca de R$ 80 milhões para recuperar o antigo porto estadual leiloado em 2025.",
+    "fonte": "Naviraí Notícias",
+    "fonte_url": "https://www.navirainoticias.com.br/noticia/16588/porto-murtinho-atrai-2-portos-e-mira-virar-centro-logistico",
+    "categoria": "economia"
+  },
+  {
+    "id": 597,
+    "titulo": "Living Lab MS nasceu com 42 instituições parceiras",
+    "curiosidade": "Inaugurado em 3 de junho de 2016, o Living Lab MS é um projeto colaborativo iniciado pelo Sebrae MS em parceria com 42 instituições públicas e privadas. Reúne a comunidade em torno de ideias, com mentorias que promovem conexões e aceleram negócios.",
+    "fonte": "Living Lab MS",
+    "fonte_url": "https://www.livinglabms.com.br/livinglabms?lang=en",
+    "categoria": "economia"
   }
 ]
