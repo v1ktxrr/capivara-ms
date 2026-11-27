@@ -8,7 +8,11 @@ workers_dev = true
 
 # Domínio próprio (o domínio precisa estar na mesma conta do Cloudflare do login).
 # Fica antes de [assets]: no TOML, o que vem depois de uma [seção] pertence a ela.
-routes = [{ pattern = "api.meumsnews.com.br", custom_domain = true }]
+# capivara. é o endereço oficial; api. continua como apelido (o site e páginas em cache ainda chamam).
+routes = [
+  { pattern = "capivara.meumsnews.com.br", custom_domain = true },
+  { pattern = "api.meumsnews.com.br", custom_domain = true },
+]
 
 # Landing, widget e embed vêm de public/; o que não for arquivo cai na API (src/worker.js)
 [assets]

@@ -4,8 +4,8 @@ API pública e aberta (REST/JSON) com 347 curiosidades sobre Mato Grosso do Sul:
 item aleatório e um widget para embutir em sites. JavaScript puro, sem dependências: roda no Node e no
 Cloudflare Workers com o mesmo código ([`src/app.js`](src/app.js)).
 
-**No ar em https://api.meumsnews.com.br**, por exemplo
-[`/api/v1/today`](https://api.meumsnews.com.br/api/v1/today). Grátis, sem chave e com CORS liberado.
+**No ar em https://capivara.meumsnews.com.br**, por exemplo
+[`/api/v1/today`](https://capivara.meumsnews.com.br/api/v1/today). Grátis, sem chave e com CORS liberado.
 
 ```bash
 npm start      # sobe em http://localhost:3000 (ou na porta de PORT)
