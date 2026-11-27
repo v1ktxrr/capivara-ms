@@ -247,10 +247,10 @@ servir a versão antiga por até 1 hora.
 
 ## Widget
 
-Cole no site, trocando o endereço pelo domínio onde a API está publicada:
+Cole no site:
 
 ```html
-<script src="https://SEU-DOMINIO/widget.js" data-theme="dark"></script>
+<script src="https://capivara.meumsnews.com.br/widget.js" data-theme="dark"></script>
 ```
 
 | Atributo | Descrição |
@@ -258,8 +258,15 @@ Cole no site, trocando o endereço pelo domínio onde a API está publicada:
 | `data-theme` | `dark` (padrão) ou `light`. |
 | `data-container` | Seletor CSS de onde o card vai aparecer. Sem ele, o card aparece logo depois do `<script>`. |
 
-O widget mostra a Curiosidade do Dia e tem um botão para trocar por uma aleatória. Há também a
-página `/embed`, para usar num `<iframe>`.
+O widget mostra a Curiosidade do Dia como uma placa pequena, no mesmo estilo da landing (título em
+Archivo, texto em Newsreader, a rota consultada no rodapé), e tem o botão "Sortear outra". Fica isolado
+em Shadow DOM, então o CSS do seu site não mexe nele, e esconde a rota quando sobra menos de 340 px.
+
+Para usar num `<iframe>`, a página `/embed` é o mesmo widget:
+
+```html
+<iframe src="https://capivara.meumsnews.com.br/embed?theme=light" width="100%" height="380" frameborder="0"></iframe>
+```
 
 ## Dados
 

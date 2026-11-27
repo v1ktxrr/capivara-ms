@@ -1,278 +1,121 @@
 (function () {
   const currentScript =
     document.currentScript ||
-    Array.from(document.querySelectorAll('script[src*="widget.js"]')).pop() ||
-    Array.from(document.querySelectorAll('script')).pop();
+    Array.from(document.querySelectorAll('script[src*="widget.js"]')).pop();
 
-  const apiBase = currentScript && currentScript.src
-    ? new URL(currentScript.src).origin
-    : window.location.origin;
-
+  const apiBase = currentScript && currentScript.src ? new URL(currentScript.src).origin : location.origin;
   const containerSelector = currentScript?.getAttribute('data-container');
   const theme = currentScript?.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
 
-  function initWidget() {
-    let container = containerSelector ? document.querySelector(containerSelector) : null;
+  // @font-face não funciona dentro do Shadow DOM: a folha de fontes vai uma vez para o <head> da página
+  const FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Newsreader:opsz,wght@6..72,400&family=Spline+Sans+Mono:wght@400;500&display=swap';
+  if (!document.querySelector(`link[href="${FONTS}"]`)) {
+    document.head.appendChild(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: FONTS }));
+  }
 
-    if (!container) {
-      container = document.createElement('div');
-      container.id = 'capivara-ms-widget';
-      if (currentScript && currentScript.parentNode) {
-        currentScript.parentNode.insertBefore(container, currentScript.nextSibling);
-      } else {
-        document.body.appendChild(container);
-      }
+  const P = theme === 'light'
+    ? { bg: '#f6f3ea', line: 'rgb(18 28 21 / 0.13)', ink: '#121c15', ink2: '#46544a', ink3: '#5f6c63', accent: '#1c5331', catBg: 'rgb(232 169 58 / 0.2)', catInk: '#6e4609', btnBg: '#1c5331', btnInk: '#ffffff', btnHover: '#236a3e', mark: '#1c5331', shadow: '0 1px 2px rgb(18 28 21 / 0.05), 0 16px 36px -14px rgb(18 28 21 / 0.16)' }
+    : { bg: '#111d16', line: 'rgb(237 234 223 / 0.12)', ink: '#edeadf', ink2: '#a9b5ab', ink3: '#8a998e', accent: '#9fd3ad', catBg: 'rgb(232 169 58 / 0.14)', catInk: '#e8a93a', btnBg: '#e8a93a', btnInk: '#0b1510', btnHover: '#f0b952', mark: '#edeadf', shadow: '0 1px 2px rgb(0 0 0 / 0.25), 0 20px 44px -18px rgb(0 0 0 / 0.6)' };
+
+  const css = `
+    :host { display: block; container-type: inline-size; -webkit-font-smoothing: antialiased; }
+    * { box-sizing: border-box; margin: 0; }
+    .card {
+      max-width: 520px; background: ${P.bg}; color: ${P.ink};
+      border: 1px solid ${P.line}; border-radius: 14px; box-shadow: ${P.shadow}; overflow: hidden;
+      font: 400 14px/1.5 "Archivo", system-ui, sans-serif;
     }
+    .top { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid ${P.line}; }
+    .mark { width: 20px; height: 20px; flex-shrink: 0; color: ${P.mark}; }
+    .mode { font-weight: 700; font-size: 13.5px; }
+    .date { font: 400 12px/1 "Spline Sans Mono", ui-monospace, monospace; color: ${P.ink3}; font-variant-numeric: tabular-nums; }
+    .cat { margin-left: auto; padding: 3px 9px; border-radius: 999px; background: ${P.catBg}; color: ${P.catInk}; font: 500 11.5px/1.4 "Spline Sans Mono", ui-monospace, monospace; }
+    .body { padding: 18px 18px 16px; transition: opacity 180ms ease, filter 180ms ease, transform 180ms cubic-bezier(0.23, 1, 0.32, 1); }
+    .body.swapping { opacity: 0; filter: blur(4px); transform: translateY(2px); }
+    .title { font: 700 20px/1.2 "Archivo", system-ui, sans-serif; letter-spacing: -0.02em; text-wrap: balance; }
+    .text { margin-top: 10px; font: 400 16.5px/1.6 "Newsreader", Georgia, serif; color: ${P.ink}; text-wrap: pretty; }
+    .src { margin-top: 12px; font-size: 12.5px; color: ${P.ink2}; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .src a { color: inherit; text-decoration-color: ${P.line}; text-underline-offset: 3px; }
+    .src a:hover { color: ${P.ink}; text-decoration-color: currentColor; }
+    .foot { display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; border-top: 1px dashed ${P.line}; }
+    .route { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 11.5px/1.4 "Spline Sans Mono", ui-monospace, monospace; color: ${P.ink3}; text-decoration: none; }
+    .route b { font-weight: 500; color: ${P.accent}; }
+    .route:hover { color: ${P.ink}; }
+    .btn {
+      margin-left: auto; flex-shrink: 0; min-height: 36px; padding: 0 14px; border: 0; border-radius: 999px; cursor: pointer;
+      background: ${P.btnBg}; color: ${P.btnInk}; font: 700 13px/1 "Archivo", system-ui, sans-serif;
+      transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 160ms ease;
+    }
+    .btn:hover { background: ${P.btnHover}; }
+    .btn:active { transform: scale(0.97); }
+    .btn:focus-visible, a:focus-visible { outline: 2px solid ${P.accent}; outline-offset: 2px; }
+    @container (max-width: 340px) { .route { display: none; } .date { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .body, .btn { transition: none; } .body.swapping { filter: none; transform: none; } }
+  `;
 
-    const shadow = container.shadowRoot || (container.attachShadow ? container.attachShadow({ mode: 'open' }) : container);
-
-    const isLight = theme === 'light';
-    const palette = isLight
-      ? {
-          bg: '#ffffff',
-          barBg: '#f6f4ee',
-          border: 'rgba(16, 27, 20, 0.12)',
-          borderStrong: 'rgba(16, 27, 20, 0.24)',
-          ink: '#101b14',
-          inkMuted: '#46584c',
-          inkSubtle: '#64756a',
-          accent: '#1c5331',
-          accentSoft: 'rgba(28, 83, 49, 0.09)',
-          ochre: '#a86f14',
-          ochreSoft: 'rgba(168, 111, 20, 0.11)',
-          btnHover: '#eeeae0',
-          shadow: '0 1px 2px rgba(16, 27, 20, 0.04), 0 12px 28px -8px rgba(16, 27, 20, 0.09)'
-        }
-      : {
-          bg: '#111914',
-          barBg: '#17221b',
-          border: 'rgba(237, 234, 224, 0.12)',
-          borderStrong: 'rgba(237, 234, 224, 0.25)',
-          ink: '#f1eee4',
-          inkMuted: '#b7c6bc',
-          inkSubtle: '#829589',
-          accent: '#8cc99e',
-          accentSoft: 'rgba(140, 201, 158, 0.12)',
-          ochre: '#e7c27d',
-          ochreSoft: 'rgba(231, 194, 125, 0.12)',
-          btnHover: 'rgba(237, 234, 224, 0.09)',
-          shadow: '0 1px 2px rgba(0, 0, 0, 0.2), 0 14px 32px -10px rgba(0, 0, 0, 0.45)'
-        };
-
-    const styles = `
-      :host {
-        display: block;
-        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        -webkit-font-smoothing: antialiased;
-      }
-      * { box-sizing: border-box; }
-      .card {
-        background: ${palette.bg};
-        color: ${palette.ink};
-        border: 1px solid ${palette.border};
-        border-radius: 14px;
-        box-shadow: ${palette.shadow};
-        max-width: 480px;
-        width: 100%;
-        overflow: hidden;
-      }
-      .bar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        padding: 11px 18px;
-        background: ${palette.barBg};
-        border-bottom: 1px solid ${palette.border};
-        font-size: 12px;
-      }
-      .status {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        font-weight: 600;
-        color: ${palette.ink};
-      }
-      .capy-mark {
-        width: 17px;
-        height: 17px;
-        color: ${isLight ? '#1c5331' : '#f1eee4'};
-        flex-shrink: 0;
-      }
-      .cat {
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-        font-size: 11px;
-        font-weight: 500;
-        color: ${palette.ochre};
-        background: ${palette.ochreSoft};
-        padding: 2px 8px;
-        border-radius: 999px;
-      }
-      .body {
-        padding: 20px 18px 18px;
-        transition: opacity 180ms cubic-bezier(0.23, 1, 0.32, 1), filter 180ms cubic-bezier(0.23, 1, 0.32, 1);
-      }
-      .body.swapping {
-        opacity: 0.35;
-        filter: blur(2px);
-      }
-      .title {
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: 19px;
-        font-weight: 600;
-        line-height: 1.25;
-        letter-spacing: -0.015em;
-        margin: 0 0 10px 0;
-        color: ${palette.ink};
-      }
-      .text {
-        font-size: 14px;
-        line-height: 1.65;
-        margin: 0;
-        color: ${palette.inkMuted};
-      }
-      .footer {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        padding: 12px 18px;
-        border-top: 1px solid ${palette.border};
-        font-size: 12px;
-        color: ${palette.inkSubtle};
-      }
-      .source {
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
-        min-width: 0;
-      }
-      .source a {
-        color: ${palette.accent};
-        text-decoration: underline;
-        text-underline-offset: 2px;
-      }
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        background: transparent;
-        border: 1px solid ${palette.border};
-        color: ${palette.ink};
-        border-radius: 7px;
-        padding: 6px 11px;
-        font-family: inherit;
-        font-size: 12px;
-        font-weight: 600;
-        cursor: pointer;
-        flex-shrink: 0;
-        transition:
-          transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
-          background-color 180ms ease,
-          border-color 180ms ease;
-      }
-      .btn:active {
-        transform: scale(0.97);
-      }
-      @media (hover: hover) and (pointer: fine) {
-        .btn:hover {
-          background: ${palette.btnHover};
-          border-color: ${palette.borderStrong};
-        }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .body.swapping { filter: none; }
-        .btn:active { transform: none; }
-      }
-    `;
-
-    shadow.innerHTML = `
-      <style>${styles}</style>
+  function init() {
+    let host = containerSelector ? document.querySelector(containerSelector) : null;
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'capivara-ms-widget';
+      currentScript?.parentNode ? currentScript.parentNode.insertBefore(host, currentScript.nextSibling) : document.body.appendChild(host);
+    }
+    const root = host.shadowRoot || host.attachShadow({ mode: 'open' });
+    root.innerHTML = `<style>${css}</style>
       <article class="card" aria-live="polite">
-        <div class="bar">
-          <span class="status">
-            <svg class="capy-mark" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M64 56C63 39 74 30 86 33C95 36 99 45 97 54C132 54 172 57 199 65C219 71 230 86 230 110C230 120 229 128 225 135L184 135C178 135 174 139 174 143.5C174 148 178 152 184 152L218 152C208 162 193 166 168 166C165 182 166 198 171 212C173 218 169 222 162 222L44 222C35 222 30 217 29 207C26 168 32 112 64 56ZM108 90C108 85.5 112.5 82 119 82L149 82C155.5 82 160 85.5 160 90C160 94.5 155.5 98 149 98L119 98C112.5 98 108 94.5 108 90ZM195 93A8.5 7.5 0 1 0 212 93A8.5 7.5 0 1 0 195 93Z"/>
-            </svg>
-            <span class="mode">Curiosidade de MS</span>
-          </span>
-          <span class="cat">...</span>
-        </div>
+        <header class="top">
+          <svg class="mark" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/></svg>
+          <span class="mode">Curiosidade do dia</span>
+          <span class="date"></span>
+          <span class="cat">carregando</span>
+        </header>
         <div class="body">
-          <h3 class="title">Carregando curiosidade...</h3>
-          <p class="text">Consultando a cAPIvara MS no horário de Campo Grande.</p>
+          <h3 class="title">Buscando a história de hoje</h3>
+          <p class="text">Uma curiosidade de Mato Grosso do Sul por dia, no horário de Campo Grande.</p>
+          <p class="src"></p>
         </div>
-        <div class="footer">
-          <span class="source">cAPIvara MS</span>
-          <button type="button" class="btn" id="btn-random">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/>
-              <path d="m18 2 4 4-4 4"/>
-              <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/>
-              <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/>
-              <path d="m18 14 4 4-4 4"/>
-            </svg>
-            Outra
-          </button>
-        </div>
-      </article>
-    `;
+        <footer class="foot">
+          <a class="route" href="${apiBase}" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site da cAPIvaraMS"><b>GET</b> /api/v1/today</a>
+          <button type="button" class="btn">Sortear outra</button>
+        </footer>
+      </article>`;
 
-    const bodyEl = shadow.querySelector('.body');
-    const modeEl = shadow.querySelector('.mode');
-    const catEl = shadow.querySelector('.cat');
-    const titleEl = shadow.querySelector('.title');
-    const textEl = shadow.querySelector('.text');
-    const sourceEl = shadow.querySelector('.source');
-    const randomBtn = shadow.querySelector('#btn-random');
+    const $ = (s) => root.querySelector(s);
+    const body = $('.body');
+    const label = (slug) => ({ historia: 'história' }[slug] || slug);
 
-    function renderCuriosity(item, label) {
-      if (!item) return;
-      bodyEl.classList.add('swapping');
+    function render(payload, mode, route) {
+      const c = payload.data;
+      body.classList.add('swapping');
       setTimeout(() => {
-        modeEl.textContent = label;
-        catEl.textContent = item.categoria || 'ms';
-        titleEl.textContent = item.titulo;
-        textEl.textContent = item.curiosidade;
-        sourceEl.innerHTML = '';
-        if (item.fonte_url) {
-          const a = document.createElement('a');
-          a.href = item.fonte_url;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          a.textContent = item.fonte || 'Fonte oficial';
-          sourceEl.appendChild(document.createTextNode('Fonte: '));
-          sourceEl.appendChild(a);
-        } else {
-          sourceEl.textContent = item.fonte ? `Fonte: ${item.fonte}` : 'Fonte: cAPIvara MS';
-        }
-        requestAnimationFrame(() => bodyEl.classList.remove('swapping'));
-      }, 110);
+        $('.mode').textContent = mode;
+        $('.date').textContent = payload.meta?.date ? payload.meta.date.split('-').reverse().join('/') : `#${c.id}`;
+        $('.cat').textContent = label(c.categoria);
+        $('.title').textContent = c.titulo;
+        $('.text').textContent = c.curiosidade;
+        const src = $('.src');
+        src.textContent = 'Fonte: ';
+        if (c.fonte_url) {
+          src.appendChild(Object.assign(document.createElement('a'), { href: c.fonte_url, target: '_blank', rel: 'noopener noreferrer', textContent: c.fonte }));
+        } else src.append(c.fonte || 'Tradição popular de MS');
+        $('.route').innerHTML = `<b>GET</b> ${route}`;
+        requestAnimationFrame(() => body.classList.remove('swapping'));
+      }, 140);
     }
 
-    fetch(`${apiBase}/api/v1/today`)
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.success && data.data) renderCuriosity(data.data, 'Curiosidade do dia');
-      })
-      .catch(() => {
-        titleEl.textContent = 'Indisponível no momento';
-        textEl.textContent = 'Não foi possível carregar a curiosidade de Mato Grosso do Sul.';
-      });
+    function load(route, mode) {
+      fetch(apiBase + route)
+        .then((r) => r.json())
+        .then((p) => { if (!p.success) throw new Error(); render(p, mode, route); })
+        .catch(() => {
+          $('.title').textContent = 'Não deu para carregar agora';
+          $('.text').textContent = 'Toque em “Sortear outra” para tentar de novo.';
+        });
+    }
 
-    randomBtn.addEventListener('click', () => {
-      fetch(`${apiBase}/api/v1/random`)
-        .then((res) => res.json())
-        .then((data) => {
-          if (data.success && data.data) renderCuriosity(data.data, 'Curiosidade aleatória');
-        })
-        .catch(() => {});
-    });
+    $('.btn').addEventListener('click', () => load('/api/v1/random', 'Sorteada agora'));
+    load('/api/v1/today', 'Curiosidade do dia');
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initWidget);
-  } else {
-    initWidget();
-  }
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
 })();

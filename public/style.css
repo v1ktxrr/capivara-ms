@@ -442,10 +442,10 @@ html { scrollbar-color: var(--night-3) var(--night); }
 
 .stage {
   display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-content: center; min-height: 480px; padding: clamp(24px, 4vw, 48px);
-  border-radius: var(--r-lg); background: #f3f0e7; transition: background-color 300ms ease;
+  border-radius: var(--r-lg); background: #ffffff; transition: background-color 300ms ease;
 }
 .stage[data-theme="dark"] { background: #16221b; }
-.stage > * { width: min(100%, 480px); justify-self: center; }
+.stage > * { width: min(100%, 520px); justify-self: center; }
 .stage-page { display: grid; gap: 8px; }
 .stage-page span { height: 9px; border-radius: 5px; background: rgb(18 28 21 / 0.09); }
 .stage-page span.short { width: 60%; }

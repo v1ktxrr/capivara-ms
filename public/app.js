@@ -370,11 +370,11 @@ curl "${ORIGIN}/api/v1/curiosities?categoria=gastronomia&q=soba"`
   function mountWidget(theme) {
     $('widget-stage').dataset.theme = theme;
     $('widget-code').textContent = `<script src="${ORIGIN}/widget.js" data-theme="${theme}"><\/script>`;
-    $('iframe-code').textContent = `<iframe src="${ORIGIN}/embed?theme=${theme}" width="100%" height="260" frameborder="0"></iframe>`;
+    $('iframe-code').textContent = `<iframe src="${ORIGIN}/embed?theme=${theme}" width="100%" height="380" frameborder="0"></iframe>`;
     const area = $('widget-preview');
     area.innerHTML = '<div id="widget-mount"></div>';
     const s = document.createElement('script');
-    s.src = '/widget.js';
+    s.src = '/widget.js?v=3';
     s.dataset.container = '#widget-mount';
     s.dataset.theme = theme;
     area.appendChild(s);
