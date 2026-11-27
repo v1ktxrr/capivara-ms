@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>cAPIvara MS — carrossel LinkedIn</title>
+<!-- Carrossel 1080×1350 na direção "Acervo com endpoint" (DESIGN.md). Gera o PDF com divulgacao/gerar-carrossel.sh -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Spline+Sans+Mono:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+:root {
+  --night: #0b1510; --night-2: #111d16; --night-3: #18271e;
+  --ink: #edeadf; --ink-2: #a9b5ab; --ink-3: #7d8c81;
+  --line: rgb(237 234 223 / 0.1); --line-2: rgb(237 234 223 / 0.2);
+  --paper: #ece8dc; --paper-ink: #121c15; --paper-ink-2: #46544a; --paper-line: rgb(18 28 21 / 0.14);
+  --mata: #1c5331; --ipe: #e8a93a;
+  --s-key: #9fd3ad; --s-str: #ecc888; --s-num: #8ccbd6;
+  --f-serif: "Newsreader", Georgia, serif;
+  --f-sans: "Archivo", system-ui, sans-serif;
+  --f-mono: "Spline Sans Mono", ui-monospace, monospace;
+  --pad: 96px;
+}
+@page { size: 1080px 1350px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body { color: var(--ink); font-family: var(--f-sans); -webkit-font-smoothing: antialiased; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.slide {
+  position: relative; width: 1080px; height: 1350px; overflow: hidden; isolation: isolate;
+  background: var(--night); padding: var(--pad); display: flex; flex-direction: column;
+  break-after: page;
+}
+.contours {
+  position: absolute; inset: 0; z-index: -1;
+  background:
+    repeating-radial-gradient(ellipse 120% 80% at 82% 30%, transparent 0 46px, rgb(232 169 58 / 0.08) 47px 49px),
+    repeating-radial-gradient(ellipse 90% 120% at 6% 110%, transparent 0 60px, rgb(159 211 173 / 0.07) 61px 63px);
+  -webkit-mask-image: radial-gradient(ellipse 90% 80% at 60% 40%, #000 30%, transparent 90%);
+}
+
+/* rodapé de toda lâmina */
+.foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; padding-top: 40px; }
+.foot img { height: 64px; }
+.foot .pg { font: 500 22px/1 var(--f-mono); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.paper .foot .pg { color: var(--paper-ink-2); }
+
+.req { display: inline-flex; align-items: center; gap: 16px; align-self: flex-start; padding: 10px 10px 10px 22px;
+  border: 1px solid var(--line-2); border-radius: 999px; background: rgb(17 29 22 / 0.8); font: 500 24px/1 var(--f-mono); }
+.req b { color: var(--ipe); font-weight: 600; }
+.req .ok { padding: 10px 16px; border-radius: 999px; color: var(--s-key); background: rgb(79 174 116 / 0.14); }
+
+.old { font: italic 400 112px/1 var(--f-serif); letter-spacing: -0.025em; color: var(--ink-2); }
+.new { font: 800 128px/0.95 var(--f-sans); font-stretch: 112%; letter-spacing: -0.04em; color: var(--ink); }
+.h2 { font: 800 76px/1 var(--f-sans); font-stretch: 108%; letter-spacing: -0.035em; text-wrap: balance; }
+.lead { font: 400 38px/1.45 var(--f-serif); color: var(--ink-2); text-wrap: pretty; }
+.mono { font-family: var(--f-mono); }
+
+/* 1 capa */
+.s1 .title { margin-top: 120px; display: grid; gap: 20px; }
+.s1 .lead { margin-top: 64px; max-width: 24ch; }
+.swipe { font: 500 24px/1 var(--f-mono); color: var(--ipe); }
+
+/* 2 foto */
+.s2 { padding: 0; }
+.s2 .photo { position: absolute; inset: 0; z-index: -1; background: url(../../public/images/capivara-miranda.jpg) 38% center / cover; }
+.s2 .photo::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgb(11 21 16 / 0.15) 0%, rgb(11 21 16 / 0.55) 40%, var(--night) 72%); }
+.s2 .body { margin-top: auto; padding: var(--pad); padding-bottom: 0; }
+.s2 .year { font: 800 220px/0.8 var(--f-sans); font-stretch: 70%; letter-spacing: -0.04em; color: var(--ipe); }
+.s2 .h2 { margin-top: 36px; }
+.s2 .lead { margin-top: 32px; max-width: 30ch; }
+.s2 .foot { padding: 40px var(--pad) var(--pad); }
+.credit { position: absolute; top: 28px; right: 32px; font: 400 16px/1 var(--f-mono); color: rgb(237 234 223 / 0.7); }
+
+/* 3 o que é */
+.s3 .h2 { margin-top: 40px; }
+.s3 .lead { margin-top: 32px; max-width: 30ch; }
+.facts { margin-top: 48px; border-top: 1px solid var(--line-2); }
+.facts div { display: grid; grid-template-columns: 250px 1fr; align-items: baseline; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font: 600 72px/1 var(--f-mono); color: var(--s-num); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+.facts dd { font: 500 38px/1.3 var(--f-sans); color: var(--ink); }
+.facts dd span { display: block; margin-top: 8px; font: 400 30px/1.35 var(--f-serif); color: var(--ink-2); }
+
+/* 4 a placa */
+.s4 .h2 { margin-top: 40px; font-size: 64px; }
+.placa { margin-top: 56px; background: linear-gradient(180deg, var(--night-2), rgb(17 29 22 / 0.92));
+  border: 1px solid var(--line-2); border-radius: 22px; box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.7); }
+.placa-top { display: flex; align-items: baseline; gap: 18px; padding: 28px 36px; border-bottom: 1px solid var(--line); }
+.placa-top strong { font-size: 26px; font-weight: 600; }
+.placa-top span { font: 400 22px/1 var(--f-mono); color: var(--ink-3); }
+.placa dl { padding: 4px 36px 12px; }
+.placa dl div { display: grid; grid-template-columns: 210px 1fr; gap: 24px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+.placa dl div:last-child { border-bottom: 0; }
+.placa dt { font: 400 22px/1.6 var(--f-mono); color: var(--s-key); }
+.placa .cat { justify-self: start; padding: 6px 16px; border-radius: 999px; background: rgb(232 169 58 / 0.16); color: var(--ipe); font: 500 22px/1.3 var(--f-mono); }
+.placa .tit { font: 700 48px/1.1 var(--f-sans); letter-spacing: -0.02em; }
+.placa .cur { font: 400 34px/1.5 var(--f-serif); color: var(--ink); }
+.placa .fon { font: 400 24px/1.4 var(--f-sans); color: var(--ink-2); }
+.placa .num { font: 500 24px/1.4 var(--f-mono); color: var(--s-num); }
+
+/* 5 bot */
+.s5 .h2 { margin-top: 56px; }
+.term { margin-top: 56px; padding: 30px 34px; border: 1px solid var(--line-2); border-radius: 18px; background: #070e0a;
+  font: 500 30px/1.55 var(--f-mono); color: var(--ink); }
+.term i { font-style: normal; color: var(--ipe); }
+.term s { text-decoration: none; color: var(--s-str); }
+.chat { margin-top: 64px; align-self: flex-end; width: 86%; padding: 30px 34px 22px; border-radius: 26px 26px 6px 26px;
+  background: #1d3a29; font: 400 32px/1.45 var(--f-sans); color: var(--ink); }
+.chat b { display: block; margin-bottom: 14px; font-weight: 700; }
+.chat p + p { margin-top: 16px; }
+.chat .meta { margin-top: 16px; text-align: right; font: 400 22px/1 var(--f-mono); color: var(--ink-3); }
+.chat-label { margin-top: 18px; align-self: flex-end; font: 400 24px/1 var(--f-mono); color: var(--ink-3); }
+
+/* 6 como foi feita */
+.s6 .h2 { margin-top: 56px; }
+.hdrs { margin-top: 48px; border-top: 1px solid var(--line-2); }
+.hdrs div { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.hdrs dt { font: 500 28px/1 var(--f-mono); color: var(--ink-3); }
+.hdrs dt em { font-style: normal; color: var(--s-num); }
+.hdrs dd { margin-top: 14px; font: 400 35px/1.38 var(--f-serif); color: var(--ink); text-wrap: pretty; }
+
+/* 7 papel */
+.paper { background: var(--paper); color: var(--paper-ink); }
+.paper .h2 { margin-top: 24px; font-size: 84px; }
+.paper .lead { margin-top: 32px; color: var(--paper-ink-2); max-width: 30ch; }
+.strip { margin-top: 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.strip div { aspect-ratio: 3 / 4; border-radius: 12px; background-size: cover; background-position: center; }
+.links { margin-top: 56px; display: grid; gap: 18px; }
+.links a { display: flex; justify-content: space-between; align-items: center; padding: 26px 32px; border-radius: 999px;
+  font: 500 28px/1 var(--f-mono); color: var(--paper-ink); text-decoration: none; border: 1.5px solid var(--paper-line); }
+.links a:first-child { background: var(--mata); color: var(--ink); border-color: var(--mata); }
+.links a span { font: 600 22px/1 var(--f-sans); }
+.by { margin-top: 36px; font: 400 26px/1.4 var(--f-serif); color: var(--paper-ink-2); }
+.by strong { font-family: var(--f-sans); color: var(--paper-ink); }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide s1">
+  <div class="contours"></div>
+  <div class="req"><span><b>GET</b> /api/v1/today</span><span class="ok">200 OK</span></div>
+  <h1 class="title">
+    <span class="old">Mato Grosso do Sul tem história.</span>
+    <span class="new">Agora ela tem endpoint.</span>
+  </h1>
+  <p class="lead">Uma API aberta e gratuita com curiosidades do estado que pouca gente conhece.</p>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt="cAPIvara MS"><span class="swipe">deslize</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide s2">
+  <div class="photo"></div>
+  <span class="credit">Capivara em Miranda, foto de Martin Thurnherr, CC BY-SA 4.0</span>
+  <div class="body">
+    <div class="year">1977</div>
+    <h2 class="h2">Muito aconteceu aqui antes disso.</h2>
+    <p class="lead">E quase nada chega nos livros. Pouca gente conhece a história de MS, nem quem mora no estado.</p>
+  </div>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt=""><span class="pg">2/7</span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide s3">
+  <div class="contours"></div>
+  <div class="req"><span><b>GET</b> /api/v1/stats</span><span class="ok">200 OK</span></div>
+  <h2 class="h2">Então eu fiz uma API para espalhar essa história.</h2>
+  <p class="lead">Sem cadastro, sem chave e de graça, para qualquer site, app ou bot.</p>
+  <dl class="facts">
+    <div><dt>347</dt><dd>curiosidades com fonte<span>e o acervo continua crescendo</span></dd></div>
+    <div><dt>8</dt><dd>categorias<span>história, cultura, fauna, flora, gastronomia, geografia, economia e turismo</span></dd></div>
+    <div><dt>1/dia</dt><dd>Curiosidade do Dia<span>troca à meia-noite, no horário de Campo Grande</span></dd></div>
+  </dl>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt=""><span class="pg">3/7</span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide s4">
+  <div class="contours"></div>
+  <h2 class="h2">Cada curiosidade chega como uma placa de museu.</h2>
+  <div class="placa">
+    <div class="placa-top"><strong>Curiosidade do dia</strong><span>27/11/2026</span></div>
+    <dl>
+      <div><dt>"categoria"</dt><dd class="cat">cultura</dd></div>
+      <div><dt>"titulo"</dt><dd class="tit">A invasão do sul e o Vanerão</dd></div>
+      <div><dt>"curiosidade"</dt><dd class="cur">A explosão do agronegócio trouxe uma onda gigante de agricultores do sul do Brasil para o estado. Além do culto ao churrasco, eles trouxeram o "Vanerão" na bagagem, um ritmo de acordeão acelerado que dominou as festas e bailes rurais do interior de MS.</dd></div>
+      <div><dt>"fonte"</dt><dd class="fon">Wild Expedition MS / Regional Cuisine</dd></div>
+    </dl>
+  </div>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt=""><span class="pg">4/7</span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide s5">
+  <div class="contours"></div>
+  <h2 class="h2">Já sai pronta para bot de WhatsApp e Telegram.</h2>
+  <div class="term"><i>$</i> curl <s>"capivara.meumsnews.com.br<br>&nbsp;&nbsp;/api/v1/today?format=text"</s></div>
+  <div class="chat">
+    <b>A invasão do sul e o Vanerão</b>
+    <p>A explosão do agronegócio trouxe uma onda gigante de agricultores do sul do Brasil para o estado…</p>
+    <p>📍 Fonte: Wild Expedition MS</p>
+    <div class="meta">07:00</div>
+  </div>
+  <span class="chat-label">o que o bot manda no grupo</span>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt=""><span class="pg">5/7</span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide s6">
+  <div class="contours"></div>
+  <h2 class="h2">Pequena por fora, cuidada por dentro.</h2>
+  <dl class="hdrs">
+    <div><dt>dependências: <em>0</em></dt><dd>JavaScript puro. O mesmo código roda no Node e no Cloudflare Workers.</dd></div>
+    <div><dt>custo-mensal: <em>R$ 0</em></dt><dd>Plano gratuito do Cloudflare Workers, com cache calculado por rota.</dd></div>
+    <div><dt>fatos-repetidos-removidos: <em>139</em></dt><dd>A base foi revisada à mão. Item novo só entra com fonte conferida.</dd></div>
+    <div><dt>testes: <em>a cada push</em></dt><dd>Barram o mesmo fato contado duas vezes, mesmo com outras palavras.</dd></div>
+  </dl>
+  <div class="foot"><img src="../../brand/exports/capivara-ms-horizontal-white.svg" alt=""><span class="pg">6/7</span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide paper">
+  <img src="../../brand/exports/capivara-ms-symbol-mono-1c5331.svg" alt="" style="height:88px;align-self:flex-start">
+  <h2 class="h2">Conhece uma boa história de MS?</h2>
+  <p class="lead">O código e os textos são abertos. Manda a sua curiosidade pelo GitHub e ela entra no acervo.</p>
+  <div class="strip">
+    <div style="background-image:url(../../public/images/rio-sucuri-bonito.jpg)"></div>
+    <div style="background-image:url(../../public/images/terere-raiz.jpg)"></div>
+    <div style="background-image:url(../../public/images/soba-feira-central.jpg)"></div>
+    <div style="background-image:url(../../public/images/capivara-miranda.jpg)"></div>
+  </div>
+  <div class="links">
+    <a>capivara.meumsnews.com.br<span>Testar a API</span></a>
+    <a>github.com/v1ktxrr/capivara-ms<span>Código, MIT</span></a>
+  </div>
+  <p class="by">Um projeto de <strong>Victor</strong>. Fotos: Flávio André/MTur, Anztowa, Martin Thurnherr.</p>
+  <div class="foot"><span></span><span class="pg">7/7</span></div>
+</section>
+
+</body>
+</html>
