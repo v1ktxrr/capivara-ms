@@ -1,11 +1,59 @@
 # cAPIvara MS
 
-API pública e aberta (REST/JSON) com 347 curiosidades sobre Mato Grosso do Sul: Curiosidade do Dia, busca,
-item aleatório e um widget para embutir em sites. JavaScript puro, sem dependências: roda no Node e no
-Cloudflare Workers com o mesmo código ([`src/app.js`](src/app.js)).
+[![Testes](https://github.com/v1ktxrr/capivara-ms/actions/workflows/testes.yml/badge.svg)](https://github.com/v1ktxrr/capivara-ms/actions/workflows/testes.yml)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)](LICENSE)
+[![No ar](https://img.shields.io/badge/no%20ar-capivara.meumsnews.com.br-orange.svg)](https://capivara.meumsnews.com.br)
 
-**No ar em https://capivara.meumsnews.com.br**, por exemplo
-[`/api/v1/today`](https://capivara.meumsnews.com.br/api/v1/today). Grátis, sem chave e com CORS liberado.
+**Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul.**
+
+Mato Grosso do Sul é um estado discreto. Pouca gente de fora sabe o que tem aqui, e muitas vezes nem
+quem mora aqui conhece direito: tem sul-mato-grossense que conhece mais o Sudeste do que o próprio
+estado. A cAPIvara MS junta curiosidades sobre a história, a cultura, a natureza e a economia do MS e
+entrega uma por dia, de graça, para qualquer site, aplicativo ou bot que queira contar essas histórias.
+
+**No ar em https://capivara.meumsnews.com.br.** Sem cadastro, sem chave e com CORS liberado:
+
+```bash
+curl "https://capivara.meumsnews.com.br/api/v1/today?format=text"
+```
+
+```text
+*A invasão do sul e o Vanerão*
+
+A explosão do agronegócio trouxe uma onda gigante de agricultores do sul do Brasil para o estado.
+Além do culto ao churrasco, eles trouxeram o "Vanerão" na bagagem, um ritmo de acordeão acelerado
+que dominou as festas e bailes rurais do interior de MS.
+
+📍 Fonte: Wild Expedition MS / Regional Cuisine
+```
+
+## O que tem dentro
+
+- **347 curiosidades** em 8 categorias: cultura, economia, fauna, flora, gastronomia, geografia,
+  história e turismo. Cada uma traz a fonte, e as mais novas trazem o link para conferir.
+- **Curiosidade do Dia**, a mesma para todo mundo e trocada à meia-noite no horário de Campo Grande.
+- **Busca** que ignora acentos, **filtro por categoria**, item aleatório e paginação.
+- **Texto pronto para bots** de WhatsApp, Telegram e Discord (`?format=text`).
+- **Widget** de uma linha para embutir em qualquer site.
+
+Ela já alimenta o widget "Papo de Capivara" do portal [Meu MS News](https://meumsnews.com.br).
+
+## Como foi feita
+
+- **JavaScript puro, sem dependências.** A API inteira está em [`src/app.js`](src/app.js), um handler
+  `Request` → `Response`. O mesmo código roda no Node ([`src/server.js`](src/server.js)) e no
+  Cloudflare Workers ([`src/worker.js`](src/worker.js)).
+- **Custo zero.** Roda no plano gratuito do Cloudflare Workers, com cache HTTP calculado por rota.
+- **Dados revisados à mão.** A base começou com 385 itens e passou por uma limpeza: saíram 139 fatos
+  repetidos, as fontes foram padronizadas e os textos foram para português do Brasil. Os itens novos
+  só entram com fonte verificada.
+- **Testes que guardam a qualidade.** O `npm test` valida cada item, testa todas as rotas HTTP e barra
+  o mesmo fato contado duas vezes com palavras diferentes
+  ([`src/utils/similar.js`](src/utils/similar.js)). Ele roda a cada push pelo GitHub Actions.
+
+## Rodar localmente
+
+Precisa de Node 18 ou mais novo. Não há nada para instalar.
 
 ```bash
 npm start      # sobe em http://localhost:3000 (ou na porta de PORT)
@@ -23,9 +71,9 @@ BASE_URL=http://127.0.0.1:8787 npm test          # mesmos testes, contra o Worke
 npm run worker:deploy                           # publica (pede login no Cloudflare na 1ª vez)
 ```
 
-O primeiro deploy publica em `capivara-ms.<sua-conta>.workers.dev`. Para usar um domínio próprio,
-descomente a linha `routes` em [`wrangler.toml`](wrangler.toml) com um domínio que esteja na sua
-conta do Cloudflare.
+O deploy publica em `capivara-ms.<sua-conta>.workers.dev` e nos domínios listados em `routes`, no
+[`wrangler.toml`](wrangler.toml). Num fork, troque esses domínios por um que esteja na sua conta do
+Cloudflare, ou apague a linha `routes` para usar só o `workers.dev`.
 
 ## Formato das respostas
 
@@ -201,6 +249,12 @@ Para pesquisar curiosidades com um agente de IA, use o prompt em
 itens no formato que o verificador aceita.
 
 Precisa de Node 18 ou mais novo. Não há dependências para instalar.
+
+## Autor
+
+Feito por **Victor** ([@v1ktxrr](https://github.com/v1ktxrr)), de Mato Grosso do Sul, como um projeto
+pessoal e gratuito. Se você usa a cAPIvara MS em algum lugar, ou conhece uma história do estado que
+merece estar aqui, abra uma [issue](https://github.com/v1ktxrr/capivara-ms/issues) ou um pull request.
 
 ## Licença
 
