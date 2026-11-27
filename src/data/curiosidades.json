@@ -3200,5 +3200,133 @@
     "fonte": "UFMS",
     "fonte_url": "https://sabores.ufms.br/indice-de-frutos/bocaiuva/",
     "categoria": "flora"
+  },
+  {
+    "id": 571,
+    "titulo": "Novo Horizonte do Sul nasceu de retorno de brasiguaios",
+    "curiosidade": "Localizado no sul de MS, Novo Horizonte do Sul surgiu nos anos 1980 a partir de um assentamento da reforma agrária criado especialmente para abrigar famílias de brasileiros que retornavam do Paraguai, os chamados brasiguaios.",
+    "fonte": "Wikipédia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Novo_Horizonte_do_Sul",
+    "categoria": "historia"
+  },
+  {
+    "id": 572,
+    "titulo": "Pedro Gomes já se chamou Amarra-Cabelo",
+    "curiosidade": "Antes de virar município em 1963, o pequeno povoado de fazendeiros que deu origem a Pedro Gomes chamava-se Amarra-Cabelo desde 1950. O apelido curioso vinha de um córrego onde os viajantes paravam para arrumar a aparência e a roupa.",
+    "fonte": "ASSOMASUL",
+    "fonte_url": "https://www.assomasul.org.br/project/pedro-gomes/",
+    "categoria": "historia"
+  },
+  {
+    "id": 573,
+    "titulo": "Rio Negro nasceu de um loteamento japonês",
+    "curiosidade": "No fim de 1952, famílias originárias do Japão chegaram à região do povoado de Faca de Pau, ligado a Campo Grande. Massato Matsubara, um dos colonizadores, projetou o loteamento que deu origem à cidade de Rio Negro, a antiga Colônia Japonesa.",
+    "fonte": "Câmara Municipal de Rio Negro",
+    "fonte_url": "https://www.camararionegro.ms.gov.br/a-cidade/historia",
+    "categoria": "historia"
+  },
+  {
+    "id": 574,
+    "titulo": "Rochedo surgiu da corrida por diamantes em 1931",
+    "curiosidade": "A apenas 81 km de Campo Grande, Rochedo não começou pela pecuária, mas pelo garimpo. A descoberta de diamantes às margens do Rio Aquidauana atraiu milhares de garimpeiros a partir de 1931, dando origem ao povoado emancipado em 1948.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/municipio-de-rochedo-celebra-78-anos-nesta-segunda-feira",
+    "categoria": "historia"
+  },
+  {
+    "id": 575,
+    "titulo": "Taquarussu herdou o nome dos bambus da mata",
+    "curiosidade": "Formada no fim dos anos 1950 por pioneiros paulistas, paranaenses e nordestinos, Taquarussu recebeu esse nome por causa da enorme quantidade de bambus e taquaras — conhecidas como taboca ou taquarussu — presentes nas matas da região.",
+    "fonte": "BataNews",
+    "fonte_url": "https://www.batanews.com.br/noticia/92527/conheca-a-historia-de-taquarussums",
+    "categoria": "historia"
+  },
+  {
+    "id": 576,
+    "titulo": "Vicentina cresceu ligada ao Núcleo Colonial de Dourados",
+    "curiosidade": "A história de Vicentina começou na década de 1950, ligada ao Núcleo Colonial de Dourados, criado para incentivar a ocupação e o desenvolvimento agrícola da região. Migrantes do interior paulista desbravaram a mata nativa atraídos pela qualidade da terra.",
+    "fonte": "Prefeitura de Vicentina",
+    "fonte_url": "https://vicentina.ms.gov.br/portal/vicentina/historia/",
+    "categoria": "historia"
+  },
+  {
+    "id": 577,
+    "titulo": "Os Guató já foram dados como extintos pelo governo",
+    "curiosidade": "Últimos canoeiros nativos das terras baixas do Pantanal, os indígenas Guató chegaram a ser declarados extintos pelo órgão indigenista oficial na década de 1950. Só em 1976 missionários reencontraram famílias Guató na periferia de Corumbá.",
+    "fonte": "Povos Indígenas no Brasil (ISA)",
+    "fonte_url": "https://povosindigenas.org.br/pt/Povo:Guat%C3%B3",
+    "categoria": "historia"
+  },
+  {
+    "id": 578,
+    "titulo": "Artesã Guató do aguapé virou Doutora Honoris Causa",
+    "curiosidade": "Nascida às margens do Rio Paraguai, dona Catarina Ramos da Silva, do povo Guató, faz arte com a fibra do aguapé e foi premiada pelo Iphan no projeto Sabedorias Compartilhadas. Desde 2022 é Doutora Honoris Causa pela UFMS.",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/maos-que-contam-a-historia-guato/",
+    "categoria": "cultura"
+  },
+  {
+    "id": 579,
+    "titulo": "Os Kinikinau lutam para não serem confundidos com Terena",
+    "curiosidade": "Durante muito tempo, os Kinikinau foram persuadidos pelo órgão indigenista oficial a se declarar Terena, povo com quem têm laços próximos. Hoje a maior concentração vive na aldeia São João, em Porto Murtinho, e eles reivindicam o reconhecimento de sua identidade étnica própria.",
+    "fonte": "Povos Indígenas no Brasil (ISA)",
+    "fonte_url": "https://pib.socioambiental.org/en/Povo:Kinikinau",
+    "categoria": "cultura"
+  },
+  {
+    "id": 580,
+    "titulo": "Por que os Ofaié de MS eram chamados de Xavante",
+    "curiosidade": "Os Ofaié não têm nada em comum com os Xavante do Rio das Mortes, mas receberam esse nome de não indígenas nos primeiros séculos da colonização. 'Xavante' era o termo usado para quem vivia em ambiente de savana, e o apelido acabou colando no povo de MS.",
+    "fonte": "Povos Indígenas no Brasil (ISA)",
+    "fonte_url": "https://pib.socioambiental.org/en/Povo:Ofai%C3%A9",
+    "categoria": "historia"
+  },
+  {
+    "id": 581,
+    "titulo": "Fraternidade árabe em Campo Grande une religiões",
+    "curiosidade": "Apelidados 'turcos', pois muitos vieram de países sob domínio otomano, os árabes de Campo Grande reúnem cristãos ortodoxos, maronitas e romanos, muçulmanos, drusos e até judeus. Eles mantêm laços de amizade e é comum frequentarem igrejas e mesquitas em datas especiais.",
+    "fonte": "Folha de Dourados",
+    "fonte_url": "https://www.folhadedourados.com.br/126-anos-arabes-em-campo-grande-fraternidade-que-supera-o-fanatismo/",
+    "categoria": "cultura"
+  },
+  {
+    "id": 582,
+    "titulo": "Beth e Betinha: a primeira dupla feminina de MS",
+    "curiosidade": "Em atividade há mais de 50 anos, Beth e Betinha formam a primeira dupla musical feminina de Mato Grosso do Sul. Elas foram homenageadas pelo Museu da Imagem e do Som na mostra 'Dó – Ré – MIS Mulheres Cantoras de MS', ao lado de Delinha.",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/mis-homenageia-mulheres-com-exposicao-sobre-cantoras-e-musicistas-de-destaque-no-estado/",
+    "categoria": "cultura"
+  },
+  {
+    "id": 583,
+    "titulo": "Teatro da UFMS homenageia atriz campo-grandense",
+    "curiosidade": "Inaugurado em 1971 ainda pela antiga Universidade Estadual de Mato Grosso, o principal teatro da UFMS foi batizado em homenagem póstuma à atriz campo-grandense Glauce Rocha, grande nome do teatro e cinema nacional que morreu naquele mesmo ano.",
+    "fonte": "UFMS",
+    "fonte_url": "https://teatroglaucerocha.ufms.br/",
+    "categoria": "cultura"
+  },
+  {
+    "id": 584,
+    "titulo": "A viola de cocho nasce de árvore que exige licença",
+    "curiosidade": "O mestre-artesão Sebastião de Souza Brandão, de Ladário, ganhou o Prêmio Culturas Populares 2012, do Ministério da Cultura. A viola de cocho sai de árvores como chimbuva, siriguela ou saran, e cortar a árvore exige autorização ambiental.",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/oficina-do-13o-fasp-trouxe-a-sabedoria-do-mestre-sebastiao-na-construcao-da-viola-de-cocho/",
+    "categoria": "cultura"
+  },
+  {
+    "id": 585,
+    "titulo": "MS tem 4º rebanho suíno do país, mas exporta só 4%",
+    "curiosidade": "Apesar de deter o quarto maior rebanho suíno do Brasil, com 125 mil matrizes e 3,75 milhões de animais abatidos em 2025, Mato Grosso do Sul ainda exporta apenas de 3% a 4% da produção e aposta na Rota Bioceânica para alcançar a Ásia.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/suinocultura-de-ms-aposta-na-rota-bioceanica-para-incrementar-vendas-para-a-asia",
+    "categoria": "economia"
+  },
+  {
+    "id": 586,
+    "titulo": "Mestre dá viola de cocho a menino de 11 anos",
+    "curiosidade": "Cantado ao som da viola de cocho, o cururu é típico do Pantanal. No Festival América do Sul Pantanal 2025, o mestre Sebastião Brandão, que tem a viola de cocho como principal ofício, presenteou um menino de 11 anos com uma viola.",
+    "fonte": "Fundação de Cultura de MS",
+    "fonte_url": "https://www.fundacaodecultura.ms.gov.br/festival-america-do-sul-exalta-tradicao-do-cururu-e-da-viola-de-cocho-em-tarde-de-vivencias/",
+    "categoria": "cultura"
   }
 ]
