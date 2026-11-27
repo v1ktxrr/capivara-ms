@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>cAPIvaraMS — A história de Mato Grosso do Sul em uma API aberta</title>
-  <meta name="description" content="Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul. 347 curiosidades em 8 categorias, Curiosidade do Dia, formato para bots e widget embeddable.">
+  <meta name="description" content="Uma API aberta para manter viva e espalhar a história de Mato Grosso do Sul. 347 curiosidades em 8 categorias, Curiosidade do Dia, formato para bots e widget para sites.">
   <meta property="og:title" content="cAPIvaraMS — A história de Mato Grosso do Sul em uma API aberta">
   <meta property="og:description" content="347 curiosidades curadas sobre o Pantanal, Bonito, tereré, chipa, história e cultura de Mato Grosso do Sul. Grátis, sem chave e open source.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f6f4ee">
+  <meta name="theme-color" content="#0b1510">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -16,1054 +16,305 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Spline+Sans+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a href="/" class="brand" aria-label="cAPIvaraMS — início">
-        <span class="brand-symbol" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 256 256" fill="currentColor">
-            <path fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/>
-          </svg>
-        </span>
-        <span>cAPIvara<span class="brand-ms">MS</span></span>
-        <span class="brand-version">v1</span>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="capy" viewBox="0 0 256 256">
+      <path fill="currentColor" fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/>
+    </symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="wrap nav-row">
+      <a href="/" class="brand" aria-label="cAPIvaraMS, início">
+        <svg class="brand-mark" aria-hidden="true"><use href="#capy"/></svg>
+        <span class="wordmark">cAPIvara<span>MS</span></span>
       </a>
-
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#historia">Missão</a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#linha">Linha do tempo</a>
         <a href="#acervo">Acervo</a>
-        <a href="#playground">Playground</a>
+        <a href="#api">API</a>
         <a href="#widget">Widget</a>
       </nav>
-
-      <div class="nav-actions">
-        <a class="github-link" href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
-          </svg>
-          <span>GitHub</span>
-        </a>
-      </div>
+      <a class="nav-gh" href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg>
+        <span>GitHub</span>
+      </a>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
 
-    <!-- Chapter 1: Hero -->
+    <!-- 1. Topo: título + placa do dia -->
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="contours" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 class="hero-title enter-lead">
-            A história de <em>Mato Grosso do Sul</em>, em uma requisição.
-          </h1>
-          <p class="hero-lead enter-support-1">
-            Mato Grosso do Sul é um estado discreto — pouca gente sabe o que existe aqui. A cAPIvaraMS reúne 347 histórias sobre natureza, cultura, economia e gastronomia sul-mato-grossense e entrega uma por dia, de graça, para qualquer site, app ou bot.
+          <p class="req-line in" style="--d:0ms" aria-live="polite">
+            <span class="req-method">GET</span>
+            <span class="req-path" id="req-path">/api/v1/today</span>
+            <span class="req-status" id="req-status" data-state="loading">consultando</span>
           </p>
 
-          <div class="hero-actions enter-support-1">
-            <a href="#playground" class="btn btn-primary">
-              Testar no Playground
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"/>
-              </svg>
-            </a>
-            <button type="button" class="url-copy-pill" id="btn-copy-base" aria-label="Copiar endpoint da Curiosidade do Dia">
-              <span class="pill-method">GET</span>
-              <span id="base-endpoint-text">/api/v1/today</span>
-              <span class="pill-state" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2"/>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                </svg>
-              </span>
+          <h1 class="hero-title">
+            <span class="hero-old in" style="--d:60ms">Mato Grosso do Sul tem história.</span>
+            <span class="hero-new in" style="--d:160ms">Agora ela tem endpoint.</span>
+          </h1>
+
+          <p class="hero-lead in" style="--d:260ms">
+            Pouca gente sabe o que aconteceu aqui, nem quem mora no estado. A cAPIvaraMS guarda 347 histórias de Mato Grosso do Sul e entrega uma por dia, de graça, para qualquer site, app ou bot.
+          </p>
+
+          <div class="hero-actions in" style="--d:320ms">
+            <a href="#api" class="btn btn-ipe">Testar a API</a>
+            <button type="button" class="copy-url" id="btn-copy-base" aria-label="Copiar o endereço da Curiosidade do Dia">
+              <span id="base-endpoint-text">capivara.meumsnews.com.br/api/v1/today</span>
+              <span class="copy-url-state" aria-hidden="true"></span>
             </button>
           </div>
 
-          <dl class="spec-strip enter-support-2">
-            <div class="spec-item">
-              <dt class="spec-label">Curiosidades</dt>
-              <dd class="spec-value" id="stat-total">347</dd>
-            </div>
-            <div class="spec-item">
-              <dt class="spec-label">Categorias</dt>
-              <dd class="spec-value" id="stat-cats">8</dd>
-            </div>
-            <div class="spec-item">
-              <dt class="spec-label">Fuso oficial</dt>
-              <dd class="spec-value">Campo Grande · UTC-4</dd>
-            </div>
-            <div class="spec-item">
-              <dt class="spec-label">Acesso</dt>
-              <dd class="spec-value">CORS * · Sem chave</dd>
-            </div>
+          <dl class="headers in" style="--d:380ms" aria-label="Resumo da API">
+            <div><dt>x-curiosidades</dt><dd id="stat-total">347</dd></div>
+            <div><dt>x-categorias</dt><dd id="stat-cats">8</dd></div>
+            <div><dt>access-control-allow-origin</dt><dd>*</dd></div>
+            <div><dt>timezone</dt><dd>America/Campo_Grande</dd></div>
           </dl>
         </div>
 
-        <!-- Photographic Plate + Interlocking Live Specimen -->
-        <div class="hero-visual">
-          <figure class="hero-plate enter-plate">
-            <img src="/images/pantanal.jpg" alt="Amanhecer no Pantanal sul-mato-grossense com capivaras na margem, vitórias-régias e tuiuiú ao fundo" width="1400" height="1050" fetchpriority="high">
-            <figcaption class="hero-plate-caption">Pantanal · MS · 19°00'S 57°39'W</figcaption>
-          </figure>
-
-          <article class="specimen enter-support-2" aria-live="polite" aria-label="Curiosidade ao vivo da API">
-            <div class="specimen-bar">
-              <span class="specimen-status">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span id="specimen-mode">Curiosidade do dia</span>
-              </span>
-              <div class="specimen-meta">
-                <span id="specimen-date">--</span>
-                <span aria-hidden="true">·</span>
-                <span id="specimen-id">#--</span>
-              </div>
+        <!-- A placa de museu, anotada com as chaves do JSON -->
+        <article class="placa in" style="--d:140ms" aria-label="Curiosidade do dia, ao vivo da API">
+          <header class="placa-top">
+            <span class="placa-kicker" id="placa-mode">Curiosidade do dia</span>
+            <span class="placa-date" id="placa-date">--/--/----</span>
+            <div class="seg" role="tablist" aria-label="Ver a curiosidade como">
+              <button type="button" role="tab" aria-selected="true" data-view="placa">Placa</button>
+              <button type="button" role="tab" aria-selected="false" data-view="json">JSON</button>
             </div>
+          </header>
 
-            <div class="specimen-body" id="specimen-body">
-              <div>
-                <span class="specimen-cat" id="specimen-cat">carregando</span>
-                <h2 class="specimen-title" id="specimen-title">Buscando a curiosidade de hoje...</h2>
-                <p class="specimen-text" id="specimen-text">
-                  Consultando a API em tempo real no fuso de Campo Grande.
-                </p>
-              </div>
-              <div class="specimen-source" id="specimen-source">
-                <span>Fonte: aguardando resposta</span>
-              </div>
+          <div class="placa-stage" id="placa-stage" data-view="placa">
+            <div class="placa-view" id="placa-view">
+              <div class="row"><span class="key">"categoria"</span><span class="val cat" id="placa-cat">carregando</span></div>
+              <div class="row"><span class="key">"titulo"</span><h2 class="val title" id="placa-title">Buscando a curiosidade de hoje</h2></div>
+              <div class="row"><span class="key">"curiosidade"</span><p class="val text" id="placa-text">Consultando a API no fuso de Campo Grande.</p></div>
+              <div class="row"><span class="key">"fonte"</span><p class="val src" id="placa-src">aguardando resposta</p></div>
+              <div class="row"><span class="key">"id"</span><span class="val id" id="placa-id">--</span></div>
             </div>
+            <pre class="placa-json" id="placa-json" hidden></pre>
+          </div>
 
-            <div class="specimen-controls">
-              <div class="specimen-btn-group">
-                <button type="button" class="btn btn-ghost" id="btn-today">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="18" rx="2"/>
-                    <path d="M16 2v4M8 2v4M3 10h18"/>
-                  </svg>
-                  Do dia
-                </button>
-                <button type="button" class="btn btn-secondary" id="btn-random">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/>
-                    <path d="m18 2 4 4-4 4"/>
-                    <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/>
-                    <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/>
-                    <path d="m18 14 4 4-4 4"/>
-                  </svg>
-                  Aleatória
-                </button>
-              </div>
+          <footer class="placa-actions">
+            <button type="button" class="btn btn-line" id="btn-today">Do dia</button>
+            <button type="button" class="btn btn-line" id="btn-random">Sortear outra</button>
+            <label class="date-pick">
+              <span>Outra data</span>
+              <input type="date" id="placa-date-picker">
+            </label>
+          </footer>
+        </article>
+      </div>
+    </section>
 
-              <label class="date-control">
-                <span>Data</span>
-                <input type="date" class="date-input" id="specimen-date-picker" aria-label="Escolher data para a Curiosidade do Dia">
-              </label>
+    <!-- 2. Linha do tempo montada a partir da API -->
+    <section class="sec timeline-sec" id="linha" aria-labelledby="linha-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title" id="linha-title">Cinco séculos numa rota só</h2>
+          <p class="sec-desc">Cada marca é uma curiosidade da categoria <code>historia</code> que cita um ano. A régua é montada no seu navegador a partir de <code>/api/v1/curiosities?categoria=historia</code>.</p>
+        </div>
+
+        <div class="ruler" id="ruler" aria-hidden="true">
+          <div class="ruler-ticks" id="ruler-ticks"></div>
+          <div class="ruler-cursor" id="ruler-cursor"></div>
+        </div>
+
+        <div class="years-wrap">
+          <button type="button" class="step" id="year-prev" aria-label="Ano anterior">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="years" id="years" role="listbox" aria-label="Anos com curiosidades" tabindex="0"></div>
+          <button type="button" class="step" id="year-next" aria-label="Próximo ano">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <article class="event" id="event" aria-live="polite">
+          <span class="event-year" id="event-year">----</span>
+          <div class="event-body">
+            <h3 class="event-title" id="event-title">Montando a linha do tempo</h3>
+            <p class="event-text" id="event-text"></p>
+            <code class="event-route" id="event-route"></code>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Acervo: onde se lê -->
+    <section class="paper" id="acervo" aria-labelledby="acervo-title">
+      <div class="wrap">
+        <blockquote class="manifesto">
+          <p>Mato Grosso do Sul é um estado discreto. Tem sul-mato-grossense que conhece mais o Sudeste do que a própria história.</p>
+          <footer>Por isso este acervo é aberto, gratuito e feito para ser copiado.</footer>
+        </blockquote>
+
+        <div class="plates">
+          <button type="button" class="plate" data-cat="fauna">
+            <span class="plate-img"><img src="/images/pantanal.jpg" alt="Pantanal sul-mato-grossense ao amanhecer" width="1400" height="1050" loading="lazy"></span>
+            <span class="plate-name">Pantanal</span>
+            <span class="plate-coord">19°00′S 57°39′W</span>
+          </button>
+          <button type="button" class="plate" data-cat="turismo">
+            <span class="plate-img"><img src="/images/bonito.jpg" alt="Rio de águas cristalinas em Bonito" width="1400" height="1050" loading="lazy"></span>
+            <span class="plate-name">Bonito</span>
+            <span class="plate-coord">21°07′S 56°29′W</span>
+          </button>
+          <button type="button" class="plate" data-cat="cultura">
+            <span class="plate-img"><img src="/images/terere.jpg" alt="Tereré em guampa com bomba de metal" width="1400" height="1050" loading="lazy"></span>
+            <span class="plate-name">Tereré</span>
+            <span class="plate-coord">22°13′S 54°48′W</span>
+          </button>
+          <button type="button" class="plate" data-cat="gastronomia">
+            <span class="plate-img"><img src="/images/gastronomia-ms.jpg" alt="Chipa e sobá campo-grandense" width="1400" height="1050" loading="lazy"></span>
+            <span class="plate-name">Chipa e sobá</span>
+            <span class="plate-coord">20°26′S 54°38′W</span>
+          </button>
+        </div>
+
+        <div class="archive">
+          <aside class="archive-side">
+            <h2 class="sec-title" id="acervo-title">O acervo</h2>
+            <label class="search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <span class="sr-only">Buscar no acervo</span>
+              <input type="search" id="archive-search" placeholder="Buscar: soba, onca, ferrovia" autocomplete="off">
+            </label>
+            <p class="hint">Sem acento também acha: <code>soba</code> encontra “sobá”.</p>
+            <ul class="cats" id="cats" aria-label="Categorias"></ul>
+          </aside>
+
+          <div class="archive-main">
+            <div class="archive-bar">
+              <span id="archive-count" aria-live="polite">Carregando o acervo</span>
+              <button type="button" class="link-btn" id="archive-to-api">Ver esta consulta na API</button>
             </div>
-          </article>
+            <div class="entries" id="entries"></div>
+            <button type="button" class="btn btn-mata more" id="archive-more" hidden>Mostrar mais</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Chapter 2: Manifesto & Retratos do MS -->
-    <section class="section" id="historia">
-      <div class="container">
-        <div class="manifesto-grid">
-          <h2 class="manifesto-quote">
-            Mato Grosso do Sul é um estado discreto. Tem sul-mato-grossense que conhece mais o Sudeste do que a <em>própria história</em>.
-          </h2>
-
-          <div class="manifesto-aside">
-            <div class="manifesto-seal">
-              <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/>
-              </svg>
-              <div class="manifesto-seal-meta">
-                <span>MISSÃO OPEN SOURCE · MIT</span>
-                <span>20°26'S 54°38'W · CAMPO GRANDE</span>
-              </div>
-            </div>
-            <p class="manifesto-body">
-              A cAPIvaraMS nasceu para manter viva e espalhar a memória do estado com engenharia moderna: JavaScript puro, zero dependências, dados revisados à mão e execução gratuita na borda da Cloudflare. Já alimenta o quadro <em>Papo de Capivara</em> no <a href="https://meumsnews.com.br" target="_blank" rel="noopener noreferrer">Meu MS News</a>.
-            </p>
-          </div>
+    <!-- 4. API: playground + exemplos -->
+    <section class="sec" id="api" aria-labelledby="api-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title" id="api-title">Pergunte direto para a API</h2>
+          <p class="sec-desc">Sem cadastro e sem chave. Escolha uma rota ou digite a sua; <code>?format=text</code> devolve a mensagem pronta para WhatsApp e Telegram.</p>
         </div>
 
-        <div class="plates-grid">
-          <button type="button" class="plate-card" data-explore-cat="fauna">
-            <div class="plate-frame reveal-photo">
-              <img src="/images/pantanal.jpg" alt="Pantanal sul-mato-grossense ao amanhecer" width="1400" height="1050" loading="lazy">
-              <span class="plate-badge">fauna · explorar</span>
-            </div>
-            <div class="plate-meta">
-              <h3 class="plate-title">Pantanal</h3>
-              <span class="plate-coords">19°00'S 57°39'W</span>
-            </div>
-            <p class="plate-caption">
-              A maior planície alagável contínua do planeta, lar de capivaras, tuiuiús, onças-pintadas e águas que pulsam no ritmo das cheias.
-            </p>
-          </button>
-
-          <button type="button" class="plate-card" data-explore-cat="turismo">
-            <div class="plate-frame reveal-photo">
-              <img src="/images/bonito.jpg" alt="Rio de águas cristalinas em Bonito, Mato Grosso do Sul" width="1400" height="1050" loading="lazy">
-              <span class="plate-badge">turismo · explorar</span>
-            </div>
-            <div class="plate-meta">
-              <h3 class="plate-title">Bonito</h3>
-              <span class="plate-coords">21°07'S 56°29'W</span>
-            </div>
-            <p class="plate-caption">
-              Rios calcários de transparência rara na Serra da Bodoquena, referência mundial em ecoturismo e conservação.
-            </p>
-          </button>
-
-          <button type="button" class="plate-card" data-explore-cat="cultura">
-            <div class="plate-frame reveal-photo">
-              <img src="/images/terere.jpg" alt="Tereré tradicional em guampa com bomba de metal e limão" width="1400" height="1050" loading="lazy">
-              <span class="plate-badge">cultura · explorar</span>
-            </div>
-            <div class="plate-meta">
-              <h3 class="plate-title">Roda de Tereré</h3>
-              <span class="plate-coords">22°13'S 54°48'W</span>
-            </div>
-            <p class="plate-caption">
-              Erva-mate, água trincando e conversa sem pressa — herança guarani-paraguaia que atravessa gerações em todas as cidades do estado.
-            </p>
-          </button>
-
-          <button type="button" class="plate-card" data-explore-cat="gastronomia">
-            <div class="plate-frame reveal-photo">
-              <img src="/images/gastronomia-ms.jpg" alt="Chipa assada e sobá campo-grandense com ipê-amarelo ao fundo" width="1400" height="1050" loading="lazy">
-              <span class="plate-badge">gastronomia · explorar</span>
-            </div>
-            <div class="plate-meta">
-              <h3 class="plate-title">Chipa &amp; Sobá</h3>
-              <span class="plate-coords">20°26'S 54°38'W</span>
-            </div>
-            <p class="plate-caption">
-              Da chipa quentinha no café da manhã ao sobá okinawano que virou patrimônio imaterial de Campo Grande.
-            </p>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 3: O Acervo Vivo (Categorias + Busca Instantânea) -->
-    <section class="section" id="acervo">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 class="section-title">Explore o acervo vivo</h2>
-            <p class="section-desc">
-              Filtre pelas 8 categorias ou busque qualquer termo sem se preocupar com acentos — <code style="font-family:var(--font-mono); font-size:0.9em;">soba</code> encontra “sobá”.
-            </p>
-          </div>
-        </div>
-
-        <div class="explorer-toolbar">
-          <div class="category-list" id="category-list" role="group" aria-label="Filtrar acervo por categoria">
-            <!-- Populated via /api/v1/categorias -->
-          </div>
-
-          <div class="search-box">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"/>
-              <path d="m21 21-4.3-4.3"/>
-            </svg>
-            <label for="archive-search" class="sr-only">Buscar curiosidades</label>
-            <input type="search" id="archive-search" class="search-input" placeholder="Buscar no acervo (ex: soba, bonito, onca)..." autocomplete="off">
-          </div>
-        </div>
-
-        <div class="explorer-status-bar">
-          <span id="explorer-count">Carregando curiosidades...</span>
-          <button type="button" class="explorer-api-link" id="explorer-open-playground">Abrir esta consulta no Playground →</button>
-        </div>
-
-        <div class="archive-list" id="archive-list" aria-live="polite">
-          <!-- Populated dynamically from /api/v1/curiosities -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 4: Dark Studio Band (Playground + Integração) -->
-    <section class="studio-band" id="playground">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 class="section-title">Playground ao vivo</h2>
-            <p class="section-desc">
-              Consulte qualquer rota em tempo real, edite parâmetros como <code>?q=soba</code> ou teste <code>?format=text</code> pronto para bots de WhatsApp e Telegram.
-            </p>
-          </div>
-        </div>
-
-        <div class="playground-layout">
-          <div class="endpoint-panel">
-            <div class="endpoint-list" id="endpoint-list" role="listbox" aria-label="Rotas disponíveis">
-              <button type="button" class="endpoint-btn active" data-url="/api/v1/today" role="option" aria-selected="true">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/today</span>
-                <span class="endpoint-tag">do dia</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/today?format=text" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/today?format=text</span>
-                <span class="endpoint-tag">bots</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/random" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/random</span>
-                <span class="endpoint-tag">aleatória</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities?q=pantanal&amp;limit=3" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/curiosities?q=pantanal&amp;limit=3</span>
-                <span class="endpoint-tag">busca</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities?categoria=fauna&amp;limit=3" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/curiosities?categoria=fauna&amp;limit=3</span>
-                <span class="endpoint-tag">filtro</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/curiosities/1" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/curiosities/1</span>
-                <span class="endpoint-tag">por id</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/categorias" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/categorias</span>
-                <span class="endpoint-tag">índice</span>
-              </button>
-              <button type="button" class="endpoint-btn" data-url="/api/v1/stats" role="option" aria-selected="false">
-                <span class="method-badge">GET</span>
-                <span class="endpoint-path">/api/v1/stats</span>
-                <span class="endpoint-tag">resumo</span>
-              </button>
+        <div class="play">
+          <div class="routes">
+            <div class="route-list" id="route-list" role="listbox" aria-label="Rotas">
+              <button type="button" class="route" data-url="/api/v1/today" role="option" aria-selected="true"><span class="route-path">/api/v1/today</span><span class="route-tag">do dia</span></button>
+              <button type="button" class="route" data-url="/api/v1/today?format=text" role="option" aria-selected="false"><span class="route-path">/api/v1/today?format=text</span><span class="route-tag">bots</span></button>
+              <button type="button" class="route" data-url="/api/v1/random" role="option" aria-selected="false"><span class="route-path">/api/v1/random</span><span class="route-tag">aleatória</span></button>
+              <button type="button" class="route" data-url="/api/v1/curiosities?q=pantanal&amp;limit=3" role="option" aria-selected="false"><span class="route-path">/api/v1/curiosities?q=pantanal&amp;limit=3</span><span class="route-tag">busca</span></button>
+              <button type="button" class="route" data-url="/api/v1/curiosities?categoria=historia&amp;limit=3" role="option" aria-selected="false"><span class="route-path">/api/v1/curiosities?categoria=historia&amp;limit=3</span><span class="route-tag">filtro</span></button>
+              <button type="button" class="route" data-url="/api/v1/curiosities/1" role="option" aria-selected="false"><span class="route-path">/api/v1/curiosities/1</span><span class="route-tag">por id</span></button>
+              <button type="button" class="route" data-url="/api/v1/categorias" role="option" aria-selected="false"><span class="route-path">/api/v1/categorias</span><span class="route-tag">índice</span></button>
+              <button type="button" class="route" data-url="/api/v1/stats" role="option" aria-selected="false"><span class="route-path">/api/v1/stats</span><span class="route-tag">resumo</span></button>
             </div>
 
-            <form class="custom-request" id="custom-request-form">
-              <label for="custom-path-input" class="sr-only">Caminho da requisição</label>
-              <input
-                type="text"
-                id="custom-path-input"
-                class="path-input"
-                value="/api/v1/today"
-                spellcheck="false"
-                autocomplete="off"
-              >
-              <button type="submit" class="btn btn-studio" id="btn-execute">Executar</button>
+            <form class="route-form" id="route-form">
+              <label for="route-input" class="sr-only">Caminho da requisição</label>
+              <span class="route-get" aria-hidden="true">GET</span>
+              <input type="text" id="route-input" value="/api/v1/today" spellcheck="false" autocomplete="off">
+              <button type="submit" class="btn btn-ipe">Enviar</button>
             </form>
           </div>
 
-          <div class="console" aria-live="polite">
+          <div class="console">
             <div class="console-bar">
-              <div class="console-meta">
-                <span class="http-status" id="http-status">200 OK</span>
-                <span class="latency" id="response-time">-- ms</span>
-                <span class="content-type" id="response-type">application/json</span>
-              </div>
-              <button type="button" class="copy-btn" id="btn-copy-response">
-                <span class="copy-icon" aria-hidden="true"></span>
-                <span class="copy-label">Copiar</span>
-              </button>
+              <span class="http" id="http-status">---</span>
+              <span id="response-time">-- ms</span>
+              <span id="response-type">application/json</span>
+              <button type="button" class="copy-btn" id="btn-copy-response"><span class="copy-label">Copiar</span></button>
             </div>
-            <div id="console-output" class="console-body">// Carregando resposta...</div>
+            <div class="console-body" id="console-output">// carregando</div>
           </div>
         </div>
 
-        <hr class="studio-divider" id="docs">
-
-        <div class="section-head">
-          <div>
-            <h2 class="section-title">Pronta para integrar</h2>
-            <p class="section-desc">
-              Sem SDK, sem cadastro e com cache HTTP calculado até a meia-noite no horário de Campo Grande.
-            </p>
-          </div>
-        </div>
-
-        <div class="docs-shell">
-          <div class="docs-toolbar">
-            <div class="tab-track" id="code-tabs" role="tablist" aria-label="Linguagem do exemplo">
-              <div class="tab-indicator" id="code-tab-indicator" aria-hidden="true"></div>
-              <button type="button" class="tab-btn" role="tab" data-lang="js" aria-selected="true">JavaScript</button>
-              <button type="button" class="tab-btn" role="tab" data-lang="react" aria-selected="false">React</button>
-              <button type="button" class="tab-btn" role="tab" data-lang="python" aria-selected="false">Python</button>
-              <button type="button" class="tab-btn" role="tab" data-lang="curl" aria-selected="false">cURL &amp; Bots</button>
+        <div class="code">
+          <div class="code-bar">
+            <div class="tabs" id="code-tabs" role="tablist" aria-label="Linguagem do exemplo">
+              <span class="tab-ind" id="tab-ind" aria-hidden="true"></span>
+              <button type="button" role="tab" data-lang="js" aria-selected="true">JavaScript</button>
+              <button type="button" role="tab" data-lang="react" aria-selected="false">React</button>
+              <button type="button" role="tab" data-lang="python" aria-selected="false">Python</button>
+              <button type="button" role="tab" data-lang="curl" aria-selected="false">cURL</button>
             </div>
-            <button type="button" class="copy-btn" data-copy-id="code-snippet">
-              <span class="copy-icon" aria-hidden="true"></span>
-              <span class="copy-label">Copiar</span>
-            </button>
+            <button type="button" class="copy-btn" data-copy-id="code-snippet"><span class="copy-label">Copiar</span></button>
           </div>
-          <pre class="docs-code" id="code-snippet"></pre>
+          <pre class="code-body" id="code-snippet"></pre>
         </div>
       </div>
     </section>
 
-    <!-- Chapter 5: Widget Studio -->
-    <section class="section" id="widget">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 class="section-title">Widget em uma linha</h2>
-            <p class="section-desc">
-              Leve uma história de Mato Grosso do Sul por dia para o seu portal ou blog com Shadow DOM isolado — zero conflito de estilos.
-            </p>
+    <!-- 5. Widget -->
+    <section class="sec widget-sec" id="widget" aria-labelledby="widget-title">
+      <div class="wrap widget-grid">
+        <div>
+          <h2 class="sec-title" id="widget-title">Uma história por dia no seu site</h2>
+          <p class="sec-desc">Cole uma linha e o widget aparece, isolado em Shadow DOM, sem brigar com o CSS da sua página.</p>
+
+          <div class="seg seg-lg" id="widget-theme" role="tablist" aria-label="Tema do widget">
+            <button type="button" role="tab" data-theme="light" aria-selected="true">Claro</button>
+            <button type="button" role="tab" data-theme="dark" aria-selected="false">Escuro</button>
           </div>
-          <div class="segmented" id="widget-theme-toggle" role="tablist" aria-label="Tema do widget">
-            <div class="segmented-pill" id="widget-theme-pill" aria-hidden="true"></div>
-            <button type="button" class="seg-btn" role="tab" data-theme="light" aria-selected="true">Tema claro</button>
-            <button type="button" class="seg-btn" role="tab" data-theme="dark" aria-selected="false">Tema escuro</button>
+
+          <div class="snip">
+            <div class="snip-bar"><span>script</span><button type="button" class="copy-btn" data-copy-id="widget-code"><span class="copy-label">Copiar</span></button></div>
+            <pre id="widget-code"></pre>
+          </div>
+          <div class="snip">
+            <div class="snip-bar"><span>iframe</span><button type="button" class="copy-btn" data-copy-id="iframe-code"><span class="copy-label">Copiar</span></button></div>
+            <pre id="iframe-code"></pre>
           </div>
         </div>
 
-        <div class="widget-layout">
-          <div class="widget-controls-panel">
-            <div class="snippet-group">
-              <span class="snippet-label">Via script (recomendado)</span>
-              <div class="code-block">
-                <div class="code-block-bar">
-                  <span>HTML · Shadow DOM</span>
-                  <button type="button" class="copy-btn" data-copy-id="widget-code">
-                    <span class="copy-icon" aria-hidden="true"></span>
-                    <span class="copy-label">Copiar</span>
-                  </button>
-                </div>
-                <pre id="widget-code">&lt;script src="https://capivara.meumsnews.com.br/widget.js" data-theme="light"&gt;&lt;/script&gt;</pre>
-              </div>
-            </div>
-
-            <div class="snippet-group">
-              <span class="snippet-label">Via iframe</span>
-              <div class="code-block">
-                <div class="code-block-bar">
-                  <span>HTML · Embed isolado</span>
-                  <button type="button" class="copy-btn" data-copy-id="iframe-code">
-                    <span class="copy-icon" aria-hidden="true"></span>
-                    <span class="copy-label">Copiar</span>
-                  </button>
-                </div>
-                <pre id="iframe-code">&lt;iframe src="https://capivara.meumsnews.com.br/embed?theme=light" width="100%" height="260" frameborder="0"&gt;&lt;/iframe&gt;</pre>
-              </div>
-            </div>
+        <div class="stage" id="widget-stage" data-theme="light">
+          <div class="stage-page" aria-hidden="true">
+            <span></span><span></span><span class="short"></span>
           </div>
-
-          <div class="widget-stage" id="widget-stage" data-stage-theme="light">
-            <div id="widget-preview-area"></div>
-            <span class="widget-stage-caption" id="widget-stage-caption">Prévia ao vivo · data-theme="light"</span>
+          <div id="widget-preview"></div>
+          <div class="stage-page" aria-hidden="true">
+            <span></span><span class="short"></span>
           </div>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <svg class="footer-symbol" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-          <path fill-rule="evenodd" d="M70 62C69 47 79 38 90 41C98 43 102 51 100 59C132 59 170 62 195 69C214 74 224 88 224 110C224 120 223 128 219 135L184 135C179 135 176 138 176 141.5C176 145 179 148 184 148L213 148C204 157 190 161 166 161C163 176 164 192 169 206C171 212 167 216 160 216L48 216C40 216 36 211 35 202C32 166 38 114 70 62ZM112 91C112 87.5 115.5 85 121 85L147 85C152.5 85 156 87.5 156 91C156 94.5 152.5 97 147 97L121 97C115.5 97 112 94.5 112 91ZM195 94A6.5 5.5 0 1 0 208 94A6.5 5.5 0 1 0 195 94Z"/>
-        </svg>
-        <div class="footer-copy">
-          <span class="footer-title">cAPIvara<span class="brand-ms">MS</span></span>
-          <p class="footer-note">
-            Feito por <strong>Victor</strong> (<a href="https://github.com/v1ktxrr" target="_blank" rel="noopener noreferrer">@v1ktxrr</a>), de Mato Grosso do Sul, como projeto pessoal e gratuito para manter viva a história do estado.
-          </p>
-          <span class="footer-coords">20°26'S 54°38'W · Campo Grande, MS · Licença MIT</span>
-        </div>
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <svg class="foot-mark" aria-hidden="true"><use href="#capy"/></svg>
+        <p>Feito por <strong>Victor</strong> (<a href="https://github.com/v1ktxrr" target="_blank" rel="noopener noreferrer">@v1ktxrr</a>), de Mato Grosso do Sul, para manter viva a história do estado. Código e textos sob licença MIT. Já alimenta o quadro <em>Papo de Capivara</em> no <a href="https://meumsnews.com.br" target="_blank" rel="noopener noreferrer">Meu MS News</a>.</p>
       </div>
-
-      <div class="footer-links">
-        <a href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">Repositório GitHub</a>
-        <a href="https://github.com/v1ktxrr/capivara-ms#como-contribuir" target="_blank" rel="noopener noreferrer">Contribuir</a>
-        <a href="https://meumsnews.com.br" target="_blank" rel="noopener noreferrer">Meu MS News</a>
+      <nav class="foot-links" aria-label="Links">
+        <a href="https://github.com/v1ktxrr/capivara-ms" target="_blank" rel="noopener noreferrer">Repositório</a>
+        <a href="https://github.com/v1ktxrr/capivara-ms#como-contribuir" target="_blank" rel="noopener noreferrer">Como contribuir</a>
+        <a href="https://github.com/v1ktxrr/capivara-ms/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">Licença MIT</a>
         <a href="/api/v1/today" target="_blank" rel="noopener noreferrer">/api/v1/today</a>
-        <a href="https://github.com/v1ktxrr/capivara-ms/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
-      </div>
+      </nav>
+      <p class="foot-coord">20°26′S 54°38′W, Campo Grande</p>
     </div>
   </footer>
 
-  <script>
-    (function () {
-      const ORIGIN = window.location.origin;
-
-      const ICON_COPY = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
-      const ICON_CHECK = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-      const ICON_EXTERNAL = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>';
-
-      document.querySelectorAll('.copy-btn .copy-icon').forEach((el) => {
-        el.innerHTML = ICON_COPY;
-      });
-
-      const baseEndpointText = document.getElementById('base-endpoint-text');
-      baseEndpointText.textContent = `${ORIGIN.replace(/^https?:\/\//, '')}/api/v1/today`;
-
-      function copyToClipboard(text, onSuccess) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
-        } else {
-          fallbackCopy(text, onSuccess);
-        }
-      }
-
-      function fallbackCopy(text, onSuccess) {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); onSuccess(); } catch (_) {}
-        document.body.removeChild(ta);
-      }
-
-      function triggerCopyFeedback(btn) {
-        const icon = btn.querySelector('.copy-icon');
-        const label = btn.querySelector('.copy-label');
-        btn.dataset.copied = 'true';
-        if (icon) icon.innerHTML = ICON_CHECK;
-        if (label) label.textContent = 'Copiado';
-        clearTimeout(btn._t);
-        btn._t = setTimeout(() => {
-          delete btn.dataset.copied;
-          if (icon) icon.innerHTML = ICON_COPY;
-          if (label) label.textContent = 'Copiar';
-        }, 1800);
-      }
-
-      const copyBaseBtn = document.getElementById('btn-copy-base');
-      copyBaseBtn.addEventListener('click', () => {
-        copyToClipboard(`${ORIGIN}/api/v1/today`, () => {
-          const state = copyBaseBtn.querySelector('.pill-state');
-          copyBaseBtn.dataset.copied = 'true';
-          state.innerHTML = ICON_CHECK;
-          clearTimeout(copyBaseBtn._t);
-          copyBaseBtn._t = setTimeout(() => {
-            delete copyBaseBtn.dataset.copied;
-            state.innerHTML = ICON_COPY;
-          }, 1800);
-        });
-      });
-
-      // =====================================================================
-      // Scroll clip-path reveal for photography ONLY (IntersectionObserver)
-      // =====================================================================
-      const revealEls = document.querySelectorAll('.reveal-photo');
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(
-          (entries, obs) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                obs.unobserve(entry.target);
-              }
-            });
-          },
-          { rootMargin: '0px 0px -60px 0px', threshold: 0.05 }
-        );
-        revealEls.forEach((el) => observer.observe(el));
-      } else {
-        revealEls.forEach((el) => el.classList.add('is-visible'));
-      }
-
-      // =====================================================================
-      // 1. Live Curiosity Specimen (Hero)
-      // =====================================================================
-      const specimenBody = document.getElementById('specimen-body');
-      const specimenMode = document.getElementById('specimen-mode');
-      const specimenDate = document.getElementById('specimen-date');
-      const specimenId = document.getElementById('specimen-id');
-      const specimenCat = document.getElementById('specimen-cat');
-      const specimenTitle = document.getElementById('specimen-title');
-      const specimenText = document.getElementById('specimen-text');
-      const specimenSource = document.getElementById('specimen-source');
-      const datePicker = document.getElementById('specimen-date-picker');
-
-      function formatBrDate(isoDate) {
-        if (!isoDate) return 'Acervo MS';
-        const parts = isoDate.split('-');
-        return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
-      }
-
-      function renderSpecimen(item, meta = {}, modeLabel = 'Curiosidade do dia') {
-        specimenBody.classList.add('is-swapping');
-        setTimeout(() => {
-          specimenMode.textContent = modeLabel;
-          specimenDate.textContent = meta.date ? formatBrDate(meta.date) : 'Acervo MS';
-          specimenId.textContent = `#${item.id}`;
-          specimenCat.textContent = item.categoria || 'geral';
-          specimenTitle.textContent = item.titulo;
-          specimenText.textContent = item.curiosidade;
-
-          specimenSource.innerHTML = '';
-          const prefix = document.createElement('span');
-          prefix.textContent = 'Fonte: ';
-          specimenSource.appendChild(prefix);
-
-          if (item.fonte_url) {
-            const link = document.createElement('a');
-            link.href = item.fonte_url;
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
-            link.textContent = item.fonte || 'Referência oficial';
-            link.insertAdjacentHTML('beforeend', ` ${ICON_EXTERNAL}`);
-            specimenSource.appendChild(link);
-          } else {
-            const txt = document.createElement('span');
-            txt.textContent = item.fonte || 'Tradição Popular de MS';
-            specimenSource.appendChild(txt);
-          }
-
-          if (meta.date && !datePicker.value) datePicker.value = meta.date;
-          requestAnimationFrame(() => specimenBody.classList.remove('is-swapping'));
-        }, 120);
-      }
-
-      function fetchSpecimen(url, modeLabel) {
-        fetch(url)
-          .then((res) => res.json())
-          .then((payload) => {
-            if (payload.success && payload.data) {
-              renderSpecimen(payload.data, payload.meta || {}, modeLabel);
-            }
-          })
-          .catch(() => {
-            specimenTitle.textContent = 'Não foi possível consultar a API';
-            specimenText.textContent = 'Verifique a conexão e tente novamente.';
-          });
-      }
-
-      document.getElementById('btn-today').addEventListener('click', () => {
-        fetchSpecimen('/api/v1/today', 'Curiosidade do dia');
-      });
-
-      document.getElementById('btn-random').addEventListener('click', () => {
-        fetchSpecimen('/api/v1/random', 'Curiosidade aleatória');
-      });
-
-      datePicker.addEventListener('change', () => {
-        if (!datePicker.value) return;
-        fetchSpecimen(`/api/v1/today?date=${datePicker.value}`, `Curiosidade de ${formatBrDate(datePicker.value)}`);
-      });
-
-      fetchSpecimen('/api/v1/today', 'Curiosidade do dia');
-
-      // =====================================================================
-      // 2. O Acervo Vivo (Categorias + Busca Instantânea + Photo Plates Bridge)
-      // =====================================================================
-      const categoryListEl = document.getElementById('category-list');
-      const archiveSearchEl = document.getElementById('archive-search');
-      const archiveListEl = document.getElementById('archive-list');
-      const explorerCountEl = document.getElementById('explorer-count');
-      const openPlaygroundBtn = document.getElementById('explorer-open-playground');
-
-      let explorerCategory = '';
-      let explorerQuery = '';
-      let currentExplorerUrl = '/api/v1/curiosities?limit=4';
-      let searchTimer = null;
-
-      function escapeHtml(str) {
-        return String(str)
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;');
-      }
-
-      function loadArchive() {
-        const params = new URLSearchParams();
-        params.set('limit', '4');
-        if (explorerCategory) params.set('categoria', explorerCategory);
-        if (explorerQuery) params.set('q', explorerQuery);
-        currentExplorerUrl = `/api/v1/curiosities?${params.toString()}`;
-
-        fetch(currentExplorerUrl)
-          .then((r) => r.json())
-          .then((payload) => {
-            if (!payload.success) return;
-            const total = payload.meta?.total ?? 0;
-            const shown = payload.data.length;
-            const filterDesc = [
-              explorerCategory ? `categoria "${explorerCategory}"` : null,
-              explorerQuery ? `busca "${explorerQuery}"` : null
-            ].filter(Boolean).join(' · ');
-
-            explorerCountEl.textContent = filterDesc
-              ? `${total} resultado${total === 1 ? '' : 's'} para ${filterDesc} (mostrando ${shown})`
-              : `${total} curiosidades no acervo (mostrando ${shown})`;
-
-            if (!shown) {
-              archiveListEl.innerHTML = `<div class="archive-empty">Nenhuma curiosidade encontrada para essa combinação. Tente outro termo ou limpe os filtros.</div>`;
-              return;
-            }
-
-            archiveListEl.innerHTML = payload.data.map((item) => `
-              <article class="archive-entry">
-                <div>
-                  <div class="archive-entry-head">
-                    <span class="archive-entry-cat">${escapeHtml(item.categoria)}</span>
-                    <span class="archive-entry-id">#${item.id}</span>
-                  </div>
-                  <h3 class="archive-entry-title">${escapeHtml(item.titulo)}</h3>
-                  <p class="archive-entry-text">${escapeHtml(item.curiosidade)}</p>
-                </div>
-                <div class="archive-entry-source">
-                  Fonte: ${
-                    item.fonte_url
-                      ? `<a href="${escapeHtml(item.fonte_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.fonte)}</a>`
-                      : escapeHtml(item.fonte || 'Acervo cAPIvaraMS')
-                  }
-                </div>
-              </article>
-            `).join('');
-          })
-          .catch(() => {});
-      }
-
-      function selectCategoryChip(slug) {
-        explorerCategory = slug;
-        document.querySelectorAll('.cat-chip').forEach((chip) => {
-          chip.classList.toggle('active', chip.dataset.slug === slug);
-        });
-        loadArchive();
-      }
-
-      fetch('/api/v1/stats')
-        .then((r) => r.json())
-        .then((d) => {
-          if (d.success && d.data && typeof d.data.total === 'number') {
-            document.getElementById('stat-total').textContent = d.data.total;
-          }
-        })
-        .catch(() => {});
-
-      fetch('/api/v1/categorias')
-        .then((r) => r.json())
-        .then((d) => {
-          if (!d.success || !Array.isArray(d.data)) return;
-          document.getElementById('stat-cats').textContent = d.data.length;
-          categoryListEl.innerHTML = '';
-
-          const allBtn = document.createElement('button');
-          allBtn.type = 'button';
-          allBtn.className = 'cat-chip active';
-          allBtn.dataset.slug = '';
-          allBtn.innerHTML = `<span>todas</span><span class="cat-count">${d.data.reduce((a, c) => a + c.total, 0)}</span>`;
-          allBtn.addEventListener('click', () => selectCategoryChip(''));
-          categoryListEl.appendChild(allBtn);
-
-          d.data.forEach((cat) => {
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'cat-chip';
-            btn.dataset.slug = cat.slug;
-            btn.innerHTML = `<span>${cat.slug}</span><span class="cat-count">${cat.total}</span>`;
-            btn.addEventListener('click', () => selectCategoryChip(cat.slug));
-            categoryListEl.appendChild(btn);
-          });
-        })
-        .catch(() => {});
-
-      // Keyboard-driven search: instant response without animation delay
-      archiveSearchEl.addEventListener('input', () => {
-        clearTimeout(searchTimer);
-        searchTimer = setTimeout(() => {
-          explorerQuery = archiveSearchEl.value.trim();
-          loadArchive();
-        }, 120);
-      });
-
-      // Clicking any of the 4 MS photographic plates filters the live archive & scrolls cleanly
-      document.querySelectorAll('.plate-card[data-explore-cat]').forEach((plate) => {
-        plate.addEventListener('click', () => {
-          const cat = plate.dataset.exploreCat;
-          explorerQuery = '';
-          archiveSearchEl.value = '';
-          selectCategoryChip(cat);
-          document.getElementById('acervo').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
-      });
-
-      openPlaygroundBtn.addEventListener('click', () => {
-        executePlayground(currentExplorerUrl);
-        document.getElementById('playground').scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-
-      loadArchive();
-
-      // =====================================================================
-      // 3. Interactive Playground (Dark Studio)
-      // =====================================================================
-      const endpointBtns = document.querySelectorAll('.endpoint-btn');
-      const customPathInput = document.getElementById('custom-path-input');
-      const customForm = document.getElementById('custom-request-form');
-      const consoleOutput = document.getElementById('console-output');
-      const httpStatusEl = document.getElementById('http-status');
-      const responseTimeEl = document.getElementById('response-time');
-      const responseTypeEl = document.getElementById('response-type');
-      const copyResponseBtn = document.getElementById('btn-copy-response');
-
-      let lastRawResponse = '';
-
-      function highlightJson(obj) {
-        const raw = JSON.stringify(obj, null, 2);
-        return escapeHtml(raw).replace(
-          /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,
-          (match) => {
-            if (/^"/.test(match)) {
-              if (/:$/.test(match)) {
-                return `<span class="syn-key">${match.slice(0, -1)}</span><span class="syn-punct">:</span>`;
-              }
-              return `<span class="syn-string">${match}</span>`;
-            }
-            if (/true|false|null/.test(match)) {
-              return `<span class="syn-bool">${match}</span>`;
-            }
-            return `<span class="syn-number">${match}</span>`;
-          }
-        );
-      }
-
-      function renderChatPreview(plainText) {
-        const lines = plainText.split('\n');
-        const titleLine = (lines[0] || '').replace(/^\*|\*$/g, '');
-        const bodyLines = [];
-        const metaLines = [];
-        lines.slice(1).forEach((line) => {
-          const trimmed = line.trim();
-          if (!trimmed) return;
-          if (trimmed.startsWith('📍') || trimmed.startsWith('🔗')) {
-            metaLines.push(trimmed);
-          } else {
-            bodyLines.push(trimmed);
-          }
-        });
-
-        consoleOutput.className = 'chat-preview-wrap';
-        consoleOutput.innerHTML = `
-          <span class="chat-preview-label">text/plain · prévia de mensagem (WhatsApp / Telegram)</span>
-          <div class="chat-bubble">
-            <strong>${escapeHtml(titleLine)}</strong>
-            ${bodyLines.map((l) => `<p>${escapeHtml(l)}</p>`).join('')}
-            ${metaLines.length ? `<span class="chat-meta">${metaLines.map(escapeHtml).join('<br>')}</span>` : ''}
-          </div>
-          <pre style="margin-top:8px; padding-top:12px; border-top:1px solid rgba(240,237,227,0.1); font-family:var(--font-mono); font-size:12px; color:var(--ink-on-dark-muted); white-space:pre-wrap;">${escapeHtml(plainText)}</pre>
-        `;
-      }
-
-      function executePlayground(rawPath) {
-        const path = rawPath.startsWith('/') ? rawPath : `/${rawPath}`;
-        customPathInput.value = path;
-        const start = performance.now();
-
-        fetch(path)
-          .then(async (res) => {
-            const elapsed = Math.max(1, Math.round(performance.now() - start));
-            const ct = (res.headers.get('content-type') || 'application/json').split(';')[0];
-            httpStatusEl.textContent = `${res.status} ${res.statusText || (res.ok ? 'OK' : 'ERR')}`;
-            httpStatusEl.dataset.error = res.ok ? 'false' : 'true';
-            responseTimeEl.textContent = `${elapsed} ms`;
-            responseTypeEl.textContent = ct;
-
-            const text = await res.text();
-            lastRawResponse = text;
-
-            if (ct.includes('text/plain')) {
-              renderChatPreview(text);
-            } else {
-              consoleOutput.className = 'console-body';
-              try {
-                consoleOutput.innerHTML = highlightJson(JSON.parse(text));
-              } catch (_) {
-                consoleOutput.textContent = text;
-              }
-            }
-          })
-          .catch((err) => {
-            httpStatusEl.textContent = 'ERR';
-            httpStatusEl.dataset.error = 'true';
-            responseTimeEl.textContent = '-- ms';
-            consoleOutput.className = 'console-body';
-            consoleOutput.textContent = `// Erro ao conectar: ${err.message}`;
-          });
-      }
-
-      endpointBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          endpointBtns.forEach((b) => {
-            b.classList.remove('active');
-            b.setAttribute('aria-selected', 'false');
-          });
-          btn.classList.add('active');
-          btn.setAttribute('aria-selected', 'true');
-          executePlayground(btn.dataset.url);
-        });
-      });
-
-      customForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        executePlayground(customPathInput.value.trim() || '/api/v1/today');
-      });
-
-      copyResponseBtn.addEventListener('click', () => {
-        if (!lastRawResponse) return;
-        copyToClipboard(lastRawResponse, () => triggerCopyFeedback(copyResponseBtn));
-      });
-
-      executePlayground('/api/v1/today');
-
-      // =====================================================================
-      // 4. Widget Studio
-      // =====================================================================
-      const widgetToggle = document.getElementById('widget-theme-toggle');
-      const widgetPill = document.getElementById('widget-theme-pill');
-      const widgetBtns = widgetToggle.querySelectorAll('.seg-btn');
-      const widgetStage = document.getElementById('widget-stage');
-      const widgetCaption = document.getElementById('widget-stage-caption');
-      const widgetPreviewArea = document.getElementById('widget-preview-area');
-      const widgetCodeEl = document.getElementById('widget-code');
-      const iframeCodeEl = document.getElementById('iframe-code');
-
-      function positionPill(pill, activeBtn) {
-        if (!activeBtn) return;
-        pill.style.width = `${activeBtn.offsetWidth}px`;
-        pill.style.transform = `translateX(${activeBtn.offsetLeft - 3}px)`;
-      }
-
-      function mountWidgetPreview(theme) {
-        widgetStage.dataset.stageTheme = theme;
-        widgetCaption.textContent = `Prévia ao vivo · data-theme="${theme}"`;
-        widgetCodeEl.textContent = `<script src="${ORIGIN}/widget.js" data-theme="${theme}"><\/script>`;
-        iframeCodeEl.textContent = `<iframe src="${ORIGIN}/embed?theme=${theme}" width="100%" height="260" frameborder="0"></iframe>`;
-
-        widgetPreviewArea.innerHTML = '';
-        const mount = document.createElement('div');
-        mount.id = 'widget-live-mount';
-        mount.style.width = '100%';
-        mount.style.maxWidth = '480px';
-        widgetPreviewArea.appendChild(mount);
-
-        const s = document.createElement('script');
-        s.src = `/widget.js?t=${Date.now()}`;
-        s.setAttribute('data-container', '#widget-live-mount');
-        s.setAttribute('data-theme', theme);
-        widgetPreviewArea.appendChild(s);
-      }
-
-      widgetBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          widgetBtns.forEach((b) => b.setAttribute('aria-selected', 'false'));
-          btn.setAttribute('aria-selected', 'true');
-          positionPill(widgetPill, btn);
-          mountWidgetPreview(btn.dataset.theme);
-        });
-      });
-
-      // =====================================================================
-      // 5. Integration Code Snippets
-      // =====================================================================
-      const snippets = {
-        js: `// Buscar a Curiosidade do Dia (sem chave, CORS liberado)
-const res = await fetch('${ORIGIN}/api/v1/today');
-const { data, meta } = await res.json();
-
-console.log(meta.date, data.categoria);
-console.log(data.titulo);
-console.log(data.curiosidade);`,
-
-        react: `import { useEffect, useState } from 'react';
-
-export function CuriosidadeMS() {
-  const [item, setItem] = useState(null);
-
-  useEffect(() => {
-    fetch('${ORIGIN}/api/v1/today')
-      .then((res) => res.json())
-      .then((payload) => setItem(payload.data));
-  }, []);
-
-  if (!item) return null;
-
-  return (
-    <article>
-      <span>{item.categoria}</span>
-      <h3>{item.titulo}</h3>
-      <p>{item.curiosidade}</p>
-      <small>Fonte: {item.fonte}</small>
-    </article>
-  );
-}`,
-
-        python: `import requests
-
-res = requests.get('${ORIGIN}/api/v1/today', timeout=10)
-res.raise_for_status()
-item = res.json()['data']
-
-print(f"[{item['categoria']}] {item['titulo']}")
-print(item['curiosidade'])
-print(f"Fonte: {item['fonte']}")`,
-
-        curl: `# Curiosidade do dia (JSON)
-curl "${ORIGIN}/api/v1/today"
-
-# Mensagem pronta para WhatsApp / Telegram (text/plain)
-curl "${ORIGIN}/api/v1/today?format=text"
-
-# Filtrar por categoria e termo sem acento
-curl "${ORIGIN}/api/v1/curiosities?categoria=gastronomia&q=soba"`
-      };
-
-      const tabTrack = document.getElementById('code-tabs');
-      const tabIndicator = document.getElementById('code-tab-indicator');
-      const tabBtns = tabTrack.querySelectorAll('.tab-btn');
-      const codeSnippetEl = document.getElementById('code-snippet');
-
-      function positionTabIndicator(activeBtn) {
-        if (!activeBtn) return;
-        tabIndicator.style.width = `${activeBtn.offsetWidth}px`;
-        tabIndicator.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
-      }
-
-      function selectSnippetTab(btn) {
-        tabBtns.forEach((b) => b.setAttribute('aria-selected', 'false'));
-        btn.setAttribute('aria-selected', 'true');
-        positionTabIndicator(btn);
-        codeSnippetEl.textContent = snippets[btn.dataset.lang] || '';
-      }
-
-      tabBtns.forEach((btn) => {
-        btn.addEventListener('click', () => selectSnippetTab(btn));
-      });
-
-      document.querySelectorAll('.copy-btn[data-copy-id]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const target = document.getElementById(btn.dataset.copyId);
-          if (!target) return;
-          copyToClipboard(target.textContent, () => triggerCopyFeedback(btn));
-        });
-      });
-
-      function syncIndicators() {
-        positionPill(widgetPill, widgetToggle.querySelector('.seg-btn[aria-selected="true"]'));
-        positionTabIndicator(tabTrack.querySelector('.tab-btn[aria-selected="true"]'));
-      }
-
-      selectSnippetTab(tabTrack.querySelector('.tab-btn[aria-selected="true"]'));
-      mountWidgetPreview('light');
-      syncIndicators();
-      window.addEventListener('resize', syncIndicators);
-      if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(syncIndicators);
-      }
-    })();
-  </script>
+  <script src="/app.js?v=6" defer></script>
 </body>
 </html>
