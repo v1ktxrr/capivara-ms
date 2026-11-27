@@ -2680,5 +2680,525 @@
     "fonte": "Correio do Estado",
     "fonte_url": "https://correiodoestado.com.br/esportes/2024/09/08/atletas-de-ms-conquistaram-5-medalhas-para-o-brasil-nas-paralimpiadas.html",
     "categoria": "cultura"
+  },
+  {
+    "id": 506,
+    "titulo": "A capital nacional da genética avícola fica em MS",
+    "curiosidade": "A 198 km de Campo Grande, Água Clara recebeu por lei estadual o título de Capital Nacional da Genética Avícola. A cidade abriga o maior complexo produtor de matrizes de frango de corte do Brasil.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/economia/lei-da-a-agua-clara-titulo-de-capital-nacional-da-genetica-avicola",
+    "categoria": "economia"
+  },
+  {
+    "id": 507,
+    "titulo": "Alcinópolis nasceu de uma escola de fazenda",
+    "curiosidade": "Em 1965, o fazendeiro Adolfo Alves Carneiro, da Fazenda Bananal, contratou a professora Romilda para ensinar os filhos dele e dos empregados. Meses depois ela casou com o filho mais velho, Alcino, e nos anos 1970 o casal pediu à prefeitura de Coxim a primeira escola primária da região, origem do município.",
+    "fonte": "Prefeitura de Alcinópolis",
+    "fonte_url": "https://www.alcinopolis.ms.gov.br/site/nossa-cidade/historia/",
+    "categoria": "historia"
+  },
+  {
+    "id": 508,
+    "titulo": "A Cidade Crepúsculo do sul sul-mato-grossense",
+    "curiosidade": "Localizada no sul de Mato Grosso do Sul, Amambai é conhecida como Cidade Crepúsculo por ter um dos mais belos e deslumbrantes pores do sol do estado, fama que atrai a atenção de quem viaja pelo interior.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/cidade-com-o-melhor-por-do-sol-de-ms-completa-67-anos-nesta-segunda",
+    "categoria": "turismo"
+  },
+  {
+    "id": 509,
+    "titulo": "Um prédio de 1872 que sobrevive no centro de Anastácio",
+    "curiosidade": "Na Avenida Manoel Murtinho, em Anastácio, ainda resiste uma construção datada de 1872. A obra foi erguida a pedido de Vicente Anastácio, o imigrante italiano que acabou batizando o próprio município.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/arquitetura-23-08-2011-08/construcao-de-1872-a-pedido-de-pioneiro-se-une-a-historia-de-cidade",
+    "categoria": "historia"
+  },
+  {
+    "id": 510,
+    "titulo": "Anaurilândia tem esse nome por causa de uma esposa",
+    "curiosidade": "O nome de Anaurilândia veio de uma homenagem afetiva na época da colonização. A antiga Vila Água Amarela foi batizada em tributo a Anaurelíssia Gonzáles, esposa do fundador do povoado, Ciriaco Gonzáles.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Anauril%C3%A2ndia",
+    "categoria": "historia"
+  },
+  {
+    "id": 511,
+    "titulo": "Angélica começou como um porto no Rio Ivinhema",
+    "curiosidade": "Antes de conquistar autonomia de Dourados em 13 de maio de 1976, Angélica nasceu em meados dos anos 1950 como o povoado de Porto Angélica, às margens do Rio Ivinhema, tornando-se distrito em 1963.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Ang%C3%A9lica_(Mato_Grosso_do_Sul)",
+    "categoria": "historia"
+  },
+  {
+    "id": 512,
+    "titulo": "Quinze soldados contra trezentos na fronteira de MS",
+    "curiosidade": "Em 1864, na Colônia Militar dos Dourados, em Antônio João, o tenente Antônio João Ribeiro evacuou os civis e enfrentou cerca de 300 paraguaios com apenas 15 homens sem artilharia, morrendo em combate.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Col%C3%B4nia_Militar_dos_Dourados",
+    "categoria": "historia"
+  },
+  {
+    "id": 513,
+    "titulo": "O distrito que trocou de nome pelo herói da guerra",
+    "curiosidade": "O município de Antônio João começou nos anos 1930 na localidade chamada Cabeceira do Bugre e virou distrito em 1948 com o nome do pioneiro Eugênio Penzo, sendo rebatizado só em 1964.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Ant%C3%B4nio_Jo%C3%A3o",
+    "categoria": "historia"
+  },
+  {
+    "id": 514,
+    "titulo": "A terra dos 60 dias apaixonado antes era rota de gado",
+    "curiosidade": "Aparecida do Taboado ficou conhecida como a terra dos 60 dias apaixonado por causa de uma música de Chitãozinho e Xororó. Antes disso, a região era passagem obrigatória do gado que seguia para as cidades paulistas de Barretos e São José do Rio Preto.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/aparecida-do-taboado-e-amambai-comemoram-aniversario",
+    "categoria": "cultura"
+  },
+  {
+    "id": 515,
+    "titulo": "O mirante de MS que custa só a gasolina",
+    "curiosidade": "A cerca de 150 km de Campo Grande, o Morro do Paxixi fica em Camisão, distrito de Aquidauana. Só os últimos 500 metros são a pé e o único gasto é com a gasolina. O mirante virou cenário de ensaios fotográficos, como de gestante e de aniversário de casamento.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/mais-acessivel-morro-do-paxixi-segue-como-point-dos-loucos-por-paisagem",
+    "categoria": "turismo"
+  },
+  {
+    "id": 516,
+    "titulo": "A estrada-parque que segue o Rio Aquidauana por 42,5 km",
+    "curiosidade": "Com mais de 10 mil hectares protegidos, a APA Estrada Parque de Piraputanga percorre 42,5 km ligando Aquidauana a Dois Irmãos do Buriti. O trajeto acompanha o Rio Aquidauana entre morros e cachoeiras.",
+    "fonte": "Imasul",
+    "fonte_url": "https://www.imasul.ms.gov.br/apa-estrada-parque-de-piraputanga/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 517,
+    "titulo": "A cidade de fronteira que mudou de nome e de sede",
+    "curiosidade": "Aral Moreira fez parte de Ponta Porã até 1976. O primeiro nome do município foi Rio Verde do Sul, com sede em Vila Caú, e depois a sede foi transferida para a ex-Vila Fronteira Rica. O nome atual homenageia o médico e deputado estadual Aral Moreira.",
+    "fonte": "Prefeitura de Aral Moreira",
+    "fonte_url": "https://aralmoreira.ms.gov.br/historia/",
+    "categoria": "historia"
+  },
+  {
+    "id": 518,
+    "titulo": "Goianos trouxeram a fé de Trindade para Bandeirantes",
+    "curiosidade": "Em 1883, famílias de Rio Verde (GO) lideradas pelo médico Jerônimo Pereira Maia se instalaram às margens do Rio Cervo, na atual Bandeirantes, marcando a região com a tradição religiosa do Santuário de Trindade.",
+    "fonte": "Câmara Municipal de Bandeirantes",
+    "fonte_url": "https://camarabandeirantes.ms.gov.br/historia-do-municipio/",
+    "categoria": "historia"
+  },
+  {
+    "id": 519,
+    "titulo": "Bataguassu ganhou o título de Morada dos Tucunarés",
+    "curiosidade": "Na divisa entre Mato Grosso do Sul e São Paulo, Bataguassu carrega o apelido de Morada dos Tucunarés. A fama vem da grande quantidade desse peixe esportivo encontrada nos rios que cortam o município.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/morada-dos-tucunares-bataguassu-completa-67-anos-nesta-sexta-feira",
+    "categoria": "turismo"
+  },
+  {
+    "id": 520,
+    "titulo": "Por que Batayporã se escreve com Y e não com I",
+    "curiosidade": "Em Batayporã, o mapa oficial do IBGE teve de respeitar a letra Y no lugar do I por força da lei municipal. Em guarani, Y significa água, transformando o nome da cidade em Água Boa do Bata.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/consumo/ibge-padroniza-nomes-dos-municipios-e-muda-o-que-esta-no-mapa",
+    "categoria": "geografia"
+  },
+  {
+    "id": 521,
+    "titulo": "Três mil soldados batalharam às margens do Rio Apa",
+    "curiosidade": "Em 11 de maio de 1867, a região de Bela Vista foi palco da Batalha de Nhandipá, considerada o maior combate campal de Mato Grosso na Guerra do Paraguai. Cerca de 3 mil homens se enfrentaram após a travessia do Rio Apa.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Batalha_de_Nhandip%C3%A1",
+    "categoria": "historia"
+  },
+  {
+    "id": 522,
+    "titulo": "Um córrego de só 400 metros protegido por lei em MS",
+    "curiosidade": "Nascido na Serra da Bodoquena, o Rio Salobra forma mais de 40 cachoeiras e tem pesca proibida por lei estadual. A proteção se estende ao seu afluente Córrego Azul, mesmo ele tendo apenas 400 metros de extensão.",
+    "fonte": "Imasul",
+    "fonte_url": "https://www.imasul.ms.gov.br/lei-ratifica-proibicao-de-pesca-e-restringe-transito-de-barcos-no-rio-salobra-e-corrego-azul/",
+    "categoria": "geografia"
+  },
+  {
+    "id": 523,
+    "titulo": "As rochas que crescem debaixo d'água em Bonito",
+    "curiosidade": "Na Nascente Azul, em Bonito, as cachoeiras escorrem sobre tufas calcárias. São rochas porosas formadas em temperatura ambiente quando o carbonato de cálcio da água corrente vai se depositando e endurecendo.",
+    "fonte": "Nascente Azul",
+    "fonte_url": "https://nascenteazul.com.br/tufas-calcarias-em-bonito-ms/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 524,
+    "titulo": "Cones de quase 8 metros escondidos em gruta de Bonito",
+    "curiosidade": "A 35 km do centro de Bonito, a Gruta do Mimoso guarda um cenário submerso raro para mergulho e flutuação. Além de estalactites, o interior revela o Salão de Cones, com formações calcárias de quase oito metros.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/com-cavernas-inexploradas-mergulhadores-decidem-criar-roteiro-novo-em-bonito",
+    "categoria": "turismo"
+  },
+  {
+    "id": 525,
+    "titulo": "O Tamboril da rodovia MS-395 virou patrimônio por lei",
+    "curiosidade": "Às margens da rodovia MS-395, em Brasilândia, uma árvore Tamboril foi tombada em 2007 pela Lei Municipal nº 2.186. O reconhecimento vale pelo seu valor natural, botânico, ecológico e histórico, e a árvore é referência paisagística da região.",
+    "fonte": "Prefeitura de Brasilândia",
+    "fonte_url": "https://www.brasilandia.ms.gov.br/portal/turismo/0/9/6493/arvore-tamboril-localizada-na-margem-da-ms-395",
+    "categoria": "flora"
+  },
+  {
+    "id": 526,
+    "titulo": "Onde as expedições carregavam canoas por terra em MS",
+    "curiosidade": "Nos tempos coloniais, Camapuã era conhecida como varadouro, o ponto que separa as águas das bacias do Paraná e do Paraguai. Os viajantes que subiam o rio Pardo levavam canoas e carga em carretões de bois por cerca de 18 km, até as águas mais altas do rio Coxim.",
+    "fonte": "Diário MS News",
+    "fonte_url": "https://diariomsnews.com.br/noticias/aspectos-historicos-da-regiao-de-camapua-ms/",
+    "categoria": "historia"
+  },
+  {
+    "id": 527,
+    "titulo": "O casarão de Campo Grande com telhado de ardósia italiana",
+    "curiosidade": "A Morada dos Baís, concluída em 1918 em Campo Grande, foi um dos primeiros sobrados da cidade e o primeiro edificado em alvenaria. O telhado original usava telhas de ardósia de 40 x 40 centímetros vindas da Itália.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Morada_dos_Ba%C3%ADs",
+    "categoria": "historia"
+  },
+  {
+    "id": 528,
+    "titulo": "Caracol faz parte da porta de entrada da Rota Bioceânica",
+    "curiosidade": "No sudoeste do estado, Caracol integra o roteiro das cidades consideradas porta de entrada da Rota Bioceânica em MS, ligando Sidrolândia, Nioaque, Jardim e Bonito até Porto Murtinho.",
+    "fonte": "Prefeitura de Caracol",
+    "fonte_url": "https://pmcaracol.ms.gov.br/2026/02/caravana-motorhome-bioceanica-e-sucesso-de-interacao-e-socializacao-em-caracol/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 529,
+    "titulo": "Sertão dos Garcias virou Cassilândia por um apelido",
+    "curiosidade": "Fundada em 1930 com o nome de Sertão dos Garcias, Cassilândia mudou de batismo antes de se emancipar em 1954. A cidade passou a homenagear o mineiro Joaquim Balduíno, conhecido pelo apelido de Cassinha.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/brasil/cidades/cassilandia-completa-hoje-72-anos-de-emancipacao",
+    "categoria": "historia"
+  },
+  {
+    "id": 530,
+    "titulo": "O gaúcho que voou sozinho para fundar Chapadão do Sul",
+    "curiosidade": "O fundador de Chapadão do Sul, Júlio Alves Martins, era apaixonado por aviação e chegou às terras onde ergueu o povoado pilotando sozinho em 1972. Seu avião está exposto na divisa com Costa Rica.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/morre-aos-91-gaucho-que-voou-sozinho-a-ms-para-fundar-chapadao-do-sul",
+    "categoria": "historia"
+  },
+  {
+    "id": 531,
+    "titulo": "A rota mística de MS a 100 km da capital",
+    "curiosidade": "A cerca de 100 km de Campo Grande, Corguinho tem como atrativo mais famoso a Cidade Zigurats. Relatórios do Ministério do Turismo classificam pontos da região como místicos e de natureza, e o passeio mistura balneários de rio, como a Ponte de Pedra, com a vegetação do Cerrado.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/quer-viajar-hora-de-contemplar-rota-mistica-com-natureza-chegou",
+    "categoria": "turismo"
+  },
+  {
+    "id": 532,
+    "titulo": "Coronel Sapucaia nasceu como Campo que Brilha",
+    "curiosidade": "Os registros da história de Coronel Sapucaia remontam a 1889, quando a Companhia Mate Laranjeira foi autorizada a explorar erva-mate. O nome original, Nhu-Verá, é de origem guarani e significa Campo que Brilha, por causa dos campos que brilhavam ao reflexo do sol.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/coronel-sapucaia-comemora-38-anos-de-emancipacao-nesta-quarta-feira",
+    "categoria": "historia"
+  },
+  {
+    "id": 533,
+    "titulo": "Três moedas e três idiomas na mesma avenida de fronteira",
+    "curiosidade": "Separada da paraguaia Capitán Bado apenas por uma rua, Coronel Sapucaia tem um cotidiano binacional intenso. No comércio da cidade circulam três moedas diferentes e a população fala três idiomas.",
+    "fonte": "G1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2022/11/02/coronel-sapucaia-tem-rua-que-divide-com-paraguai-3-moedas-correntes-e-ja-foi-cidade-mais-violenta-do-brasil.ghtml",
+    "categoria": "geografia"
+  },
+  {
+    "id": 534,
+    "titulo": "Fóssil de Corumbá tinha armadura de 500 milhões de anos",
+    "curiosidade": "A Corumbella werneri, animal marinho do período Ediacarano, teve o primeiro espécime achado na região de Corumbá nos anos 1970. Seu corpo tinha placas sobrepostas, parecidas com as armaduras de cavaleiros medievais. A matéria aponta mais de 500 milhões de anos.",
+    "fonte": "Agência FAPESP",
+    "fonte_url": "https://agencia.fapesp.br/fossil-de-animal-articulado-com-mais-de-500-milhoes-de-anos-pode-mudar-o-modo-de-entender-a-evolucao/40736",
+    "categoria": "fauna"
+  },
+  {
+    "id": 535,
+    "titulo": "A lagoa de Costa Rica onde ninguém consegue afundar",
+    "curiosidade": "Localizada numa fazenda a 35 km de Costa Rica, a Lagoa Água Santa tem um lençol freático tão forte que mantém os banhistas na superfície sem afundar. A água ainda reage a palmas e a areia soa como cuíca.",
+    "fonte": "G1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2022/11/05/agua-santa-lagoa-misteriosa-do-ms-onde-nenhum-banhista-corre-risco-de-afundar.ghtml",
+    "categoria": "turismo"
+  },
+  {
+    "id": 536,
+    "titulo": "Cupinzeiros que brilham no escuro perto de Costa Rica",
+    "curiosidade": "Com 133 mil hectares na divisa de Mato Grosso do Sul e Goiás, a 47 km do centro de Costa Rica, o Parque Nacional das Emas exibe um fenômeno natural raro, restrito ao Brasil: pontos de luz esverdeada irradiam de dentro dos cupinzeiros.",
+    "fonte": "Prefeitura de Costa Rica",
+    "fonte_url": "https://www.costarica.ms.gov.br/portal/turismo/0/9/6/parque-nacional-das-emas",
+    "categoria": "turismo"
+  },
+  {
+    "id": 537,
+    "titulo": "300 pioneiros abriram a Cidade de Deodato em 1956",
+    "curiosidade": "Em 20 de maio de 1956, trezentos homens liderados por pioneiros corajosos iniciaram a ocupação da região da 11ª Linha, em meio à mata fechada. O nome Deodápolis une Deoda, de Deodato, ao grego pólis, e significa A Cidade de Deodato.",
+    "fonte": "Prefeitura de Deodápolis",
+    "fonte_url": "https://www.deodapolis.ms.gov.br/sobre/",
+    "categoria": "historia"
+  },
+  {
+    "id": 538,
+    "titulo": "O menor município de MS em território tem só 280 km²",
+    "curiosidade": "Com apenas 280,457 km² de área, Douradina é o menor município em extensão territorial de Mato Grosso do Sul. Foi fundada em 1956 dentro do antigo Núcleo Colonial de Dourados e emancipada em 1980.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Douradina_(Mato_Grosso_do_Sul)",
+    "categoria": "geografia"
+  },
+  {
+    "id": 539,
+    "titulo": "A Usina Velha de Dourados, de 1949, virou ponto turístico",
+    "curiosidade": "Quando Dourados ainda pertencia a Ponta Porã, em 1949, foi erguida a Usina Filinto Müller a lenha e diesel, oferecendo até serraria e carpintaria. Tombada em 1991, a Usina Velha virou atração turística.",
+    "fonte": "G1 MS",
+    "fonte_url": "https://g1.globo.com/mato-grosso-do-sul/noticia/2015/12/construida-em-1949-usina-velha-em-dourados-ms-vira-ponto-turistico.html",
+    "categoria": "turismo"
+  },
+  {
+    "id": 540,
+    "titulo": "Lotes em forma de colmeia apelidaram Fátima do Sul",
+    "curiosidade": "Fátima do Sul ganhou o apelido de Cidade Favo de Mel por causa do desenho de sua zona rural. As terras foram divididas em lotes regulares de 30 hectares com linhas e travessões que lembram uma colmeia.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/cidades/interior/favo-de-mel-fatima-do-sul-comemora-58-anos-nesta-sexta-feira",
+    "categoria": "geografia"
+  },
+  {
+    "id": 541,
+    "titulo": "A menor cidade de MS tem menos de 1 morador por km²",
+    "curiosidade": "Segundo o Censo 2022 do IBGE, Figueirão é o município menos populoso de Mato Grosso do Sul, com 3.539 habitantes. Como seu território soma 4.914,78 km², há menos de uma pessoa por quilômetro quadrado.",
+    "fonte": "G1 MS",
+    "fonte_url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2023/06/28/censo-do-ibge-conheca-figueirao-a-cidade-menos-populosa-de-ms.ghtml",
+    "categoria": "geografia"
+  },
+  {
+    "id": 542,
+    "titulo": "Vila Glória nasceu da Colônia Agrícola nos anos 1950",
+    "curiosidade": "Glória de Dourados começou como Vila Glória na década de 1950, impulsionada pela Colônia Agrícola Nacional de Dourados. Virou distrito em 1958 e conquistou sua emancipação em 11 de novembro de 1963.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Gl%C3%B3ria_de_Dourados",
+    "categoria": "historia"
+  },
+  {
+    "id": 543,
+    "titulo": "50 mil hectares entre dois rios formaram Itaporã",
+    "curiosidade": "A colonização de Itaporã começou nos anos 1930, quando o governo destinou 50 mil hectares entre os rios Brilhante e Panambi para a colônia de Dourados. Em tupi, seu nome significa pedra bonita.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Itapor%C3%A3",
+    "categoria": "historia"
+  },
+  {
+    "id": 544,
+    "titulo": "A Prainha asfaltada que atrai turistas no Cone Sul",
+    "curiosidade": "A Praia da Amizade, a Prainha de Itaquiraí, fica à margem direita do Rio Paraná, a cerca de 20 km da área urbana, por trajeto totalmente pavimentado. É um dos principais destinos turísticos de MS e recebe visitantes de toda a região Cone Sul.",
+    "fonte": "Prefeitura de Itaquiraí",
+    "fonte_url": "https://www.itaquirai.ms.gov.br/noticias/desenvolvimento-economico/prainha-de-itaquirai-se-consolida-como-um-dos-principais-destinos-turistico-de-ms",
+    "categoria": "turismo"
+  },
+  {
+    "id": 545,
+    "titulo": "Roteiro de até 7 dias explora Mata Atlântica em MS",
+    "curiosidade": "Na região do Vale das Águas, que inclui Ivinhema e outros sete municípios do sudeste de MS, foi criado um roteiro de 5 a 7 dias para observar aves e cruzar remanescentes de Mata Atlântica até de caiaque.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-b/diversao/ms-tem-rota-para-mergulhar-na-mata-atlantica-ate-com-caiaque",
+    "categoria": "turismo"
+  },
+  {
+    "id": 546,
+    "titulo": "Entre o Iguatemi e o Paraná, Japorã quer dizer bonito",
+    "curiosidade": "Japorã foi fundada entre 1953 e 1954 por famílias vindas do interior paulista, no extremo sul de MS. O Rio Iguatemi margeia suas terras e, com vários córregos, alimenta o Rio Paraná. O nome vem do tupi-guarani e significa aquele que é bonito.",
+    "fonte": "Prefeitura de Japorã",
+    "fonte_url": "https://japora.ms.gov.br/cidade",
+    "categoria": "geografia"
+  },
+  {
+    "id": 547,
+    "titulo": "Mineiro de Salinas fundou quilombo em Jaraguari em 1890",
+    "curiosidade": "Por volta de 1890, o ex-escravizado Dionísio veio de Salinas (MG) e se instalou em Jaraguari com a esposa e as nove filhas, atraído por muitas nascentes de água. Ali nasceu a comunidade quilombola Furnas de Dionísio.",
+    "fonte": "SEC MS",
+    "fonte_url": "https://www.sec.ms.gov.br/festa-e-falas-potentes-marcam-15-anos-do-reconhecimento-de-furnas-de-dionisio-como-territorio-quilombola/",
+    "categoria": "historia"
+  },
+  {
+    "id": 548,
+    "titulo": "Antes de Juti, o povoado se chamava Santa Luzia",
+    "curiosidade": "A ocupação de Juti começou entre o fim do século XIX e o início do XX, quando se formou o povoado de Santa Luzia. A lei estadual nº 800, de 14 de dezembro de 1987, elevou Juti a município, desmembrado de Caarapó.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Juti",
+    "categoria": "historia"
+  },
+  {
+    "id": 549,
+    "titulo": "Ladário abriga a 1ª unidade de uso sustentável do Pantanal",
+    "curiosidade": "Criada em outubro de 2010 à beira do Rio Paraguai, a APA Baía Negra soma quase 6 mil hectares em Ladário. Ela foi a primeira Unidade de Conservação de Uso Sustentável do Pantanal voltada a moradores tradicionais.",
+    "fonte": "Ecoa",
+    "fonte_url": "https://ecoa.org.br/apa-baia-negra/",
+    "categoria": "turismo"
+  },
+  {
+    "id": 550,
+    "titulo": "Laguna Carapã recebeu o nome de uma lagoa torta",
+    "curiosidade": "O nome de Laguna Carapã tem origem na língua guarani e significa lagoa torta. Ele faz referência a uma grande lagoa que existia na região na época da colonização.",
+    "fonte": "Wikipedia",
+    "fonte_url": "https://pt.wikipedia.org/wiki/Laguna_Carap%C3%A3",
+    "categoria": "geografia"
+  },
+  {
+    "id": 551,
+    "titulo": "A figueira símbolo de Maracaju na verdade é seringueira",
+    "curiosidade": "A árvore da Rotatória da Figueira, em Maracaju, é conhecida pela população como figueira, mas segundo o órgão de turismo do município ela é, na verdade, uma seringueira.",
+    "fonte": "Turismo Maracaju",
+    "fonte_url": "https://turismo.maracaju.ms.gov.br/turismo/rotatoria-da-figueira/724",
+    "categoria": "flora"
+  },
+  {
+    "id": 552,
+    "titulo": "Palmeira dada como extinta no Brasil reapareceu no Chaco",
+    "curiosidade": "Pesquisadores da Embrapa Pantanal e da UFMS encontraram em Porto Murtinho exemplares da palmeira Trithrinax schizophylla, a carandilla. Considerada extinta no Brasil, ela teve ali seu primeiro registro comprovado.",
+    "fonte": "Embrapa",
+    "fonte_url": "https://www.embrapa.br/agencia-de-noticias-embrapa/busca-de-noticias/-/noticia/17319538/palmeira-considerada-extinta-no-brasil-e-encontrada-na-regiao-do-chaco",
+    "categoria": "flora"
+  },
+  {
+    "id": 553,
+    "titulo": "Plantas carnívoras aquáticas vivem na Estrada Parque",
+    "curiosidade": "Um estudo publicado na revista Hoehnea listou 22 espécies de Lentibulariaceae, família de plantas carnívoras aquáticas, no Pantanal. Só na Estrada Parque os botânicos encontraram quatro espécies do gênero Utricularia.",
+    "fonte": "SciELO / Hoehnea",
+    "fonte_url": "https://www.scielo.br/j/hoehnea/a/QS3TFz4HxbhwRrF5qjfMgFQ/?lang=pt",
+    "categoria": "flora"
+  },
+  {
+    "id": 554,
+    "titulo": "Cacto e bromélia prosperam no ferro árido do Urucum",
+    "curiosidade": "No Maciço do Urucum, em Corumbá, as bancadas lateríticas são marcadas pela aridez, muito ferro, pouco solo e pouca água. É ali que vivem duas plantas raras: a bromélia Deuterocohnia meziana e o cacto Discocactus ferricola.",
+    "fonte": "Ecoa",
+    "fonte_url": "https://ecoa.org.br/a-vida-que-brota-na-aridez-do-macico-do-urucum-no-pantanal/",
+    "categoria": "flora"
+  },
+  {
+    "id": 555,
+    "titulo": "O ipê-caraíba do Pantanal entrou na lista de ameaçadas",
+    "curiosidade": "Árvore símbolo das floradas amarelas pantaneiras, o paratudo (Tabebuia aurea) entrou na categoria em perigo da lista nacional de espécies ameaçadas do Ministério do Meio Ambiente, onde o baru ficou como vulnerável.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/ipe-que-colore-o-pantanal-entra-na-lista-de-plantas-ameacadas-de-extincao",
+    "categoria": "flora"
+  },
+  {
+    "id": 556,
+    "titulo": "Duas plantas do Cerrado seguem em perigo em MS",
+    "curiosidade": "Na atualização da lista oficial de plantas ameaçadas publicada pelo Ministério do Meio Ambiente, duas espécies nativas seguem na categoria em perigo em Mato Grosso do Sul: a catuaba-do-cerrado e a Aspilia grazielae.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/ipe-que-colore-o-pantanal-entra-na-lista-de-plantas-ameacadas-de-extincao",
+    "categoria": "flora"
+  },
+  {
+    "id": 557,
+    "titulo": "Ipês do Pantanal viram condomínio de orquídeas e aves",
+    "curiosidade": "Nas áreas alagáveis do Pantanal, as condições microclimáticas favorecem as orquídeas epífitas. Árvores como o ipê-roxo e o ipê-amarelo servem de suporte para orquídeas e bromélias e também para a nidificação de tuiuiús e garças.",
+    "fonte": "Bioparque Pantanal",
+    "fonte_url": "https://bioparquepantanal.ms.gov.br/orquidario-2/",
+    "categoria": "flora"
+  },
+  {
+    "id": 558,
+    "titulo": "Depois de 25 anos, o pequi ganhou versão sem espinhos",
+    "curiosidade": "Querido na mesa de Mato Grosso do Sul e do Cerrado, o pequi ganhou três cultivares de caroço sem espinhos (GOBRS 101, 102 e 103). Foram 25 anos de pesquisas conduzidas pela Embrapa Cerrados e Emater-GO.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/lado-rural/embrapa-poe-no-mercado-cultivares-de-pequi-sem-espinhos",
+    "categoria": "flora"
+  },
+  {
+    "id": 559,
+    "titulo": "Caraguatá nativo de MS vira xarope rico em minerais",
+    "curiosidade": "O fruto do caraguatá, nativo de MS, é potencialmente rico em potássio, magnésio, ferro e manganês, segundo o projeto Sabores do Cerrado & Pantanal da UFMS. O xarope feito do fruto tem poder expectorante.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/caraguata/",
+    "categoria": "flora"
+  },
+  {
+    "id": 560,
+    "titulo": "Do caule do buriti se tira até um vinho adocicado",
+    "curiosidade": "Catalogado pela UFMS entre os frutos do Cerrado e Pantanal, o buriti frutifica de agosto a fevereiro e é rico em pró-vitamina A. Além da polpa nutritiva, do seu caule se extrai um líquido doce chamado vinho de buriti.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/buriti/",
+    "categoria": "flora"
+  },
+  {
+    "id": 561,
+    "titulo": "Jatobá alimenta a fauna na seca e fornece seiva útil",
+    "curiosidade": "Presente no Pantanal e no Cerrado, o jatobá floresce na chuva e solta seus frutos justamente na época mais seca, sustentando roedores, aves e macacos. Comunidades locais aproveitam ainda sua casca e resina.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/boletim-sabores-n-9-projeto-sabores-apresenta-jatoba/",
+    "categoria": "flora"
+  },
+  {
+    "id": 562,
+    "titulo": "Jenipapo é rico em magnésio e fonte de cálcio",
+    "curiosidade": "Segundo o projeto Sabores do Cerrado & Pantanal da UFMS, o jenipapo tem bom teor de carboidratos, é rico em magnésio e é fonte de cálcio para crianças, o que o torna um fruto nativo de valor nutricional.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/jenipapo/",
+    "categoria": "flora"
+  },
+  {
+    "id": 563,
+    "titulo": "Mangaba do Cerrado concentra ferro, magnésio e manganês",
+    "curiosidade": "Com frutificação concentrada entre outubro e dezembro, a mangaba catalogada pela UFMS é destaque nutricional entre as frutas nativas de MS. Ela se sobressai como fonte de magnésio, ferro e manganês.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/mangaba/",
+    "categoria": "flora"
+  },
+  {
+    "id": 564,
+    "titulo": "Savana com 12 mil plantas empresta flora ao Pantanal",
+    "curiosidade": "Com cerca de 12 mil espécies vegetais catalogadas, o Cerrado é a savana mais rica em plantas do planeta. Já o Pantanal formou sua flora recebendo espécies vindas de outras regiões do Brasil e da América do Sul.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/",
+    "categoria": "flora"
+  },
+  {
+    "id": 565,
+    "titulo": "Camarões albinos vivem na Gruta do Lago Azul",
+    "curiosidade": "Na Gruta do Lago Azul, em Bonito, vivem dois camarões albinos descobertos recentemente e estudados por pesquisadores da UFMS: o Potiicoara brasiliensis e o Megagidiella azul. Eles vivem isolados num ambiente sem luz.",
+    "fonte": "Imasul",
+    "fonte_url": "https://www.imasul.ms.gov.br/principal-cartao-postal-de-ms-gruta-do-lago-azul-e-lar-de-especies-intrigantes/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 566,
+    "titulo": "MS tem 302 cavernas, mas quase todas ficam no Cerrado",
+    "curiosidade": "Dados do ICMBio mostram que Mato Grosso do Sul tem 302 cavernas catalogadas — e a divisão surpreende: 292 ficam no Cerrado e apenas 10 no Pantanal. A maior concentração, com 61, está na Serra da Bodoquena.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/com-302-cavernas-ms-tem-uma-das-mais-belas-e-conhecidas-do-mundo",
+    "categoria": "geografia"
+  },
+  {
+    "id": 567,
+    "titulo": "80 cavernas de MS ficam dentro de assentamentos rurais",
+    "curiosidade": "Um levantamento do ICMBio revelou que 80 das 302 cavernas registradas em Mato Grosso do Sul estão em assentamentos rurais. Entre 2022 e 2024, mais três foram achadas entre Bodoquena, Bonito e Miranda.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/meio-ambiente/com-302-cavernas-ms-tem-uma-das-mais-belas-e-conhecidas-do-mundo",
+    "categoria": "turismo"
+  },
+  {
+    "id": 568,
+    "titulo": "Preguiças-gigantes sobreviveram em MS até 4 mil anos atrás",
+    "curiosidade": "Pesquisadores da UFMS e da UFRJ descobriram que preguiças-gigantes e mastodontes resistiram em Mato Grosso do Sul até cerca de 4 mil anos atrás, usando a região como refúgio bem depois do previsto na ciência.",
+    "fonte": "Campo Grande News",
+    "fonte_url": "https://www.campograndenews.com.br/educacao-e-tecnologia/achados-em-ms-fosseis-revelam-passado-de-4-mil-a-550-milhoes-de-anos-na-terra",
+    "categoria": "fauna"
+  },
+  {
+    "id": 569,
+    "titulo": "Ladário e Corumbá guardam fósseis de oceano primitivo",
+    "curiosidade": "As rochas de Corumbá e Ladário guardam fósseis de organismos marinhos como a Corumbella e a Cloudina, que viveram entre 550 e 542 milhões de anos atrás. Pesquisadores da USP estudam esses registros para entender a evolução da vida.",
+    "fonte": "Jornal da USP",
+    "fonte_url": "https://jornal.usp.br/ciencias/ciencias-exatas-e-da-terra/fosseis-no-mato-grosso-testemunham-evolucao-da-vida-na-terra/",
+    "categoria": "fauna"
+  },
+  {
+    "id": 570,
+    "titulo": "O fruto da bocaiuva é rico em cobre e carotenoides",
+    "curiosidade": "A bocaiuva frutifica de outubro a janeiro e, segundo a UFMS, é rica em cobre e carotenoides. Sua amêndoa é rica em óleo e em minerais como cobre, fósforo e magnésio.",
+    "fonte": "UFMS",
+    "fonte_url": "https://sabores.ufms.br/indice-de-frutos/bocaiuva/",
+    "categoria": "flora"
   }
 ]
