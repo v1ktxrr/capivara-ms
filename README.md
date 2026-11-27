@@ -80,7 +80,7 @@ Para WhatsApp, Telegram ou Discord, peça `format=text`: a resposta é `text/pla
 (o `*título*` vira negrito no WhatsApp e no Telegram; a linha 🔗 só aparece se a curiosidade tem link da fonte).
 
 ```bash
-curl "https://api.meumsnews.com.br/api/v1/today?format=text"
+curl "https://capivara.meumsnews.com.br/api/v1/today?format=text"
 ```
 
 ```text
@@ -101,7 +101,7 @@ Uma curiosidade aleatória. Nunca fica em cache.
 | `format` | `json` \| `text` | Opcional. Igual ao do `/today`: `text` devolve a mensagem pronta para colar no chat. |
 
 ```bash
-curl "https://api.meumsnews.com.br/api/v1/random?format=text"
+curl "https://capivara.meumsnews.com.br/api/v1/random?format=text"
 ```
 
 ### `GET /api/v1/curiosities`
